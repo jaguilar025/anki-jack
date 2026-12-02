@@ -7,6 +7,7 @@ import chat from './routes/chat.js'
 import kanjiInfo from './routes/kanji-info.js'
 import openaiTts from './routes/openai-tts.js'
 import processKanji from './routes/process-kanji.js'
+import translate from './routes/translate.js'
 import tts from './routes/tts.js'
 import ttsVersion from './routes/tts-version.js'
 import version from './routes/version.js'
@@ -24,6 +25,7 @@ api.route('/chat', chat)
 api.route('/kanji-info', kanjiInfo)
 api.route('/openai-tts', openaiTts)
 api.route('/process-kanji', processKanji)
+api.route('/translate', translate)
 api.route('/tts', tts)
 api.route('/tts_version', ttsVersion)
 api.route('/version', version)

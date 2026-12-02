@@ -1,15 +1,21 @@
 <script setup>
 /**
- * DrawingCanvas: lienzo para escribir un kanji a mano. Guarda los TRAZOS (no una imagen),
- * que es lo que usan los reconocedores de escritura.
+ * DrawingCanvas: lienzo para escribir a mano. Guarda los TRAZOS (no una imagen), que es lo que
+ * usan los reconocedores de escritura.
  * Props:
  *  - disabled (Boolean): desactiva el dibujo y los botones.
+ *  - wide (Boolean): lienzo para escribir frases (4:3 en móvil, 2:1 en pantallas grandes), con
+ *    línea guía horizontal. Su proporción real se obtiene con getAspect() (expuesto).
+ *    Por defecto es cuadrado con una cruz guía (un kanji).
+ *  - strokeScale (Number): multiplica el grosor del trazo (1 = normal). Redibuja al cambiar.
  * Emits:
  *  - strokes-change(strokes): al terminar, deshacer o borrar un trazo.
- *    strokes: Array<Array<{ x, y, t }>> con x, y normalizados (0..1) y t en ms desde el primer trazo.
- * La cuadrícula guía va en un fondo aparte (CSS): no forma parte del dibujo.
+ *    strokes: Array<Array<{ x, y, t }>> con x (respecto al ancho) e y (respecto al alto)
+ *    normalizados 0..1 y t en ms desde el primer trazo.
+ * Slot por defecto: botones extra junto a "Limpiar" (p. ej. "Reconocer").
+ * La guía va en un fondo aparte (CSS): no forma parte del dibujo.
  */
-import { onBeforeUnmount, onMounted, ref, useTemplateRef } from 'vue'
+import { onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from 'vue'
 import { Button } from '@/components/ui/button'
 import { RotateCcw, Undo2 } from '@lucide/vue'
 import { useI18n } from 'vue-i18n'
@@ -18,6 +24,8 @@ const { t } = useI18n()
 
 const props = defineProps({
   disabled: { type: Boolean, default: false },
+  wide: { type: Boolean, default: false },
+  strokeScale: { type: Number, default: 1 },
 })
 const emit = defineEmits(['strokes-change'])
 
@@ -26,7 +34,8 @@ const strokes = ref([])
 let current = null
 let startTime = 0
 let ctx = null
-let size = 0
+let width = 0
+let height = 0
 let resizeObserver = null
 
 // --- Tamaño (nítido en pantallas de alta densidad) ---
@@ -34,10 +43,11 @@ let resizeObserver = null
 function resize() {
   const canvas = canvasRef.value
   if (!canvas) return
-  size = canvas.clientWidth
+  width = canvas.clientWidth
+  height = canvas.clientHeight
   const dpr = window.devicePixelRatio || 1
-  canvas.width = Math.round(size * dpr)
-  canvas.height = Math.round(size * dpr)
+  canvas.width = Math.round(width * dpr)
+  canvas.height = Math.round(height * dpr)
   ctx = canvas.getContext('2d')
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
   redraw()
@@ -47,7 +57,8 @@ function resize() {
 
 function setStyle() {
   ctx.strokeStyle = getComputedStyle(canvasRef.value).color
-  ctx.lineWidth = Math.max(4, size / 45)
+  // En frases las letras son más pequeñas que el lienzo: trazo relativo al alto
+  ctx.lineWidth = Math.max(2, (props.wide ? height / 28 : height / 45) * props.strokeScale)
   ctx.lineCap = 'round'
   ctx.lineJoin = 'round'
 }
@@ -55,16 +66,16 @@ function setStyle() {
 function drawStroke(stroke) {
   if (!stroke.length) return
   ctx.beginPath()
-  ctx.moveTo(stroke[0].x * size, stroke[0].y * size)
+  ctx.moveTo(stroke[0].x * width, stroke[0].y * height)
   // Un toque sin movimiento se dibuja como punto
-  if (stroke.length === 1) ctx.lineTo(stroke[0].x * size + 0.1, stroke[0].y * size)
-  for (const p of stroke.slice(1)) ctx.lineTo(p.x * size, p.y * size)
+  if (stroke.length === 1) ctx.lineTo(stroke[0].x * width + 0.1, stroke[0].y * height)
+  for (const p of stroke.slice(1)) ctx.lineTo(p.x * width, p.y * height)
   ctx.stroke()
 }
 
 function redraw() {
   if (!ctx) return
-  ctx.clearRect(0, 0, size, size)
+  ctx.clearRect(0, 0, width, height)
   setStyle()
   strokes.value.forEach(drawStroke)
 }
@@ -96,8 +107,8 @@ function onPointerMove(event) {
   const prev = current[current.length - 1]
   for (const e of events) current.push(point(e))
   ctx.beginPath()
-  ctx.moveTo(prev.x * size, prev.y * size)
-  for (const p of current.slice(-events.length)) ctx.lineTo(p.x * size, p.y * size)
+  ctx.moveTo(prev.x * width, prev.y * height)
+  for (const p of current.slice(-events.length)) ctx.lineTo(p.x * width, p.y * height)
   ctx.stroke()
 }
 
@@ -121,7 +132,12 @@ function clear() {
   emit('strokes-change', strokes.value)
 }
 
-defineExpose({ clear })
+/** Ancho / alto actual del lienzo (el reconocedor necesita la proporción real) */
+const getAspect = () => (height ? width / height : 1)
+
+defineExpose({ clear, getAspect })
+
+watch(() => props.strokeScale, redraw)
 
 onMounted(() => {
   resizeObserver = new ResizeObserver(resize)
@@ -132,17 +148,20 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
 
 <template>
   <div class="flex w-full flex-col items-center gap-3">
-    <!-- Cuadrícula guía con CSS (cruz central, como un cuaderno de práctica) -->
+    <!-- Guía con CSS: cruz central (kanji) o línea horizontal (frases) -->
     <canvas
       ref="canvasRef"
-      class="kanji-grid aspect-square w-full max-w-[420px] cursor-crosshair touch-none rounded-lg border-2 border-border bg-white text-black"
+      :class="[
+        'w-full cursor-crosshair touch-none rounded-lg border-2 border-border bg-white text-black',
+        wide ? 'line-guide aspect-[4/3] max-w-[720px] sm:aspect-[2/1]' : 'kanji-grid aspect-square max-w-[420px]',
+      ]"
       @pointerdown="onPointerDown"
       @pointermove="onPointerMove"
       @pointerup="onPointerUp"
       @pointercancel="onPointerUp"
     />
 
-    <div class="flex w-full max-w-[420px] justify-between gap-2">
+    <div :class="['flex w-full justify-between gap-2', wide ? 'max-w-[720px]' : 'max-w-[420px]']">
       <Button variant="outline" :disabled="disabled || !strokes.length" @click="undo">
         <Undo2 class="mr-2 h-4 w-4" />
         {{ t('kanji.canvas.undo') }}
@@ -151,11 +170,15 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
         <RotateCcw class="mr-2 h-4 w-4" />
         {{ t('kanji.canvas.clear') }}
       </Button>
+      <slot />
     </div>
   </div>
 </template>
 
 <style scoped>
+.line-guide {
+  background-image: linear-gradient(to bottom, transparent calc(50% - 1px), #e5e7eb calc(50% - 1px), #e5e7eb calc(50% + 1px), transparent calc(50% + 1px));
+}
 .kanji-grid {
   background-image:
     linear-gradient(to right, transparent calc(50% - 1px), #d1d5db calc(50% - 1px), #d1d5db calc(50% + 1px), transparent calc(50% + 1px)),

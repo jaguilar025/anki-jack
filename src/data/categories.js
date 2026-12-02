@@ -2,6 +2,263 @@
 // personalizadas vive ahora en src/stores/categories.js
 // Categorías predefinidas
 export const categories = {
+  "Kanjis ISI 3 & 4": [
+  {
+    "japanese_advance": "質問",
+    "japanese_basic": "しつもん",
+    "english": "question; inquiry"
+  },
+  {
+    "japanese_advance": "問題",
+    "japanese_basic": "もんだい",
+    "english": "problem; question; issue"
+  },
+  {
+    "japanese_advance": "字",
+    "japanese_basic": "じ",
+    "english": "character; letter"
+  },
+  {
+    "japanese_advance": "数字",
+    "japanese_basic": "すうじ",
+    "english": "number; numeral"
+  },
+  {
+    "japanese_advance": "漢字",
+    "japanese_basic": "かんじ",
+    "english": "kanji; Chinese characters"
+  },
+  {
+    "japanese_advance": "知ります",
+    "japanese_basic": "しります",
+    "english": "to know; to learn"
+  },
+  {
+    "japanese_advance": "お知らせ",
+    "japanese_basic": "おしらせ",
+    "english": "notice; announcement"
+  },
+  {
+    "japanese_advance": "読みます",
+    "japanese_basic": "よみます",
+    "english": "to read"
+  },
+  {
+    "japanese_advance": "遅い",
+    "japanese_basic": "おそい",
+    "english": "slow; late"
+  },
+  {
+    "japanese_advance": "遅れます",
+    "japanese_basic": "おくれます",
+    "english": "to be late; to be delayed"
+  },
+  {
+    "japanese_advance": "早い",
+    "japanese_basic": "はやい",
+    "english": "early"
+  },
+  {
+    "japanese_advance": "時計",
+    "japanese_basic": "とけい",
+    "english": "clock; watch"
+  },
+  {
+    "japanese_advance": "計算",
+    "japanese_basic": "けいさん",
+    "english": "calculation"
+  },
+  {
+    "japanese_advance": "計画",
+    "japanese_basic": "けいかく",
+    "english": "plan; project"
+  },
+  {
+    "japanese_advance": "間に合います",
+    "japanese_basic": "まにあいます",
+    "english": "to be in time; to make it on time"
+  },
+  {
+    "japanese_advance": "合格",
+    "japanese_basic": "ごうかく",
+    "english": "passing an exam; success"
+  },
+  {
+    "japanese_advance": "止めます",
+    "japanese_basic": "とめます",
+    "english": "to stop something; to turn off"
+  },
+  {
+    "japanese_advance": "止まります",
+    "japanese_basic": "とまります",
+    "english": "to stop; to come to a halt"
+  },
+  {
+    "japanese_advance": "金",
+    "japanese_basic": "きん",
+    "english": "gold"
+  },
+  {
+    "japanese_advance": "禁止",
+    "japanese_basic": "きんし",
+    "english": "prohibition; ban"
+  },
+  {
+    "japanese_advance": "動きます",
+    "japanese_basic": "うごきます",
+    "english": "to move; to operate"
+  },
+  {
+    "japanese_advance": "動物",
+    "japanese_basic": "どうぶつ",
+    "english": "animal"
+  },
+  {
+    "japanese_advance": "動画",
+    "japanese_basic": "どうが",
+    "english": "video; moving image"
+  },
+  {
+    "japanese_advance": "右",
+    "japanese_basic": "みぎ",
+    "english": "right; right side"
+  },
+  {
+    "japanese_advance": "右手",
+    "japanese_basic": "みぎて",
+    "english": "right hand"
+  },
+  {
+    "japanese_advance": "場所",
+    "japanese_basic": "ばしょ",
+    "english": "place; location"
+  },
+  {
+    "japanese_advance": "スキー場",
+    "japanese_basic": "スキーじょう",
+    "english": "ski resort; ski area"
+  },
+  {
+    "japanese_advance": "売ります",
+    "japanese_basic": "うります",
+    "english": "to sell"
+  },
+  {
+    "japanese_advance": "売れます",
+    "japanese_basic": "うれます",
+    "english": "to sell well; to be sellable"
+  },
+  {
+    "japanese_advance": "売り場",
+    "japanese_basic": "うりば",
+    "english": "sales floor; selling area"
+  },
+  {
+    "japanese_advance": "工場",
+    "japanese_basic": "こうじょう",
+    "english": "factory"
+  },
+  {
+    "japanese_advance": "工事",
+    "japanese_basic": "こうじ",
+    "english": "construction; construction work"
+  },
+  {
+    "japanese_advance": "～屋",
+    "japanese_basic": "～や",
+    "english": "shop; store; person who does or sells something"
+  },
+  {
+    "japanese_advance": "部屋",
+    "japanese_basic": "へや",
+    "english": "room"
+  },
+  {
+    "japanese_advance": "屋上",
+    "japanese_basic": "おくじょう",
+    "english": "rooftop"
+  },
+  {
+    "japanese_advance": "道",
+    "japanese_basic": "みち",
+    "english": "road; way; path"
+  },
+  {
+    "japanese_advance": "歩道",
+    "japanese_basic": "ほどう",
+    "english": "sidewalk; pedestrian walkway"
+  },
+  {
+    "japanese_advance": "水道",
+    "japanese_basic": "すいどう",
+    "english": "water supply; tap water"
+  },
+  {
+    "japanese_advance": "交差点",
+    "japanese_basic": "こうさてん",
+    "english": "intersection; crossroads"
+  },
+  {
+    "japanese_advance": "交通",
+    "japanese_basic": "こうつう",
+    "english": "traffic; transportation"
+  },
+  {
+    "japanese_advance": "一番",
+    "japanese_basic": "いちばん",
+    "english": "number one; the most; best"
+  },
+  {
+    "japanese_advance": "交番",
+    "japanese_basic": "こうばん",
+    "english": "police box; police station"
+  },
+  {
+    "japanese_advance": "信号",
+    "japanese_basic": "しんごう",
+    "english": "traffic light; signal"
+  },
+  {
+    "japanese_advance": "番号",
+    "japanese_basic": "ばんごう",
+    "english": "number; serial number"
+  },
+  {
+    "japanese_advance": "電話番号",
+    "japanese_basic": "でんわばんごう",
+    "english": "telephone number"
+  },
+  {
+    "japanese_advance": "この辺",
+    "japanese_basic": "このへん",
+    "english": "around here; this area"
+  },
+  {
+    "japanese_advance": "辺り",
+    "japanese_basic": "あたり",
+    "english": "vicinity; neighborhood; around"
+  },
+  {
+    "japanese_advance": "銀",
+    "japanese_basic": "ぎん",
+    "english": "silver"
+  },
+  {
+    "japanese_advance": "銀行",
+    "japanese_basic": "ぎんこう",
+    "english": "bank"
+  },
+  {
+    "japanese_advance": "左",
+    "japanese_basic": "ひだり",
+    "english": "left; left side"
+  },
+  {
+    "japanese_advance": "左足",
+    "japanese_basic": "ひだりあし",
+    "english": "left leg; left foot"
+  }
+],
       "ISI VOCAB 02": [
   {
     "japanese_advance": "恥ずかしい",

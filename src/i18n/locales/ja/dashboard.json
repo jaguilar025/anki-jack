@@ -27,6 +27,10 @@
     "draw": {
       "title": "Kanji Lens",
       "description": "漢字を描く"
+    },
+    "write": {
+      "title": "文字を書く",
+      "description": "手書きの文を認識"
     }
   },
   "copyright": "Copyright © All rights reserved · ELNEA 2026",

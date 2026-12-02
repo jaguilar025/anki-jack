@@ -53,10 +53,31 @@
     "gradePrimary": "Elementary, grade {grade}",
     "gradeSecondary": "Secondary (jōyō)",
     "gradeNames": "Names (jinmeiyō)",
-    "vocabulary": "Vocabulary"
+    "vocabulary": "Vocabulary",
+    "copy": "Copy kanji",
+    "copied": "Copied!"
   },
   "order": {
     "missing": "No stroke data for this kanji",
     "repeat": "Replay · {count} strokes"
+  },
+  "text": {
+    "title": "Handwrite text",
+    "hint": "Write in Japanese from left to right and press “Recognize”.",
+    "recognize": "Recognize",
+    "recognizing": "Recognizing…",
+    "result": "Detected text",
+    "alternatives": "Not it? Other options:",
+    "copy": "Copy text",
+    "copied": "Copied!",
+    "translate": "Translate",
+    "translating": "Translating…",
+    "noResult": "No text was recognized. Try writing more clearly.",
+    "recognizeError": "Couldn't recognize the drawing. Check your connection and try again.",
+    "translateError": "Couldn't translate the text.",
+    "stroke": "Stroke",
+    "thin": "Thin",
+    "medium": "Medium",
+    "thick": "Thick"
   }
 }

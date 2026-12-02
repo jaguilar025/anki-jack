@@ -31,15 +31,32 @@ const mic = useSpeechRecognition({
   },
 })
 
+// Mensaje según el código de error del dictado (el código va al final para diagnosticar)
+const MIC_ERRORS = {
+  'not-allowed': 'micDenied',
+  'start-timeout': 'micTimeout',
+  'start-failed': 'micTimeout',
+  'audio-capture': 'micBusy',
+  'service-not-allowed': 'micService',
+  network: 'micNetwork',
+  'language-not-supported': 'micLanguage',
+  'ended-early': 'micEndedEarly',
+}
 watch(mic.error, (e) => {
-  if (e === 'not-allowed') toast.error(t('avatar.input.micDenied'))
-  else if (e) toast.error(t('avatar.input.micError', { error: e }))
+  if (!e) return
+  const key = MIC_ERRORS[e]
+  toast.error(key ? t(`avatar.input.${key}`) : t('avatar.input.micError', { error: e }), {
+    // Código y secuencia de eventos del navegador, para diagnosticar en el dispositivo
+    description: [`(${e})`, mic.trace.value].filter(Boolean).join(' '),
+    duration: 8000,
+  })
 })
 
 const canSend = computed(() => !props.loading && text.value.trim().length > 0)
 
 const placeholder = computed(() => {
   if (props.loading) return t('avatar.input.generating')
+  if (mic.status.value === 'starting') return t('avatar.input.micStarting')
   if (mic.isListening.value) return t('avatar.input.listening')
   return t('avatar.input.placeholder')
 })
