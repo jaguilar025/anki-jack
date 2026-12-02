@@ -29,7 +29,14 @@
     "send": "Send",
     "stop": "Stop",
     "micDenied": "Allow microphone access to use dictation",
-    "micError": "Microphone error: {error}"
+    "micError": "Microphone error: {error}",
+    "micStarting": "Starting microphone…",
+    "micTimeout": "The microphone didn't respond. Check the browser's microphone permission or close other apps using it.",
+    "micBusy": "Couldn't use the microphone (none found or another app is using it).",
+    "micService": "System dictation is turned off. On iPhone: Settings → General → Keyboard → Enable Dictation.",
+    "micNetwork": "Dictation needs an internet connection.",
+    "micLanguage": "Japanese dictation isn't available on your device.",
+    "micEndedEarly": "Dictation closed without hearing anything. If the avatar's voice or a video was playing, wait for it to finish and try again."
   },
   "motions": {
     "title": "Motions",

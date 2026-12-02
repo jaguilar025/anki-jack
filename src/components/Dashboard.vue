@@ -172,7 +172,7 @@ const handleStudyListUploaded = () => {
 
     <Card class="bg-secondary/50 backdrop-blur-sm border-primary/20">
       <CardContent class="p-6">
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <ModeCard
             :title="t('dashboard.modes.chat.title')"
             :description="t('dashboard.modes.chat.description')"
@@ -193,6 +193,13 @@ const handleStudyListUploaded = () => {
             icon="✏️"
             :is-selected="false"
             @click="handleGoDrawLens"
+          />
+          <ModeCard
+            :title="t('dashboard.modes.write.title')"
+            :description="t('dashboard.modes.write.description')"
+            icon="📝"
+            :is-selected="false"
+            @click="router.push('/draw-text')"
           />
         </div>
       </CardContent>

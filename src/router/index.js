@@ -14,6 +14,7 @@ const router = createRouter({
     { path: '/conversation/classic', name: 'conversation-classic', component: () => import('@/views/ConversationView.vue') },
     { path: '/dict-lens', name: 'dict-lens', component: () => import('@/views/DictLensView.vue') },
     { path: '/draw-kanji', name: 'draw-kanji', component: () => import('@/views/DrawKanjiView.vue') },
+    { path: '/draw-text', name: 'draw-text', component: () => import('@/views/DrawTextView.vue') },
     { path: '/table', name: 'table', component: () => import('@/views/TableView.vue') },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],

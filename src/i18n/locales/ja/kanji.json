@@ -53,10 +53,31 @@
     "gradePrimary": "小学{grade}年",
     "gradeSecondary": "中学以上（常用）",
     "gradeNames": "人名用",
-    "vocabulary": "語彙"
+    "vocabulary": "語彙",
+    "copy": "漢字をコピー",
+    "copied": "コピーしました"
   },
   "order": {
     "missing": "この漢字の筆順データはありません",
     "repeat": "もう一度 · {count}画"
+  },
+  "text": {
+    "title": "手書きで文字入力",
+    "hint": "日本語を左から右へ書いて「認識」を押してください。",
+    "recognize": "認識",
+    "recognizing": "認識中…",
+    "result": "認識した文字",
+    "alternatives": "違う場合はこちら：",
+    "copy": "テキストをコピー",
+    "copied": "コピーしました",
+    "translate": "翻訳",
+    "translating": "翻訳中…",
+    "noResult": "文字を認識できませんでした。もう少しはっきり書いてください。",
+    "recognizeError": "認識できませんでした。接続を確認してもう一度お試しください。",
+    "translateError": "翻訳できませんでした。",
+    "stroke": "太さ",
+    "thin": "細い",
+    "medium": "普通",
+    "thick": "太い"
   }
 }

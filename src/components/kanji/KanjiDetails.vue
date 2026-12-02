@@ -4,9 +4,15 @@
 //  - props: data → respuesta de GET /api/kanji-info (server/routes/kanji-info.js)
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { Check, Copy } from '@lucide/vue'
 import StrokeOrder from './StrokeOrder.vue'
+import { useCopy } from '@/composables/useCopy'
 
 const { t } = useI18n()
+
+// --- Copiar el kanji ---
+const { copied, copy } = useCopy()
+const copyKanji = () => copy(props.data.kanji)
 
 const props = defineProps({
   data: { type: Object, required: true },
@@ -41,7 +47,19 @@ const facts = computed(() => {
 
       <div class="min-w-0 flex-1 space-y-3">
         <div>
-          <p class="japanese-text text-5xl leading-none">{{ data.kanji }}</p>
+          <div class="flex items-center gap-2">
+            <p class="japanese-text text-5xl leading-none">{{ data.kanji }}</p>
+            <button
+              type="button"
+              :title="copied ? t('kanji.details.copied') : t('kanji.details.copy')"
+              class="flex size-9 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              @click="copyKanji"
+            >
+              <Check v-if="copied" class="size-5 text-green-500" />
+              <Copy v-else class="size-5" />
+              <span class="sr-only">{{ copied ? t('kanji.details.copied') : t('kanji.details.copy') }}</span>
+            </button>
+          </div>
           <p class="mt-2 text-lg font-medium">{{ data.meanings.join(', ') || '—' }}</p>
         </div>
 

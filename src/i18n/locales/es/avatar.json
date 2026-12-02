@@ -29,7 +29,14 @@
     "send": "Enviar",
     "stop": "Detener",
     "micDenied": "Permite el acceso al micrófono para usar el dictado",
-    "micError": "Error del micrófono: {error}"
+    "micError": "Error del micrófono: {error}",
+    "micStarting": "Iniciando micrófono…",
+    "micTimeout": "El micrófono no respondió. Revisa el permiso del micrófono en el navegador o cierra otras apps que lo estén usando.",
+    "micBusy": "No se pudo usar el micrófono (no hay o lo está usando otra app).",
+    "micService": "El dictado del sistema está desactivado. En iPhone: Ajustes → General → Teclado → Activar dictado.",
+    "micNetwork": "El dictado necesita conexión a internet.",
+    "micLanguage": "Tu dispositivo no tiene dictado en japonés disponible.",
+    "micEndedEarly": "El dictado se cerró sin escuchar nada. Si estaba sonando la voz del avatar o un video, espera a que termine e inténtalo de nuevo."
   },
   "motions": {
     "title": "Movimientos",

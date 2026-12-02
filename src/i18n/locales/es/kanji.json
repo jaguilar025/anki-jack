@@ -53,10 +53,31 @@
     "gradePrimary": "Primaria, {grade}.º",
     "gradeSecondary": "Secundaria (jōyō)",
     "gradeNames": "Nombres (jinmeiyō)",
-    "vocabulary": "Vocabulario"
+    "vocabulary": "Vocabulario",
+    "copy": "Copiar kanji",
+    "copied": "¡Copiado!"
   },
   "order": {
     "missing": "Sin datos de trazos para este kanji",
     "repeat": "Repetir · {count} trazos"
+  },
+  "text": {
+    "title": "Escribe texto a mano",
+    "hint": "Escribe en japonés de izquierda a derecha y pulsa «Reconocer».",
+    "recognize": "Reconocer",
+    "recognizing": "Reconociendo…",
+    "result": "Texto detectado",
+    "alternatives": "¿No es esto? Otras opciones:",
+    "copy": "Copiar texto",
+    "copied": "¡Copiado!",
+    "translate": "Traducir",
+    "translating": "Traduciendo…",
+    "noResult": "No se reconoció ningún texto. Intenta escribir más claro.",
+    "recognizeError": "No se pudo reconocer el dibujo. Revisa tu conexión e inténtalo de nuevo.",
+    "translateError": "No se pudo traducir el texto.",
+    "stroke": "Grosor",
+    "thin": "Fino",
+    "medium": "Medio",
+    "thick": "Grueso"
   }
 }
