@@ -1,7 +1,10 @@
 import { computed } from 'vue'
 import { defineStore } from 'pinia'
 import { useLocalStorage } from '@vueuse/core'
-import { categories as builtInCategories } from '@/data/categories'
+import {
+  categories as builtInCategories,
+  categoryTree as builtInTree,
+} from '@/data/categories/index.js'
 
 /**
  * Categorías de vocabulario: predefinidas + personalizadas (subidas por el usuario).
@@ -23,8 +26,20 @@ export const useCategoriesStore = defineStore('categories', () => {
   })
 
   const allCategories = computed(() =>
-    customCategories.value ? { ...builtInCategories, ...customCategories.value } : builtInCategories,
+    customCategories.value
+      ? { ...builtInCategories, ...customCategories.value }
+      : builtInCategories,
   )
+
+  // Árbol de navegación: el predefinido (carpetas/json) + las personalizadas en la raíz
+  const categoryTree = computed(() => {
+    const custom = Object.keys(customCategories.value || {}).filter(
+      (name) => !(name in builtInCategories),
+    )
+    return custom.length
+      ? { ...builtInTree, items: [...builtInTree.items, ...custom] }
+      : builtInTree
+  })
 
   function saveCustomCategories(value) {
     customCategories.value = value
@@ -34,5 +49,12 @@ export const useCategoriesStore = defineStore('categories', () => {
     customCategories.value = null
   }
 
-  return { builtInCategories, customCategories, allCategories, saveCustomCategories, clearCustomCategories }
+  return {
+    builtInCategories,
+    customCategories,
+    allCategories,
+    categoryTree,
+    saveCustomCategories,
+    clearCustomCategories,
+  }
 })

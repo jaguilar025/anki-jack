@@ -1,0 +1,122 @@
+[
+  {
+    "japanese_advance": "場所",
+    "japanese_basic": "ばしょ",
+    "english": "place"
+  },
+  {
+    "japanese_advance": "ちょっと",
+    "japanese_basic": "ちょっと",
+    "english": "a little"
+  },
+  {
+    "japanese_advance": "建物・ビル",
+    "japanese_basic": "たてもの・ビル",
+    "english": "building"
+  },
+  {
+    "japanese_advance": "とても",
+    "japanese_basic": "とても",
+    "english": "very"
+  },
+  {
+    "japanese_advance": "公園",
+    "japanese_basic": "こうえん",
+    "english": "park"
+  },
+  {
+    "japanese_advance": "たいへん",
+    "japanese_basic": "たいへん",
+    "english": "very"
+  },
+  {
+    "japanese_advance": "道",
+    "japanese_basic": "みち",
+    "english": "road"
+  },
+  {
+    "japanese_advance": "あまり（～ない）",
+    "japanese_basic": "あまり（～ない）",
+    "english": "not very"
+  },
+  {
+    "japanese_advance": "空港",
+    "japanese_basic": "くうこう",
+    "english": "airport"
+  },
+  {
+    "japanese_advance": "港",
+    "japanese_basic": "みなと",
+    "english": "harbor, seaport"
+  },
+  {
+    "japanese_advance": "料理",
+    "japanese_basic": "りょうり",
+    "english": "dish, cooking"
+  },
+  {
+    "japanese_advance": "お店",
+    "japanese_basic": "おみせ",
+    "english": "store, shop"
+  },
+  {
+    "japanese_advance": "薬屋",
+    "japanese_basic": "くすりや",
+    "english": "drugstore, pharmacy"
+  },
+  {
+    "japanese_advance": "トイレ",
+    "japanese_basic": "トイレ",
+    "english": "toilet"
+  },
+  {
+    "japanese_advance": "台所",
+    "japanese_basic": "だいどころ",
+    "english": "kitchen"
+  },
+  {
+    "japanese_advance": "ベッド",
+    "japanese_basic": "ベッド",
+    "english": "bed"
+  },
+  {
+    "japanese_advance": "勉強",
+    "japanese_basic": "べんきょう",
+    "english": "study"
+  },
+  {
+    "japanese_advance": "練習",
+    "japanese_basic": "れんしゅう",
+    "english": "practice"
+  },
+  {
+    "japanese_advance": "テスト・試験",
+    "japanese_basic": "テスト・しけん",
+    "english": "test, examination"
+  },
+  {
+    "japanese_advance": "答え",
+    "japanese_basic": "こたえ",
+    "english": "answer"
+  },
+  {
+    "japanese_advance": "漢字",
+    "japanese_basic": "かんじ",
+    "english": "Chinese character"
+  },
+  {
+    "japanese_advance": "字",
+    "japanese_basic": "じ",
+    "english": "character, letter"
+  },
+  {
+    "japanese_advance": "メモ",
+    "japanese_basic": "メモ",
+    "english": "memo"
+  },
+  {
+    "japanese_advance": "写真",
+    "japanese_basic": "しゃしん",
+    "english": "picture"
+  }
+]

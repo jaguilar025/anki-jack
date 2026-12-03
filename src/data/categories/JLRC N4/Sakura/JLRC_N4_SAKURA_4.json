@@ -1,0 +1,227 @@
+[
+  {
+    "japanese_advance": "調⼦",
+    "japanese_basic": "ちょうし",
+    "english": "condition, state of health, state"
+  },
+  {
+    "japanese_advance": "具合",
+    "japanese_basic": "ぐあい",
+    "english": "condition, state of health, state"
+  },
+  {
+    "japanese_advance": "性格",
+    "japanese_basic": "せいかく",
+    "english": "character, personality"
+  },
+  {
+    "japanese_advance": "気分",
+    "japanese_basic": "きぶん",
+    "english": "mood, feeling"
+  },
+  {
+    "japanese_advance": "気持ち",
+    "japanese_basic": "きもち",
+    "english": "feelings, sensation"
+  },
+  {
+    "japanese_advance": "⼒",
+    "japanese_basic": "ちから",
+    "english": "power, strength"
+  },
+  {
+    "japanese_advance": "⼼",
+    "japanese_basic": "こころ",
+    "english": "heart, mind, spirit"
+  },
+  {
+    "japanese_advance": "しんぞう",
+    "japanese_basic": "しんぞう",
+    "english": "heart (organ)"
+  },
+  {
+    "japanese_advance": "顔⾊",
+    "japanese_basic": "かおいろ",
+    "english": "color of face, complexion"
+  },
+  {
+    "japanese_advance": "まゆげ",
+    "japanese_basic": "まゆげ",
+    "english": "eye brow"
+  },
+  {
+    "japanese_advance": "ひげ",
+    "japanese_basic": "ひげ",
+    "english": "beard"
+  },
+  {
+    "japanese_advance": "ほっぺた",
+    "japanese_basic": "ほっぺた",
+    "english": "cheeks"
+  },
+  {
+    "japanese_advance": "のど",
+    "japanese_basic": "のど",
+    "english": "throat"
+  },
+  {
+    "japanese_advance": "背中",
+    "japanese_basic": "せなか",
+    "english": "back (body)"
+  },
+  {
+    "japanese_advance": "こし",
+    "japanese_basic": "こし",
+    "english": "lower back"
+  },
+  {
+    "japanese_advance": "うで",
+    "japanese_basic": "うで",
+    "english": "arm"
+  },
+  {
+    "japanese_advance": "むね",
+    "japanese_basic": "むね",
+    "english": "chest, breast, heart"
+  },
+  {
+    "japanese_advance": "⽑",
+    "japanese_basic": "け",
+    "english": "hair, fur"
+  },
+  {
+    "japanese_advance": "⾎",
+    "japanese_basic": "ち",
+    "english": "blood"
+  },
+  {
+    "japanese_advance": "⽇焼け",
+    "japanese_basic": "ひやけ",
+    "english": "sunburn"
+  },
+  {
+    "japanese_advance": "体温",
+    "japanese_basic": "たいおん",
+    "english": "temperature (body)"
+  },
+  {
+    "japanese_advance": "体温計",
+    "japanese_basic": "たいおんけい",
+    "english": "thermometer"
+  },
+  {
+    "japanese_advance": "⾵邪薬",
+    "japanese_basic": "かぜぐすり",
+    "english": "cold medicine"
+  },
+  {
+    "japanese_advance": "ちゅうしゃ",
+    "japanese_basic": "ちゅうしゃ",
+    "english": "injection"
+  },
+  {
+    "japanese_advance": "運動不⾜",
+    "japanese_basic": "うんどうぶそく",
+    "english": "lack of exercise"
+  },
+  {
+    "japanese_advance": "お⾒舞い",
+    "japanese_basic": "おみまい",
+    "english": "visiting a sick person"
+  },
+  {
+    "japanese_advance": "⼊院する",
+    "japanese_basic": "にゅういんする",
+    "english": "be admitted in hospital"
+  },
+  {
+    "japanese_advance": "退院する",
+    "japanese_basic": "たいいんする",
+    "english": "be discharged from hospital"
+  },
+  {
+    "japanese_advance": "痛む",
+    "japanese_basic": "いたむ",
+    "english": "to feel/have pain"
+  },
+  {
+    "japanese_advance": "けが（する）",
+    "japanese_basic": "けが（する）",
+    "english": "to get an injury"
+  },
+  {
+    "japanese_advance": "倒れる",
+    "japanese_basic": "たおれる",
+    "english": "to fall down, collapse"
+  },
+  {
+    "japanese_advance": "⾵邪を引く",
+    "japanese_basic": "かぜをひく",
+    "english": "to catch a cold"
+  },
+  {
+    "japanese_advance": "気を付ける",
+    "japanese_basic": "きをつける",
+    "english": "to take care, be cautious"
+  },
+  {
+    "japanese_advance": "気が付く",
+    "japanese_basic": "きがつく",
+    "english": "to notice, take care"
+  },
+  {
+    "japanese_advance": "太る",
+    "japanese_basic": "ふとる",
+    "english": "to gain weight"
+  },
+  {
+    "japanese_advance": "やせる",
+    "japanese_basic": "やせる",
+    "english": "to lose weight"
+  },
+  {
+    "japanese_advance": "かわく",
+    "japanese_basic": "かわく",
+    "english": "to get dry"
+  },
+  {
+    "japanese_advance": "のどがかわく",
+    "japanese_basic": "のどがかわく",
+    "english": "to be thirsty (throat is dry)"
+  },
+  {
+    "japanese_advance": "おなかがすく",
+    "japanese_basic": "おなかがすく",
+    "english": "to be hungry (stomach is empty)"
+  },
+  {
+    "japanese_advance": "⽬が覚める",
+    "japanese_basic": "めがさめる",
+    "english": "to open oneʼs eyes/wake up"
+  },
+  {
+    "japanese_advance": "⽬を閉じる",
+    "japanese_basic": "めをとじる",
+    "english": "to close oneʼs eyes"
+  },
+  {
+    "japanese_advance": "うがいをする",
+    "japanese_basic": "うがいをする",
+    "english": "to gargle"
+  },
+  {
+    "japanese_advance": "丈夫な",
+    "japanese_basic": "じょうぶな",
+    "english": "strong, solid, healthy"
+  },
+  {
+    "japanese_advance": "健康な",
+    "japanese_basic": "けんこうな",
+    "english": "healthy"
+  },
+  {
+    "japanese_advance": "真っ⻘な",
+    "japanese_basic": "まっさおな",
+    "english": "deadly pale, deep blue"
+  }
+]

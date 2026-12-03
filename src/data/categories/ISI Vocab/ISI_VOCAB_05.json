@@ -1,0 +1,357 @@
+[
+  {
+    "japanese_advance": "池",
+    "japanese_basic": "いけ",
+    "english": "pond"
+  },
+  {
+    "japanese_advance": "階段",
+    "japanese_basic": "かいだん",
+    "english": "stairs"
+  },
+  {
+    "japanese_advance": "切符",
+    "japanese_basic": "きっぷ",
+    "english": "ticket"
+  },
+  {
+    "japanese_advance": "線路",
+    "japanese_basic": "せんろ",
+    "english": "(train, subway) line"
+  },
+  {
+    "japanese_advance": "定期券",
+    "japanese_basic": "ていきけん",
+    "english": "commuter pass"
+  },
+  {
+    "japanese_advance": "ケース",
+    "japanese_basic": "ケース",
+    "english": "case"
+  },
+  {
+    "japanese_advance": "忘れ物",
+    "japanese_basic": "わすれもの",
+    "english": "lost items, lost-and-found"
+  },
+  {
+    "japanese_advance": "鍵",
+    "japanese_basic": "かぎ",
+    "english": "key"
+  },
+  {
+    "japanese_advance": "辺",
+    "japanese_basic": "へん",
+    "english": "area"
+  },
+  {
+    "japanese_advance": "途中",
+    "japanese_basic": "とちゅう",
+    "english": "in the middle of (doing something)"
+  },
+  {
+    "japanese_advance": "カード",
+    "japanese_basic": "カード",
+    "english": "card"
+  },
+  {
+    "japanese_advance": "銀行のカード",
+    "japanese_basic": "ぎんこうのカード",
+    "english": "bank card"
+  },
+  {
+    "japanese_advance": "革",
+    "japanese_basic": "かわ",
+    "english": "leather"
+  },
+  {
+    "japanese_advance": "教科書",
+    "japanese_basic": "きょうかしょ",
+    "english": "textbook"
+  },
+  {
+    "japanese_advance": "警官",
+    "japanese_basic": "けいかん",
+    "english": "policeman"
+  },
+  {
+    "japanese_advance": "ハート",
+    "japanese_basic": "ハート",
+    "english": "heart"
+  },
+  {
+    "japanese_advance": "ピンク",
+    "japanese_basic": "ピンク",
+    "english": "pink"
+  },
+  {
+    "japanese_advance": "星",
+    "japanese_basic": "ほし",
+    "english": "star"
+  },
+  {
+    "japanese_advance": "緑",
+    "japanese_basic": "みどり",
+    "english": "green"
+  },
+  {
+    "japanese_advance": "横長",
+    "japanese_basic": "よこなが",
+    "english": "long from side to side"
+  },
+  {
+    "japanese_advance": "色",
+    "japanese_basic": "いろ",
+    "english": "color"
+  },
+  {
+    "japanese_advance": "大きさ",
+    "japanese_basic": "おおきさ",
+    "english": "size"
+  },
+  {
+    "japanese_advance": "形",
+    "japanese_basic": "かたち",
+    "english": "shape"
+  },
+  {
+    "japanese_advance": "預かる",
+    "japanese_basic": "あずかる",
+    "english": "leave (something, someone) in someone's care, check in (baggage)"
+  },
+  {
+    "japanese_advance": "落とす",
+    "japanese_basic": "おとす",
+    "english": "drop"
+  },
+  {
+    "japanese_advance": "なくなる",
+    "japanese_basic": "なくなる",
+    "english": "lose (something)"
+  },
+  {
+    "japanese_advance": "自転車がなくなった。",
+    "japanese_basic": "じてんしゃがなくなった。",
+    "english": "\"I lost my bicycle.\""
+  },
+  {
+    "japanese_advance": "乗り過ごす",
+    "japanese_basic": "のりすごす",
+    "english": "miss one's stop"
+  },
+  {
+    "japanese_advance": "間違える",
+    "japanese_basic": "まちがえる",
+    "english": "make a mistake"
+  },
+  {
+    "japanese_advance": "迷う",
+    "japanese_basic": "まよう",
+    "english": "lose (one's way)"
+  },
+  {
+    "japanese_advance": "道に迷う。",
+    "japanese_basic": "みちにまよう。",
+    "english": "get lost"
+  },
+  {
+    "japanese_advance": "転ぶ",
+    "japanese_basic": "ころぶ",
+    "english": "fall down"
+  },
+  {
+    "japanese_advance": "心配・する",
+    "japanese_basic": "しんぱい・する",
+    "english": "worry"
+  },
+  {
+    "japanese_advance": "気がつく",
+    "japanese_basic": "きがつく",
+    "english": "notice, realize"
+  },
+  {
+    "japanese_advance": "付く",
+    "japanese_basic": "つく",
+    "english": "attach"
+  },
+  {
+    "japanese_advance": "ポケットが付いています。",
+    "japanese_basic": "ポケットがついています。",
+    "english": "\"A pocket is attached.\""
+  },
+  {
+    "japanese_advance": "見つかる",
+    "japanese_basic": "みつかる",
+    "english": "find"
+  },
+  {
+    "japanese_advance": "出る",
+    "japanese_basic": "でる",
+    "english": "go out, leave"
+  },
+  {
+    "japanese_advance": "駅を出ます。",
+    "japanese_basic": "えきをでます。",
+    "english": "leave a station"
+  },
+  {
+    "japanese_advance": "乗り換える",
+    "japanese_basic": "のりかえる",
+    "english": "change (trains, planes)"
+  },
+  {
+    "japanese_advance": "連絡・する",
+    "japanese_basic": "れんらく・する",
+    "english": "contact"
+  },
+  {
+    "japanese_advance": "困る",
+    "japanese_basic": "こまる",
+    "english": "be in trouble"
+  },
+  {
+    "japanese_advance": "さっき",
+    "japanese_basic": "さっき",
+    "english": "a moment ago"
+  },
+  {
+    "japanese_advance": "しばらく",
+    "japanese_basic": "しばらく",
+    "english": "in a little while"
+  },
+  {
+    "japanese_advance": "全部で",
+    "japanese_basic": "ぜんぶで",
+    "english": "altogether"
+  },
+  {
+    "japanese_advance": "急に",
+    "japanese_basic": "きゅうに",
+    "english": "suddenly"
+  },
+  {
+    "japanese_advance": "確かに",
+    "japanese_basic": "たしかに",
+    "english": "I am certain that"
+  },
+  {
+    "japanese_advance": "それが……",
+    "japanese_basic": "それが……",
+    "english": "That is ...."
+  },
+  {
+    "japanese_advance": "どうしよう",
+    "japanese_basic": "どうしよう",
+    "english": "What should I do?"
+  },
+  {
+    "japanese_advance": "コインロッカー",
+    "japanese_basic": "コインロッカー",
+    "english": "coin locker"
+  },
+  {
+    "japanese_advance": "特急",
+    "japanese_basic": "とっきゅう",
+    "english": "limited express (train)"
+  },
+  {
+    "japanese_advance": "終点",
+    "japanese_basic": "しゅうてん",
+    "english": "final stop"
+  },
+  {
+    "japanese_advance": "終電",
+    "japanese_basic": "しゅうでん",
+    "english": "final train"
+  },
+  {
+    "japanese_advance": "タクシー",
+    "japanese_basic": "タクシー",
+    "english": "taxi"
+  },
+  {
+    "japanese_advance": "急行",
+    "japanese_basic": "きゅうこう",
+    "english": "express (train)"
+  },
+  {
+    "japanese_advance": "アナウンス・する",
+    "japanese_basic": "アナウンス・する",
+    "english": "announce"
+  },
+  {
+    "japanese_advance": "変える",
+    "japanese_basic": "かえる",
+    "english": "change"
+  },
+  {
+    "japanese_advance": "安心・する",
+    "japanese_basic": "あんしん・する",
+    "english": "relieve (someone's fears), give peace of mind"
+  },
+  {
+    "japanese_advance": "遅刻・する",
+    "japanese_basic": "ちこく・する",
+    "english": "be late"
+  },
+  {
+    "japanese_advance": "寝坊・する",
+    "japanese_basic": "ねぼう・する",
+    "english": "sleep late"
+  },
+  {
+    "japanese_advance": "戻る",
+    "japanese_basic": "もどる",
+    "english": "return"
+  },
+  {
+    "japanese_advance": "すぐ",
+    "japanese_basic": "すぐ",
+    "english": "immediately"
+  },
+  {
+    "japanese_advance": "びっくり",
+    "japanese_basic": "びっくり",
+    "english": "surprise"
+  },
+  {
+    "japanese_advance": "本当に",
+    "japanese_basic": "ほんとうに",
+    "english": "really, truly"
+  },
+  {
+    "japanese_advance": "もう少し",
+    "japanese_basic": "もうすこし",
+    "english": "a little more"
+  },
+  {
+    "japanese_advance": "ゆっくり",
+    "japanese_basic": "ゆっくり",
+    "english": "slowly"
+  },
+  {
+    "japanese_advance": "ゆっくり話してください。",
+    "japanese_basic": "ゆっくりはなしてください。",
+    "english": "\"Please speak slowly.\""
+  },
+  {
+    "japanese_advance": "白",
+    "japanese_basic": "しろ",
+    "english": "white"
+  },
+  {
+    "japanese_advance": "窓口",
+    "japanese_basic": "まどぐち",
+    "english": "(ticket) counter"
+  },
+  {
+    "japanese_advance": "～号車",
+    "japanese_basic": "～ごうしゃ",
+    "english": "number ~ train"
+  },
+  {
+    "japanese_advance": "～ずつ",
+    "japanese_basic": "～ずつ",
+    "english": "every ~"
+  }
+]

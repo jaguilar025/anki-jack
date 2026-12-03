@@ -1,0 +1,43 @@
+{
+  "camera": "Cámara",
+  "gallery": "Galería",
+  "open": "Abrir",
+  "hubDesc": "Herramientas para entender texto japonés a partir de una foto.",
+  "tools": {
+    "furigana": {
+      "title": "Furigana",
+      "description": "Toma o elige una foto de un texto en japonés y verás el mismo texto con furigana sobre los kanji, listo para seleccionar y copiar."
+    },
+    "kanji": {
+      "title": "Identificar kanji",
+      "description": "Apunta a un kanji y muestra su ficha (kanji de N5)."
+    },
+    "words": {
+      "title": "Palabras",
+      "description": "Escanea un texto en japonés y toca cualquier palabra para escucharla, ver su furigana, traducirla o copiarla."
+    }
+  },
+  "processing": "Leyendo el texto…",
+  "furigana": "Furigana",
+  "clean": "Texto limpio",
+  "copyAll": "Copiar todo",
+  "copied": "¡Copiado!",
+  "zoomIn": "Acercar",
+  "zoomOut": "Alejar",
+  "errors": {
+    "vision": "El servicio de reconocimiento de texto rechazó la petición.",
+    "config": "Falta configurar el reconocimiento de texto en el servidor.",
+    "noText": "No se encontró texto en la foto.",
+    "generic": "No se pudo procesar la foto."
+  },
+  "words": {
+    "ready": "Listo. Toca una palabra del texto.",
+    "hint": "Toca una palabra",
+    "listen": "Escuchar",
+    "translate": "Traducir",
+    "translating": "Traduciendo…",
+    "copy": "Copiar",
+    "dictionary": "Diccionario",
+    "translateError": "No se pudo traducir la palabra."
+  }
+}

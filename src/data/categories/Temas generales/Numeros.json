@@ -1,0 +1,207 @@
+[
+  {
+    "japanese_advance": "数",
+    "japanese_basic": "かず",
+    "spanish": "número"
+  },
+  {
+    "japanese_advance": "一",
+    "japanese_basic": "いち",
+    "spanish": "1, uno"
+  },
+  {
+    "japanese_advance": "二",
+    "japanese_basic": "に",
+    "spanish": "2, dos"
+  },
+  {
+    "japanese_advance": "三",
+    "japanese_basic": "さん",
+    "spanish": "3, tres"
+  },
+  {
+    "japanese_advance": "四",
+    "japanese_basic": "よん／し",
+    "spanish": "4, cuatro"
+  },
+  {
+    "japanese_advance": "五",
+    "japanese_basic": "ご",
+    "spanish": "5, cinco"
+  },
+  {
+    "japanese_advance": "六",
+    "japanese_basic": "ろく",
+    "spanish": "6, seis"
+  },
+  {
+    "japanese_advance": "七",
+    "japanese_basic": "なな／しち",
+    "spanish": "7, siete"
+  },
+  {
+    "japanese_advance": "八",
+    "japanese_basic": "はち",
+    "spanish": "8, ocho"
+  },
+  {
+    "japanese_advance": "九",
+    "japanese_basic": "きゅう／く",
+    "spanish": "9, nueve"
+  },
+  {
+    "japanese_advance": "十",
+    "japanese_basic": "じゅう",
+    "spanish": "10, diez"
+  },
+  {
+    "japanese_advance": "二十",
+    "japanese_basic": "にじゅう",
+    "spanish": "20, veinte"
+  },
+  {
+    "japanese_advance": "三十",
+    "japanese_basic": "さんじゅう",
+    "spanish": "30, treinta"
+  },
+  {
+    "japanese_advance": "四十",
+    "japanese_basic": "よんじゅう",
+    "spanish": "40, cuarenta"
+  },
+  {
+    "japanese_advance": "五十",
+    "japanese_basic": "ごじゅう",
+    "spanish": "50, cincuenta"
+  },
+  {
+    "japanese_advance": "六十",
+    "japanese_basic": "ろくじゅう",
+    "spanish": "60, sesenta"
+  },
+  {
+    "japanese_advance": "七十",
+    "japanese_basic": "ななじゅう",
+    "spanish": "70, setenta"
+  },
+  {
+    "japanese_advance": "八十",
+    "japanese_basic": "はちじゅう",
+    "spanish": "80, ochenta"
+  },
+  {
+    "japanese_advance": "九十",
+    "japanese_basic": "きゅうじゅう",
+    "spanish": "90, noventa"
+  },
+  {
+    "japanese_advance": "百",
+    "japanese_basic": "ひゃく",
+    "spanish": "100, cien"
+  },
+  {
+    "japanese_advance": "二百",
+    "japanese_basic": "にひゃく",
+    "spanish": "200, doscientos"
+  },
+  {
+    "japanese_advance": "三百",
+    "japanese_basic": "さんびゃく",
+    "spanish": "300, trescientos"
+  },
+  {
+    "japanese_advance": "四百",
+    "japanese_basic": "よんひゃく",
+    "spanish": "400, cuatrocientos"
+  },
+  {
+    "japanese_advance": "五百",
+    "japanese_basic": "ごひゃく",
+    "spanish": "500, quinientos"
+  },
+  {
+    "japanese_advance": "六百",
+    "japanese_basic": "ろっぴゃく",
+    "spanish": "600, seiscientos"
+  },
+  {
+    "japanese_advance": "七百",
+    "japanese_basic": "ななひゃく",
+    "spanish": "700, setecientos"
+  },
+  {
+    "japanese_advance": "八百",
+    "japanese_basic": "はっぴゃく",
+    "spanish": "800, ochocientos"
+  },
+  {
+    "japanese_advance": "九百",
+    "japanese_basic": "きゅうひゃく",
+    "spanish": "900, novecientos"
+  },
+  {
+    "japanese_advance": "千",
+    "japanese_basic": "せん",
+    "spanish": "1,000, mil"
+  },
+  {
+    "japanese_advance": "二千",
+    "japanese_basic": "にせん",
+    "spanish": "2,000, dos mil"
+  },
+  {
+    "japanese_advance": "三千",
+    "japanese_basic": "さんぜん",
+    "spanish": "3,000, tres mil"
+  },
+  {
+    "japanese_advance": "四千",
+    "japanese_basic": "よんせん",
+    "spanish": "4,000, cuatro mil"
+  },
+  {
+    "japanese_advance": "五千",
+    "japanese_basic": "ごせん",
+    "spanish": "5,000, cinco mil"
+  },
+  {
+    "japanese_advance": "六千",
+    "japanese_basic": "ろくせん",
+    "spanish": "6,000, seis mil"
+  },
+  {
+    "japanese_advance": "七千",
+    "japanese_basic": "ななせん",
+    "spanish": "7,000, siete mil"
+  },
+  {
+    "japanese_advance": "八千",
+    "japanese_basic": "はっせん",
+    "spanish": "8,000, ocho mil"
+  },
+  {
+    "japanese_advance": "九千",
+    "japanese_basic": "きゅうせん",
+    "spanish": "9,000, nueve mil"
+  },
+  {
+    "japanese_advance": "一万",
+    "japanese_basic": "いちまん",
+    "spanish": "10,000, diez mil"
+  },
+  {
+    "japanese_advance": "五万",
+    "japanese_basic": "ごまん",
+    "spanish": "50,000, cincuenta mil"
+  },
+  {
+    "japanese_advance": "十万",
+    "japanese_basic": "じゅうまん",
+    "spanish": "100,000, cien mil"
+  },
+  {
+    "japanese_advance": "百万",
+    "japanese_basic": "ひゃくまん",
+    "spanish": "1,000,000, un millón"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "japanese_advance": "僕",
+    "japanese_basic": "ぼく",
+    "english": "I (masculine)"
+  },
+  {
+    "japanese_advance": "私",
+    "japanese_basic": "わたくし",
+    "english": "I (feminine)"
+  },
+  {
+    "japanese_advance": "彼",
+    "japanese_basic": "かれ",
+    "english": "he, boyfriend"
+  },
+  {
+    "japanese_advance": "彼女",
+    "japanese_basic": "かのじょ",
+    "english": "she, girlfriend"
+  },
+  {
+    "japanese_advance": "階段",
+    "japanese_basic": "かいだん",
+    "english": "stairs"
+  },
+  {
+    "japanese_advance": "エスカレーター",
+    "japanese_basic": "エスカレーター",
+    "english": "escalator"
+  },
+  {
+    "japanese_advance": "エレベーター",
+    "japanese_basic": "エレベーター",
+    "english": "elevator"
+  },
+  {
+    "japanese_advance": "玄関",
+    "japanese_basic": "げんかん",
+    "english": "entrance way"
+  },
+  {
+    "japanese_advance": "屋上",
+    "japanese_basic": "おくじょう",
+    "english": "rooftop"
+  },
+  {
+    "japanese_advance": "橋",
+    "japanese_basic": "はし",
+    "english": "bridge"
+  },
+  {
+    "japanese_advance": "ポスト",
+    "japanese_basic": "ポスト",
+    "english": "post box"
+  },
+  {
+    "japanese_advance": "ポスター",
+    "japanese_basic": "ポスター",
+    "english": "poster"
+  },
+  {
+    "japanese_advance": "ごみ",
+    "japanese_basic": "ごみ",
+    "english": "garbage"
+  },
+  {
+    "japanese_advance": "物",
+    "japanese_basic": "もの",
+    "english": "thing"
+  },
+  {
+    "japanese_advance": "サイン",
+    "japanese_basic": "サイン",
+    "english": "signature"
+  },
+  {
+    "japanese_advance": "計算機",
+    "japanese_basic": "けいさんき",
+    "english": "calculator"
+  },
+  {
+    "japanese_advance": "走る",
+    "japanese_basic": "はしる",
+    "english": "run"
+  },
+  {
+    "japanese_advance": "散歩（する）",
+    "japanese_basic": "さんぽ（する）",
+    "english": "stroll"
+  },
+  {
+    "japanese_advance": "ジョギング（する）",
+    "japanese_basic": "ジョギング（する）",
+    "english": "jogging"
+  },
+  {
+    "japanese_advance": "飛ぶ",
+    "japanese_basic": "とぶ",
+    "english": "fly, jump"
+  },
+  {
+    "japanese_advance": "捨てる",
+    "japanese_basic": "すてる",
+    "english": "throw"
+  },
+  {
+    "japanese_advance": "座る",
+    "japanese_basic": "すわる",
+    "english": "sit"
+  },
+  {
+    "japanese_advance": "立つ",
+    "japanese_basic": "たつ",
+    "english": "stand"
+  },
+  {
+    "japanese_advance": "持ってくる",
+    "japanese_basic": "もってくる",
+    "english": "bring"
+  },
+  {
+    "japanese_advance": "持っていく",
+    "japanese_basic": "もっていく",
+    "english": "take"
+  },
+  {
+    "japanese_advance": "やめる",
+    "japanese_basic": "やめる",
+    "english": "quit, stop"
+  },
+  {
+    "japanese_advance": "もっと",
+    "japanese_basic": "もっと",
+    "english": "more"
+  },
+  {
+    "japanese_advance": "ゆっくり",
+    "japanese_basic": "ゆっくり",
+    "english": "slowly"
+  },
+  {
+    "japanese_advance": "よく",
+    "japanese_basic": "よく",
+    "english": "often, well"
+  },
+  {
+    "japanese_advance": "大変",
+    "japanese_basic": "たいへん",
+    "english": "difficult"
+  },
+  {
+    "japanese_advance": "失礼",
+    "japanese_basic": "しつれい",
+    "english": "impolite, rude"
+  },
+  {
+    "japanese_advance": "結構",
+    "japanese_basic": "けっこう",
+    "english": "reasonably"
+  },
+  {
+    "japanese_advance": "失礼します",
+    "japanese_basic": "しつれいします",
+    "english": "excuse me"
+  },
+  {
+    "japanese_advance": "結構です",
+    "japanese_basic": "けっこうです",
+    "english": "I'm fine"
+  },
+  {
+    "japanese_advance": "降りる",
+    "japanese_basic": "おりる",
+    "english": "get off"
+  },
+  {
+    "japanese_advance": "出る",
+    "japanese_basic": "でる",
+    "english": "leave, come out"
+  },
+  {
+    "japanese_advance": "出かける",
+    "japanese_basic": "でかける",
+    "english": "leave, go out"
+  },
+  {
+    "japanese_advance": "津波",
+    "japanese_basic": "つなみ",
+    "english": "tsunami"
+  },
+  {
+    "japanese_advance": "渡る",
+    "japanese_basic": "わたる",
+    "english": "go across"
+  },
+  {
+    "japanese_advance": "地震",
+    "japanese_basic": "じしん",
+    "english": "earthquake"
+  },
+  {
+    "japanese_advance": "通る",
+    "japanese_basic": "とおる",
+    "english": "pass through"
+  },
+  {
+    "japanese_advance": "台風",
+    "japanese_basic": "たいふう",
+    "english": "typhoon"
+  }
+]

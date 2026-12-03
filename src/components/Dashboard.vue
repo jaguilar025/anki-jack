@@ -42,7 +42,6 @@ const answerItems = [
 ]
 
 const selectedShow = computed(() => Object.keys(showOptions.value).filter((k) => showOptions.value[k]))
-const categoryOptions = computed(() => Object.keys(categoriesStore.allCategories))
 
 const toggleShow = (key) => {
   showOptions.value = { ...showOptions.value, [key]: !showOptions.value[key] }
@@ -71,7 +70,7 @@ const handleConsultTable = () => {
   })
 }
 
-const handleGoLens = () => router.push('/dict-lens')
+const handleGoLens = () => router.push('/lens')
 const handleGoDrawLens = () => router.push('/draw-kanji')
 // Cuando se carga una nueva lista de estudio (la store ya la guarda), resetear la selección
 const handleStudyListUploaded = () => {
@@ -101,7 +100,7 @@ const handleStudyListUploaded = () => {
     <Card class="bg-secondary/50 backdrop-blur-sm border-primary/20">
       <CardContent class="p-6">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:items-stretch">
-          <CategoryWheel v-model="selectedCategory" :options="categoryOptions" />
+          <CategoryWheel v-model="selectedCategory" :tree="categoriesStore.categoryTree" />
 
           <div class="flex flex-col gap-6">
             <label class="text-sm text-muted-foreground">{{ t('dashboard.practice.title') }}</label>
@@ -172,7 +171,7 @@ const handleStudyListUploaded = () => {
 
     <Card class="bg-secondary/50 backdrop-blur-sm border-primary/20">
       <CardContent class="p-6">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
           <ModeCard
             :title="t('dashboard.modes.chat.title')"
             :description="t('dashboard.modes.chat.description')"
@@ -200,6 +199,13 @@ const handleStudyListUploaded = () => {
             icon="📝"
             :is-selected="false"
             @click="router.push('/draw-text')"
+          />
+          <ModeCard
+            :title="t('dashboard.modes.gyosho.title')"
+            :description="t('dashboard.modes.gyosho.description')"
+            icon="🖌️"
+            :is-selected="false"
+            @click="router.push('/gyosho')"
           />
         </div>
       </CardContent>

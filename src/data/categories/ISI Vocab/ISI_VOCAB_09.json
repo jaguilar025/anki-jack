@@ -1,0 +1,472 @@
+[
+  {
+    "japanese_advance": "大切さ",
+    "japanese_basic": "たいせつさ",
+    "english": "importance"
+  },
+  {
+    "japanese_advance": "恥ずかしい",
+    "japanese_basic": "はずかしい",
+    "english": "embarrassing"
+  },
+  {
+    "japanese_advance": "ですから",
+    "japanese_basic": "ですから",
+    "english": "therefore"
+  },
+  {
+    "japanese_advance": "裏",
+    "japanese_basic": "うら",
+    "english": "rear"
+  },
+  {
+    "japanese_advance": "紙",
+    "japanese_basic": "かみ",
+    "english": "paper"
+  },
+  {
+    "japanese_advance": "シフト",
+    "japanese_basic": "シフト",
+    "english": "shift"
+  },
+  {
+    "japanese_advance": "スタッフ",
+    "japanese_basic": "スタッフ",
+    "english": "staff"
+  },
+  {
+    "japanese_advance": "タイムカード",
+    "japanese_basic": "タイムカード",
+    "english": "time card"
+  },
+  {
+    "japanese_advance": "表",
+    "japanese_basic": "ひょう",
+    "english": "table, chart"
+  },
+  {
+    "japanese_advance": "ホール",
+    "japanese_basic": "ホール",
+    "english": "hall"
+  },
+  {
+    "japanese_advance": "毎月",
+    "japanese_basic": "まいつき",
+    "english": "every month"
+  },
+  {
+    "japanese_advance": "髪の毛",
+    "japanese_basic": "かみのけ",
+    "english": "hair"
+  },
+  {
+    "japanese_advance": "スニーカー",
+    "japanese_basic": "スニーカー",
+    "english": "sneakers"
+  },
+  {
+    "japanese_advance": "隅",
+    "japanese_basic": "すみ",
+    "english": "corner"
+  },
+  {
+    "japanese_advance": "調理場",
+    "japanese_basic": "ちょうりば",
+    "english": "cooking place, kitchen (of a restaurant)"
+  },
+  {
+    "japanese_advance": "伝票",
+    "japanese_basic": "でんぴょう",
+    "english": "order slip"
+  },
+  {
+    "japanese_advance": "道具",
+    "japanese_basic": "どうぐ",
+    "english": "tool"
+  },
+  {
+    "japanese_advance": "床",
+    "japanese_basic": "ゆか",
+    "english": "floor"
+  },
+  {
+    "japanese_advance": "予定",
+    "japanese_basic": "よてい",
+    "english": "schedule, plan"
+  },
+  {
+    "japanese_advance": "温度",
+    "japanese_basic": "おんど",
+    "english": "temperature"
+  },
+  {
+    "japanese_advance": "代わり",
+    "japanese_basic": "かわり",
+    "english": "in place of"
+  },
+  {
+    "japanese_advance": "洗剤",
+    "japanese_basic": "せんざい",
+    "english": "detergent, cleanser"
+  },
+  {
+    "japanese_advance": "都合",
+    "japanese_basic": "つごう",
+    "english": "schedule"
+  },
+  {
+    "japanese_advance": "マニュアル",
+    "japanese_basic": "マニュアル",
+    "english": "manual"
+  },
+  {
+    "japanese_advance": "オーブン",
+    "japanese_basic": "オーブン",
+    "english": "oven"
+  },
+  {
+    "japanese_advance": "汚れ",
+    "japanese_basic": "よごれ",
+    "english": "dirtiness"
+  },
+  {
+    "japanese_advance": "ルール",
+    "japanese_basic": "ルール",
+    "english": "rule"
+  },
+  {
+    "japanese_advance": "～様（例：お客様）",
+    "japanese_basic": "～さま（れい：おきゃくさま）",
+    "english": "sir, madam (more respectful than san) (example: customer)"
+  },
+  {
+    "japanese_advance": "押す",
+    "japanese_basic": "おす",
+    "english": "punch"
+  },
+  {
+    "japanese_advance": "タイムカードを押す。",
+    "japanese_basic": "タイムカードをおす。",
+    "english": "punch a time card"
+  },
+  {
+    "japanese_advance": "断る",
+    "japanese_basic": "ことわる",
+    "english": "turn down, deny"
+  },
+  {
+    "japanese_advance": "出す",
+    "japanese_basic": "だす",
+    "english": "take out, come out"
+  },
+  {
+    "japanese_advance": "ごみを出す。",
+    "japanese_basic": "ごみをだす。",
+    "english": "take out the garbage"
+  },
+  {
+    "japanese_advance": "渡す",
+    "japanese_basic": "わたす",
+    "english": "hand over"
+  },
+  {
+    "japanese_advance": "着替える",
+    "japanese_basic": "きがえる",
+    "english": "change clothes"
+  },
+  {
+    "japanese_advance": "つける",
+    "japanese_basic": "つける",
+    "english": "attach, put on"
+  },
+  {
+    "japanese_advance": "アクセサリーをつける。",
+    "japanese_basic": "アクセサリーをつける。",
+    "english": "put on jewelry"
+  },
+  {
+    "japanese_advance": "おしゃべり・する",
+    "japanese_basic": "おしゃべり・する",
+    "english": "talk, chat"
+  },
+  {
+    "japanese_advance": "チェック・する",
+    "japanese_basic": "チェック・する",
+    "english": "check"
+  },
+  {
+    "japanese_advance": "乾く",
+    "japanese_basic": "かわく",
+    "english": "dry"
+  },
+  {
+    "japanese_advance": "しまう",
+    "japanese_basic": "しまう",
+    "english": "put away"
+  },
+  {
+    "japanese_advance": "滑る",
+    "japanese_basic": "すべる",
+    "english": "slide"
+  },
+  {
+    "japanese_advance": "運ぶ",
+    "japanese_basic": "はこぶ",
+    "english": "carry"
+  },
+  {
+    "japanese_advance": "拭く",
+    "japanese_basic": "ふく",
+    "english": "wipe"
+  },
+  {
+    "japanese_advance": "干す",
+    "japanese_basic": "ほす",
+    "english": "hang out to dry"
+  },
+  {
+    "japanese_advance": "片付ける",
+    "japanese_basic": "かたづける",
+    "english": "clean up"
+  },
+  {
+    "japanese_advance": "燃える",
+    "japanese_basic": "もえる",
+    "english": "burn"
+  },
+  {
+    "japanese_advance": "あいさつ・する",
+    "japanese_basic": "あいさつ・する",
+    "english": "greet"
+  },
+  {
+    "japanese_advance": "空く",
+    "japanese_basic": "あく",
+    "english": "become empty, vacant"
+  },
+  {
+    "japanese_advance": "上がる",
+    "japanese_basic": "あがる",
+    "english": "rise"
+  },
+  {
+    "japanese_advance": "代わる",
+    "japanese_basic": "かわる",
+    "english": "replace"
+  },
+  {
+    "japanese_advance": "アルバイトを代わる。",
+    "japanese_basic": "アルバイトをかわる。",
+    "english": "replace someone's shift"
+  },
+  {
+    "japanese_advance": "呼ぶ",
+    "japanese_basic": "よぶ",
+    "english": "call"
+  },
+  {
+    "japanese_advance": "上げる",
+    "japanese_basic": "あげる",
+    "english": "raise"
+  },
+  {
+    "japanese_advance": "下げる",
+    "japanese_basic": "さげる",
+    "english": "lower"
+  },
+  {
+    "japanese_advance": "足りる",
+    "japanese_basic": "たりる",
+    "english": "be enough"
+  },
+  {
+    "japanese_advance": "邪魔（な）",
+    "japanese_basic": "じゃま（な）",
+    "english": "distraction, hindrance"
+  },
+  {
+    "japanese_advance": "丁寧（な）",
+    "japanese_basic": "ていねい（な）",
+    "english": "polite"
+  },
+  {
+    "japanese_advance": "しっかり",
+    "japanese_basic": "しっかり",
+    "english": "properly, adequately"
+  },
+  {
+    "japanese_advance": "絶対に",
+    "japanese_basic": "ぜったいに",
+    "english": "absolutely"
+  },
+  {
+    "japanese_advance": "はっきり",
+    "japanese_basic": "はっきり",
+    "english": "clearly"
+  },
+  {
+    "japanese_advance": "大きな",
+    "japanese_basic": "おおきな",
+    "english": "large"
+  },
+  {
+    "japanese_advance": "お手洗い",
+    "japanese_basic": "おてあらい",
+    "english": "washroom, toilet"
+  },
+  {
+    "japanese_advance": "ガソリン",
+    "japanese_basic": "ガソリン",
+    "english": "gasoline"
+  },
+  {
+    "japanese_advance": "ひも",
+    "japanese_basic": "ひも",
+    "english": "string"
+  },
+  {
+    "japanese_advance": "袋",
+    "japanese_basic": "ふくろ",
+    "english": "bag, pouch"
+  },
+  {
+    "japanese_advance": "モップ",
+    "japanese_basic": "モップ",
+    "english": "mop"
+  },
+  {
+    "japanese_advance": "引き出し",
+    "japanese_basic": "ひきだし",
+    "english": "drawer"
+  },
+  {
+    "japanese_advance": "バター",
+    "japanese_basic": "バター",
+    "english": "butter"
+  },
+  {
+    "japanese_advance": "鍋",
+    "japanese_basic": "なべ",
+    "english": "pan"
+  },
+  {
+    "japanese_advance": "瓶",
+    "japanese_basic": "びん",
+    "english": "bottle, jar"
+  },
+  {
+    "japanese_advance": "ガス",
+    "japanese_basic": "ガス",
+    "english": "gas"
+  },
+  {
+    "japanese_advance": "～袋（例：ごみ袋）",
+    "japanese_basic": "～ぶくろ（れい：ごみぶくろ）",
+    "english": "~ bag (example: garbage bag)"
+  },
+  {
+    "japanese_advance": "かける",
+    "japanese_basic": "かける",
+    "english": "put on"
+  },
+  {
+    "japanese_advance": "いすにかける。",
+    "japanese_basic": "いすにかける。",
+    "english": "sit on a chair"
+  },
+  {
+    "japanese_advance": "決まる",
+    "japanese_basic": "きまる",
+    "english": "decide"
+  },
+  {
+    "japanese_advance": "確かめる",
+    "japanese_basic": "たしかめる",
+    "english": "make sure, confirm"
+  },
+  {
+    "japanese_advance": "注意・する",
+    "japanese_basic": "ちゅうい・する",
+    "english": "pay attention"
+  },
+  {
+    "japanese_advance": "ご注意ください。",
+    "japanese_basic": "ごちゅういください。",
+    "english": "\"Pay attention.\""
+  },
+  {
+    "japanese_advance": "なくなる",
+    "japanese_basic": "なくなる",
+    "english": "become empty"
+  },
+  {
+    "japanese_advance": "ガソリンがなくなった。",
+    "japanese_basic": "ガソリンがなくなった。",
+    "english": "\"I ran out of gasoline.\""
+  },
+  {
+    "japanese_advance": "切れる",
+    "japanese_basic": "きれる",
+    "english": "run out of"
+  },
+  {
+    "japanese_advance": "焦げる",
+    "japanese_basic": "こげる",
+    "english": "get burned"
+  },
+  {
+    "japanese_advance": "破れる",
+    "japanese_basic": "やぶれる",
+    "english": "break"
+  },
+  {
+    "japanese_advance": "そのままにする",
+    "japanese_basic": "そのままにする",
+    "english": "leave as is, unchanged"
+  },
+  {
+    "japanese_advance": "並べる",
+    "japanese_basic": "ならべる",
+    "english": "line up"
+  },
+  {
+    "japanese_advance": "休憩・する",
+    "japanese_basic": "きゅうけい・する",
+    "english": "take a break"
+  },
+  {
+    "japanese_advance": "届く",
+    "japanese_basic": "とどく",
+    "english": "reach"
+  },
+  {
+    "japanese_advance": "少々",
+    "japanese_basic": "しょうしょう",
+    "english": "a little bit"
+  },
+  {
+    "japanese_advance": "お先にどうぞ",
+    "japanese_basic": "おさきにどうぞ",
+    "english": "Please go ahead"
+  },
+  {
+    "japanese_advance": "申し訳ないんですが",
+    "japanese_basic": "もうしわけないんですが",
+    "english": "I am sorry, but …"
+  },
+  {
+    "japanese_advance": "気をつける",
+    "japanese_basic": "きをつける",
+    "english": "be careful"
+  },
+  {
+    "japanese_advance": "最初に",
+    "japanese_basic": "さいしょに",
+    "english": "first of all"
+  },
+  {
+    "japanese_advance": "先に",
+    "japanese_basic": "さきに",
+    "english": "before, in front, in first"
+  }
+]

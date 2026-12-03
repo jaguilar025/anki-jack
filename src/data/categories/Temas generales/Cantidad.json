@@ -1,0 +1,32 @@
+[
+  {
+    "japanese_advance": "量",
+    "japanese_basic": "りょう",
+    "spanish": "cantidad"
+  },
+  {
+    "japanese_advance": "たくさん",
+    "japanese_basic": "たくさん",
+    "spanish": "mucho, muchos"
+  },
+  {
+    "japanese_advance": "少し",
+    "japanese_basic": "すこし",
+    "spanish": "un poco"
+  },
+  {
+    "japanese_advance": "ちょっと",
+    "japanese_basic": "ちょっと",
+    "spanish": "un poco, un momento"
+  },
+  {
+    "japanese_advance": "あまり",
+    "japanese_basic": "あまり",
+    "spanish": "no mucho (usado con negación)"
+  },
+  {
+    "japanese_advance": "全然",
+    "japanese_basic": "ぜんぜん",
+    "spanish": "nada, en absoluto (usado con negación)"
+  }
+]

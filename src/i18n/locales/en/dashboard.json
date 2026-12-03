@@ -31,11 +31,17 @@
     "write": {
       "title": "Write text",
       "description": "Recognize handwritten phrases"
+    },
+    "gyosho": {
+      "title": "行書 calligraphy",
+      "description": "Semi-cursive writing by component"
     }
   },
   "copyright": "Copyright © All rights reserved · ELNEA 2026",
   "category": {
-    "search": "Search..."
+    "search": "Search...",
+    "back": "Back",
+    "root": "Categories"
   },
   "data": {
     "export": "Export progress",

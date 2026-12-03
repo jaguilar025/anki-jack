@@ -1,0 +1,367 @@
+[
+  {
+    "japanese_advance": "相手",
+    "japanese_basic": "あいて",
+    "english": "the other person"
+  },
+  {
+    "japanese_advance": "習慣",
+    "japanese_basic": "しゅうかん",
+    "english": "custom, tradition, habit"
+  },
+  {
+    "japanese_advance": "違い",
+    "japanese_basic": "ちがい",
+    "english": "difference"
+  },
+  {
+    "japanese_advance": "驚く",
+    "japanese_basic": "おどろく",
+    "english": "surprise"
+  },
+  {
+    "japanese_advance": "失礼（な）",
+    "japanese_basic": "しつれい（な）",
+    "english": "rude, impolite"
+  },
+  {
+    "japanese_advance": "もう一度",
+    "japanese_basic": "もういちど",
+    "english": "one more time, again"
+  },
+  {
+    "japanese_advance": "会議",
+    "japanese_basic": "かいぎ",
+    "english": "conference, meeting"
+  },
+  {
+    "japanese_advance": "課長",
+    "japanese_basic": "かちょう",
+    "english": "section chief"
+  },
+  {
+    "japanese_advance": "社長",
+    "japanese_basic": "しゃちょう",
+    "english": "company president"
+  },
+  {
+    "japanese_advance": "ご存じ",
+    "japanese_basic": "ごぞんじ",
+    "english": "know (respectful language)"
+  },
+  {
+    "japanese_advance": "どなた",
+    "japanese_basic": "どなた",
+    "english": "who (polite)"
+  },
+  {
+    "japanese_advance": "ミステリー",
+    "japanese_basic": "ミステリー",
+    "english": "Mystery"
+  },
+  {
+    "japanese_advance": "出身",
+    "japanese_basic": "しゅっしん",
+    "english": "hometown, home country"
+  },
+  {
+    "japanese_advance": "ごろ",
+    "japanese_basic": "ごろ",
+    "english": "around, about"
+  },
+  {
+    "japanese_advance": "いらっしゃる",
+    "japanese_basic": "いらっしゃる",
+    "english": "come, go, be (respectful language)"
+  },
+  {
+    "japanese_advance": "おっしゃる",
+    "japanese_basic": "おっしゃる",
+    "english": "say (respectful language)"
+  },
+  {
+    "japanese_advance": "ご覧になる",
+    "japanese_basic": "ごらんになる",
+    "english": "look at, see (respectful language)"
+  },
+  {
+    "japanese_advance": "なさる",
+    "japanese_basic": "なさる",
+    "english": "do (respectful language)"
+  },
+  {
+    "japanese_advance": "召し上がる",
+    "japanese_basic": "めしあがる",
+    "english": "eat, drink (respectful language)"
+  },
+  {
+    "japanese_advance": "出席・する",
+    "japanese_basic": "しゅっせき・する",
+    "english": "attend"
+  },
+  {
+    "japanese_advance": "退院・する",
+    "japanese_basic": "たいいん・する",
+    "english": "leave the hospital, be discharged"
+  },
+  {
+    "japanese_advance": "このくらい",
+    "japanese_basic": "このくらい",
+    "english": "this much"
+  },
+  {
+    "japanese_advance": "皮",
+    "japanese_basic": "かわ",
+    "english": "skin, peel"
+  },
+  {
+    "japanese_advance": "キャベツ",
+    "japanese_basic": "キャベツ",
+    "english": "cabbage"
+  },
+  {
+    "japanese_advance": "ジャガイモ",
+    "japanese_basic": "ジャガイモ",
+    "english": "potato"
+  },
+  {
+    "japanese_advance": "大根",
+    "japanese_basic": "だいこん",
+    "english": "Japanese radish"
+  },
+  {
+    "japanese_advance": "タマネギ",
+    "japanese_basic": "タマネギ",
+    "english": "onion"
+  },
+  {
+    "japanese_advance": "ニンジン",
+    "japanese_basic": "ニンジン",
+    "english": "carrot"
+  },
+  {
+    "japanese_advance": "ネギ",
+    "japanese_basic": "ネギ",
+    "english": "green onion"
+  },
+  {
+    "japanese_advance": "半分",
+    "japanese_basic": "はんぶん",
+    "english": "half"
+  },
+  {
+    "japanese_advance": "カップ",
+    "japanese_basic": "カップ",
+    "english": "cup"
+  },
+  {
+    "japanese_advance": "クリーム",
+    "japanese_basic": "クリーム",
+    "english": "cream"
+  },
+  {
+    "japanese_advance": "ゼリー",
+    "japanese_basic": "ゼリー",
+    "english": "jello, gelatin"
+  },
+  {
+    "japanese_advance": "ソース",
+    "japanese_basic": "ソース",
+    "english": "sauce"
+  },
+  {
+    "japanese_advance": "パスタのソースを作る。",
+    "japanese_basic": "パスタのソースをつくる。",
+    "english": "make pasta sauce"
+  },
+  {
+    "japanese_advance": "パスタ",
+    "japanese_basic": "パスタ",
+    "english": "pasta"
+  },
+  {
+    "japanese_advance": "味",
+    "japanese_basic": "あじ",
+    "english": "taste, flavor"
+  },
+  {
+    "japanese_advance": "はちみつ",
+    "japanese_basic": "はちみつ",
+    "english": "honey"
+  },
+  {
+    "japanese_advance": "みそ汁",
+    "japanese_basic": "みそしる",
+    "english": "miso soup (traditional Japanese bean paste soup)"
+  },
+  {
+    "japanese_advance": "火",
+    "japanese_basic": "ひ",
+    "english": "heat"
+  },
+  {
+    "japanese_advance": "強火",
+    "japanese_basic": "つよび",
+    "english": "strong heat"
+  },
+  {
+    "japanese_advance": "弱火",
+    "japanese_basic": "よわび",
+    "english": "low heat"
+  },
+  {
+    "japanese_advance": "ルー",
+    "japanese_basic": "ルー",
+    "english": "roux, thickening agent for soup or sauce"
+  },
+  {
+    "japanese_advance": "グラム",
+    "japanese_basic": "グラム",
+    "english": "gram"
+  },
+  {
+    "japanese_advance": "できあがり",
+    "japanese_basic": "できあがり",
+    "english": "finished"
+  },
+  {
+    "japanese_advance": "むく",
+    "japanese_basic": "むく",
+    "english": "peel"
+  },
+  {
+    "japanese_advance": "焼く",
+    "japanese_basic": "やく",
+    "english": "fry, grill, toast, bake, roast"
+  },
+  {
+    "japanese_advance": "沸かす",
+    "japanese_basic": "わかす",
+    "english": "boil (water)"
+  },
+  {
+    "japanese_advance": "冷やす",
+    "japanese_basic": "ひやす",
+    "english": "cool"
+  },
+  {
+    "japanese_advance": "煮る",
+    "japanese_basic": "にる",
+    "english": "boil (food in water)"
+  },
+  {
+    "japanese_advance": "ゆでる",
+    "japanese_basic": "ゆでる",
+    "english": "boil (food, mostly vegetables or eggs, in water)"
+  },
+  {
+    "japanese_advance": "変わる",
+    "japanese_basic": "かわる",
+    "english": "change"
+  },
+  {
+    "japanese_advance": "沸騰・する",
+    "japanese_basic": "ふっとう・する",
+    "english": "bring to a boil"
+  },
+  {
+    "japanese_advance": "炒める",
+    "japanese_basic": "いためる",
+    "english": "fry"
+  },
+  {
+    "japanese_advance": "厚い",
+    "japanese_basic": "あつい",
+    "english": "thick, having wide thickness"
+  },
+  {
+    "japanese_advance": "薄い",
+    "japanese_basic": "うすい",
+    "english": "thin, weak"
+  },
+  {
+    "japanese_advance": "薄く切ります。",
+    "japanese_basic": "うすくきります。",
+    "english": "\"Cut thinly.\""
+  },
+  {
+    "japanese_advance": "この料理は味が薄いです。",
+    "japanese_basic": "このりょうりはあじがうすいです。",
+    "english": "\"This cooking has a weak flavor.\""
+  },
+  {
+    "japanese_advance": "濃い",
+    "japanese_basic": "こい",
+    "english": "dense, rich, thick"
+  },
+  {
+    "japanese_advance": "細かい",
+    "japanese_basic": "こまかい",
+    "english": "fine, small"
+  },
+  {
+    "japanese_advance": "細い",
+    "japanese_basic": "ほそい",
+    "english": "narrow"
+  },
+  {
+    "japanese_advance": "弱い",
+    "japanese_basic": "よわい",
+    "english": "weak"
+  },
+  {
+    "japanese_advance": "まず",
+    "japanese_basic": "まず",
+    "english": "at first (at beginning of a sentence)"
+  },
+  {
+    "japanese_advance": "次に",
+    "japanese_basic": "つぎに",
+    "english": "next"
+  },
+  {
+    "japanese_advance": "最後に",
+    "japanese_basic": "さいごに",
+    "english": "finally, lastly"
+  },
+  {
+    "japanese_advance": "調味料",
+    "japanese_basic": "ちょうみりょう",
+    "english": "seasonings"
+  },
+  {
+    "japanese_advance": "鍋",
+    "japanese_basic": "なべ",
+    "english": "pan"
+  },
+  {
+    "japanese_advance": "肉じゃが",
+    "japanese_basic": "にくじゃが",
+    "english": "(simmered) meat and potatoes"
+  },
+  {
+    "japanese_advance": "遠慮・する",
+    "japanese_basic": "えんりょ・する",
+    "english": "refrain from, hesitate"
+  },
+  {
+    "japanese_advance": "もちろん",
+    "japanese_basic": "もちろん",
+    "english": "of course"
+  },
+  {
+    "japanese_advance": "だいたい",
+    "japanese_basic": "だいたい",
+    "english": "mostly, most of the time"
+  },
+  {
+    "japanese_advance": "お邪魔します",
+    "japanese_basic": "おじゃまします",
+    "english": "excuse me for interrupting, excuse me for intruding"
+  },
+  {
+    "japanese_advance": "よくいらっしゃいました",
+    "japanese_basic": "よくいらっしゃいました",
+    "english": "thank you for coming"
+  }
+]

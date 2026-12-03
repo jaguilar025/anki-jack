@@ -1,0 +1,67 @@
+[
+  {
+    "japanese_advance": "予約する",
+    "japanese_basic": "よやくする",
+    "english": "reserve"
+  },
+  {
+    "japanese_advance": "旅行する",
+    "japanese_basic": "りょこうする",
+    "english": "tour, travel"
+  },
+  {
+    "japanese_advance": "紹介する",
+    "japanese_basic": "しょうかいする",
+    "english": "introduce"
+  },
+  {
+    "japanese_advance": "買い物する",
+    "japanese_basic": "かいものする",
+    "english": "shop"
+  },
+  {
+    "japanese_advance": "練習する",
+    "japanese_basic": "れんしゅうする",
+    "english": "practice"
+  },
+  {
+    "japanese_advance": "説明する",
+    "japanese_basic": "せつめいする",
+    "english": "explain"
+  },
+  {
+    "japanese_advance": "返事する",
+    "japanese_basic": "へんじする",
+    "english": "reply"
+  },
+  {
+    "japanese_advance": "電話する",
+    "japanese_basic": "でんわする",
+    "english": "call"
+  },
+  {
+    "japanese_advance": "掃除する",
+    "japanese_basic": "そうじする",
+    "english": "clean"
+  },
+  {
+    "japanese_advance": "運転する",
+    "japanese_basic": "うんてんする",
+    "english": "drive"
+  },
+  {
+    "japanese_advance": "残業する",
+    "japanese_basic": "ざんぎょうする",
+    "english": "work overtime"
+  },
+  {
+    "japanese_advance": "スポーツする",
+    "japanese_basic": "スポーツする",
+    "english": "do (sports)"
+  },
+  {
+    "japanese_advance": "洗濯する",
+    "japanese_basic": "せんたくする",
+    "english": "do laundry"
+  }
+]

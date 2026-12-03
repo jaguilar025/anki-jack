@@ -1,0 +1,227 @@
+[
+  {
+    "japanese_advance": "マンション",
+    "japanese_basic": "マンション",
+    "english": "condominium, apartment"
+  },
+  {
+    "japanese_advance": "べっそう",
+    "japanese_basic": "べっそう",
+    "english": "vacation home"
+  },
+  {
+    "japanese_advance": "応接間",
+    "japanese_basic": "おうせつま",
+    "english": "reception room, parlour"
+  },
+  {
+    "japanese_advance": "管理費",
+    "japanese_basic": "かんりひ",
+    "english": "administration cost"
+  },
+  {
+    "japanese_advance": "電気代",
+    "japanese_basic": "でんきだい",
+    "english": "electricity"
+  },
+  {
+    "japanese_advance": "⽔道",
+    "japanese_basic": "すいどう",
+    "english": "water supply"
+  },
+  {
+    "japanese_advance": "⽔道代",
+    "japanese_basic": "すいどうだい",
+    "english": "water bill"
+  },
+  {
+    "japanese_advance": "家庭",
+    "japanese_basic": "かてい",
+    "english": "household"
+  },
+  {
+    "japanese_advance": "家事",
+    "japanese_basic": "かじ",
+    "english": "house work"
+  },
+  {
+    "japanese_advance": "たな",
+    "japanese_basic": "たな",
+    "english": "shelf"
+  },
+  {
+    "japanese_advance": "とだな",
+    "japanese_basic": "とだな",
+    "english": "cupboard"
+  },
+  {
+    "japanese_advance": "押し⼊れ",
+    "japanese_basic": "おしいれ",
+    "english": "closet"
+  },
+  {
+    "japanese_advance": "たんす",
+    "japanese_basic": "たんす",
+    "english": "chest, cabinet, drawer"
+  },
+  {
+    "japanese_advance": "そうこ",
+    "japanese_basic": "そうこ",
+    "english": "storage, warehouse"
+  },
+  {
+    "japanese_advance": "かご",
+    "japanese_basic": "かご",
+    "english": "basket, hamper"
+  },
+  {
+    "japanese_advance": "⼾",
+    "japanese_basic": "と",
+    "english": "door"
+  },
+  {
+    "japanese_advance": "ゆか",
+    "japanese_basic": "ゆか",
+    "english": "flooring"
+  },
+  {
+    "japanese_advance": "畳み",
+    "japanese_basic": "たたみ",
+    "english": "TATAMI mat"
+  },
+  {
+    "japanese_advance": "布団",
+    "japanese_basic": "ふとん",
+    "english": "Japanese mattress"
+  },
+  {
+    "japanese_advance": "窓ガラス",
+    "japanese_basic": "まどガラス",
+    "english": "glass window"
+  },
+  {
+    "japanese_advance": "せんぷうき",
+    "japanese_basic": "せんぷうき",
+    "english": "electric fan"
+  },
+  {
+    "japanese_advance": "だんぼう",
+    "japanese_basic": "だんぼう",
+    "english": "heater, stove"
+  },
+  {
+    "japanese_advance": "れいぼう",
+    "japanese_basic": "れいぼう",
+    "english": "aircon"
+  },
+  {
+    "japanese_advance": "かがみ",
+    "japanese_basic": "かがみ",
+    "english": "mirror"
+  },
+  {
+    "japanese_advance": "タオル",
+    "japanese_basic": "タオル",
+    "english": "towel"
+  },
+  {
+    "japanese_advance": "ぼうはんカメラ",
+    "japanese_basic": "ぼうはんカメラ",
+    "english": "surveillance camera"
+  },
+  {
+    "japanese_advance": "番組",
+    "japanese_basic": "ばんぐみ",
+    "english": "T.V. channel/program"
+  },
+  {
+    "japanese_advance": "ひっこし",
+    "japanese_basic": "ひっこし",
+    "english": "house transfer"
+  },
+  {
+    "japanese_advance": "ひっこす",
+    "japanese_basic": "ひっこす",
+    "english": "to transfer (house)"
+  },
+  {
+    "japanese_advance": "活動",
+    "japanese_basic": "かつどう",
+    "english": "activity"
+  },
+  {
+    "japanese_advance": "はいたつ",
+    "japanese_basic": "はいたつ",
+    "english": "delivery"
+  },
+  {
+    "japanese_advance": "帰国する",
+    "japanese_basic": "きこくする",
+    "english": "to go back to one's country"
+  },
+  {
+    "japanese_advance": "訪問する",
+    "japanese_basic": "ほうもんする",
+    "english": "visitation, to visit"
+  },
+  {
+    "japanese_advance": "たずねる",
+    "japanese_basic": "たずねる",
+    "english": "to ask, inquire"
+  },
+  {
+    "japanese_advance": "さそう",
+    "japanese_basic": "さそう",
+    "english": "to invite, ask"
+  },
+  {
+    "japanese_advance": "招待する",
+    "japanese_basic": "しょうたいする",
+    "english": "invitation, to invite (event)"
+  },
+  {
+    "japanese_advance": "建てる",
+    "japanese_basic": "たてる",
+    "english": "to build"
+  },
+  {
+    "japanese_advance": "かざる",
+    "japanese_basic": "かざる",
+    "english": "to decorate"
+  },
+  {
+    "japanese_advance": "ロックする",
+    "japanese_basic": "ロックする",
+    "english": "to lock"
+  },
+  {
+    "japanese_advance": "安全な",
+    "japanese_basic": "あんぜんな",
+    "english": "safe, secure"
+  },
+  {
+    "japanese_advance": "危険な",
+    "japanese_basic": "きけんな",
+    "english": "dangerous"
+  },
+  {
+    "japanese_advance": "主に",
+    "japanese_basic": "おもに",
+    "english": "mainly, primarily"
+  },
+  {
+    "japanese_advance": "特に",
+    "japanese_basic": "とくに",
+    "english": "especially, particularly"
+  },
+  {
+    "japanese_advance": "きちんと（した）",
+    "japanese_basic": "きちんと（した）",
+    "english": "accurately, exactly"
+  },
+  {
+    "japanese_advance": "実は",
+    "japanese_basic": "じつは",
+    "english": "as a matter of fact"
+  }
+]

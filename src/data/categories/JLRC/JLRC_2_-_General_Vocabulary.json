@@ -1,0 +1,182 @@
+[
+  {
+    "japanese_advance": "病院",
+    "japanese_basic": "びょういん",
+    "english": "hospital"
+  },
+  {
+    "japanese_advance": "鞄",
+    "japanese_basic": "かばん",
+    "english": "bag"
+  },
+  {
+    "japanese_advance": "工場",
+    "japanese_basic": "こうじょう",
+    "english": "factory"
+  },
+  {
+    "japanese_advance": "携帯（電話）",
+    "japanese_basic": "けいたい（でんわ）",
+    "english": "cell phone"
+  },
+  {
+    "japanese_advance": "銀行",
+    "japanese_basic": "ぎんこう",
+    "english": "bank"
+  },
+  {
+    "japanese_advance": "電話",
+    "japanese_basic": "でんわ",
+    "english": "phone"
+  },
+  {
+    "japanese_advance": "大使館",
+    "japanese_basic": "たいしかん",
+    "english": "embassy"
+  },
+  {
+    "japanese_advance": "鍵",
+    "japanese_basic": "かぎ",
+    "english": "key"
+  },
+  {
+    "japanese_advance": "図書館",
+    "japanese_basic": "としょかん",
+    "english": "library"
+  },
+  {
+    "japanese_advance": "眼鏡",
+    "japanese_basic": "めがね",
+    "english": "eyeglasses"
+  },
+  {
+    "japanese_advance": "モール",
+    "japanese_basic": "モール",
+    "english": "mall"
+  },
+  {
+    "japanese_advance": "時計",
+    "japanese_basic": "とけい",
+    "english": "watch / clock"
+  },
+  {
+    "japanese_advance": "映画館",
+    "japanese_basic": "えいがかん",
+    "english": "movie house"
+  },
+  {
+    "japanese_advance": "テーブル",
+    "japanese_basic": "テーブル",
+    "english": "table"
+  },
+  {
+    "japanese_advance": "喫茶店 / カフェ",
+    "japanese_basic": "きっさてん / カフェ",
+    "english": "coffee shop / café"
+  },
+  {
+    "japanese_advance": "机",
+    "japanese_basic": "つくえ",
+    "english": "desk"
+  },
+  {
+    "japanese_advance": "本屋",
+    "japanese_basic": "ほんや",
+    "english": "bookstore"
+  },
+  {
+    "japanese_advance": "引き出し",
+    "japanese_basic": "ひきだし",
+    "english": "drawer"
+  },
+  {
+    "japanese_advance": "レストラン",
+    "japanese_basic": "レストラン",
+    "english": "restaurant"
+  },
+  {
+    "japanese_advance": "テレビ",
+    "japanese_basic": "テレビ",
+    "english": "television"
+  },
+  {
+    "japanese_advance": "デパート",
+    "japanese_basic": "デパート",
+    "english": "department store"
+  },
+  {
+    "japanese_advance": "椅子",
+    "japanese_basic": "いす",
+    "english": "chair"
+  },
+  {
+    "japanese_advance": "スーパー",
+    "japanese_basic": "スーパー",
+    "english": "supermarket"
+  },
+  {
+    "japanese_advance": "木",
+    "japanese_basic": "き",
+    "english": "tree"
+  },
+  {
+    "japanese_advance": "ビル",
+    "japanese_basic": "ビル",
+    "english": "building"
+  },
+  {
+    "japanese_advance": "会議室",
+    "japanese_basic": "かいぎしつ",
+    "english": "conference room"
+  },
+  {
+    "japanese_advance": "クラス",
+    "japanese_basic": "クラス",
+    "english": "class"
+  },
+  {
+    "japanese_advance": "教室",
+    "japanese_basic": "きょうしつ",
+    "english": "classroom"
+  },
+  {
+    "japanese_advance": "寮",
+    "japanese_basic": "りょう",
+    "english": "dormitory"
+  },
+  {
+    "japanese_advance": "アパート",
+    "japanese_basic": "アパート",
+    "english": "apartment"
+  },
+  {
+    "japanese_advance": "駅",
+    "japanese_basic": "えき",
+    "english": "train station"
+  },
+  {
+    "japanese_advance": "外国人",
+    "japanese_basic": "がいこくじん",
+    "english": "foreigner"
+  },
+  {
+    "japanese_advance": "両親",
+    "japanese_basic": "りょうしん",
+    "english": "parents"
+  },
+  {
+    "japanese_advance": "子供 / 子",
+    "japanese_basic": "こども / こ",
+    "english": "children / child"
+  },
+  {
+    "japanese_advance": "犬",
+    "japanese_basic": "いぬ",
+    "english": "dog"
+  },
+  {
+    "japanese_advance": "猫",
+    "japanese_basic": "ねこ",
+    "english": "cat"
+  }
+]

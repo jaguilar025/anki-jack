@@ -1,0 +1,132 @@
+[
+  {
+    "japanese_advance": "雨",
+    "japanese_basic": "あめ",
+    "english": "rain"
+  },
+  {
+    "japanese_advance": "若い",
+    "japanese_basic": "わかい",
+    "english": "young"
+  },
+  {
+    "japanese_advance": "風",
+    "japanese_basic": "かぜ",
+    "english": "wind"
+  },
+  {
+    "japanese_advance": "嫌",
+    "japanese_basic": "いや",
+    "english": "disagreeable"
+  },
+  {
+    "japanese_advance": "雪",
+    "japanese_basic": "ゆき",
+    "english": "snow"
+  },
+  {
+    "japanese_advance": "だめ",
+    "japanese_basic": "だめ",
+    "english": "no good"
+  },
+  {
+    "japanese_advance": "同じ",
+    "japanese_basic": "おなじ",
+    "english": "same"
+  },
+  {
+    "japanese_advance": "度",
+    "japanese_basic": "ど",
+    "english": "degrees (temperature, angle)"
+  },
+  {
+    "japanese_advance": "お宅",
+    "japanese_basic": "おたく",
+    "english": "house"
+  },
+  {
+    "japanese_advance": "廊下",
+    "japanese_basic": "ろうか",
+    "english": "corridor"
+  },
+  {
+    "japanese_advance": "角",
+    "japanese_basic": "かど",
+    "english": "corner"
+  },
+  {
+    "japanese_advance": "道路",
+    "japanese_basic": "どうろ",
+    "english": "road, highway"
+  },
+  {
+    "japanese_advance": "お土産",
+    "japanese_basic": "おみやげ",
+    "english": "souvenir"
+  },
+  {
+    "japanese_advance": "プール",
+    "japanese_basic": "プール",
+    "english": "swimming pool"
+  },
+  {
+    "japanese_advance": "真ん中",
+    "japanese_basic": "まんなか",
+    "english": "center"
+  },
+  {
+    "japanese_advance": "乗り場",
+    "japanese_basic": "のりば",
+    "english": "bus stop"
+  },
+  {
+    "japanese_advance": "交差点",
+    "japanese_basic": "こうさてん",
+    "english": "intersection"
+  },
+  {
+    "japanese_advance": "交番",
+    "japanese_basic": "こうばん",
+    "english": "police box"
+  },
+  {
+    "japanese_advance": "助ける",
+    "japanese_basic": "たすける",
+    "english": "help"
+  },
+  {
+    "japanese_advance": "急ぐ",
+    "japanese_basic": "いそぐ",
+    "english": "hurry"
+  },
+  {
+    "japanese_advance": "言う",
+    "japanese_basic": "いう",
+    "english": "say"
+  },
+  {
+    "japanese_advance": "思う",
+    "japanese_basic": "おもう",
+    "english": "think"
+  },
+  {
+    "japanese_advance": "合格（する）",
+    "japanese_basic": "ごうかく（する）",
+    "english": "pass a test, interview"
+  },
+  {
+    "japanese_advance": "開く",
+    "japanese_basic": "ひらく",
+    "english": "open an event"
+  },
+  {
+    "japanese_advance": "いただく",
+    "japanese_basic": "いただく",
+    "english": "receive"
+  },
+  {
+    "japanese_advance": "曲がる",
+    "japanese_basic": "まがる",
+    "english": "turn"
+  }
+]

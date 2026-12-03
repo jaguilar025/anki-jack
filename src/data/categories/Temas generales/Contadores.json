@@ -1,0 +1,77 @@
+[
+  {
+    "japanese_advance": "〜位",
+    "japanese_basic": "〜ぐらい",
+    "spanish": "aproximadamente"
+  },
+  {
+    "japanese_advance": "〜つ",
+    "japanese_basic": "〜つ",
+    "spanish": "contador general (cosas)"
+  },
+  {
+    "japanese_advance": "〜個",
+    "japanese_basic": "〜こ",
+    "spanish": "contador de objetos pequeños"
+  },
+  {
+    "japanese_advance": "〜人",
+    "japanese_basic": "〜にん",
+    "spanish": "contador de personas"
+  },
+  {
+    "japanese_advance": "〜冊",
+    "japanese_basic": "〜さつ",
+    "spanish": "contador de libros"
+  },
+  {
+    "japanese_advance": "〜本／〜ぽん／〜ぼん",
+    "japanese_basic": "〜ほん／〜ぽん／〜ぼん",
+    "spanish": "contador de cosas largas (botellas, lápices, películas)"
+  },
+  {
+    "japanese_advance": "〜枚",
+    "japanese_basic": "〜まい",
+    "spanish": "contador de cosas planas (hojas, boletos)"
+  },
+  {
+    "japanese_advance": "〜歳",
+    "japanese_basic": "〜さい",
+    "spanish": "contador de edad"
+  },
+  {
+    "japanese_advance": "いくつ",
+    "japanese_basic": "いくつ",
+    "spanish": "cuántos (contador general)"
+  },
+  {
+    "japanese_advance": "何個",
+    "japanese_basic": "なんこ",
+    "spanish": "cuántos (objetos pequeños)"
+  },
+  {
+    "japanese_advance": "何人",
+    "japanese_basic": "なんにん",
+    "spanish": "cuántas personas"
+  },
+  {
+    "japanese_advance": "何冊",
+    "japanese_basic": "なんさつ",
+    "spanish": "cuántos libros"
+  },
+  {
+    "japanese_advance": "何本",
+    "japanese_basic": "なんぼん",
+    "spanish": "cuántas cosas largas"
+  },
+  {
+    "japanese_advance": "何枚",
+    "japanese_basic": "なんまい",
+    "spanish": "cuántas cosas planas"
+  },
+  {
+    "japanese_advance": "何歳",
+    "japanese_basic": "なんさい",
+    "spanish": "qué edad, cuántos años"
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "japanese_advance": "カレンダー",
+    "japanese_basic": "カレンダー",
+    "spanish": "calendario"
+  },
+  {
+    "japanese_advance": "〜年",
+    "japanese_basic": "〜ねん",
+    "spanish": "año"
+  },
+  {
+    "japanese_advance": "〜月",
+    "japanese_basic": "〜がつ",
+    "spanish": "mes"
+  },
+  {
+    "japanese_advance": "〜日",
+    "japanese_basic": "〜にち",
+    "spanish": "día"
+  },
+  {
+    "japanese_advance": "日曜日",
+    "japanese_basic": "にちようび",
+    "spanish": "domingo"
+  },
+  {
+    "japanese_advance": "月曜日",
+    "japanese_basic": "げつようび",
+    "spanish": "lunes"
+  },
+  {
+    "japanese_advance": "火曜日",
+    "japanese_basic": "かようび",
+    "spanish": "martes"
+  },
+  {
+    "japanese_advance": "水曜日",
+    "japanese_basic": "すいようび",
+    "spanish": "miércoles"
+  },
+  {
+    "japanese_advance": "木曜日",
+    "japanese_basic": "もくようび",
+    "spanish": "jueves"
+  },
+  {
+    "japanese_advance": "金曜日",
+    "japanese_basic": "きんようび",
+    "spanish": "viernes"
+  },
+  {
+    "japanese_advance": "土曜日",
+    "japanese_basic": "どようび",
+    "spanish": "sábado"
+  },
+  {
+    "japanese_advance": "日",
+    "japanese_basic": "ひ",
+    "spanish": "día"
+  },
+  {
+    "japanese_advance": "一昨日",
+    "japanese_basic": "おととい",
+    "spanish": "anteayer"
+  },
+  {
+    "japanese_advance": "昨日",
+    "japanese_basic": "きのう",
+    "spanish": "ayer"
+  },
+  {
+    "japanese_advance": "今日",
+    "japanese_basic": "きょう",
+    "spanish": "hoy"
+  },
+  {
+    "japanese_advance": "明日",
+    "japanese_basic": "あした",
+    "spanish": "mañana"
+  },
+  {
+    "japanese_advance": "明後日",
+    "japanese_basic": "あさって",
+    "spanish": "pasado mañana"
+  },
+  {
+    "japanese_advance": "毎日",
+    "japanese_basic": "まいにち",
+    "spanish": "cada día"
+  },
+  {
+    "japanese_advance": "一月",
+    "japanese_basic": "いちがつ",
+    "spanish": "enero"
+  },
+  {
+    "japanese_advance": "二月",
+    "japanese_basic": "にがつ",
+    "spanish": "febrero"
+  },
+  {
+    "japanese_advance": "三月",
+    "japanese_basic": "さんがつ",
+    "spanish": "marzo"
+  },
+  {
+    "japanese_advance": "四月",
+    "japanese_basic": "しがつ",
+    "spanish": "abril"
+  },
+  {
+    "japanese_advance": "五月",
+    "japanese_basic": "ごがつ",
+    "spanish": "mayo"
+  },
+  {
+    "japanese_advance": "六月",
+    "japanese_basic": "ろくがつ",
+    "spanish": "junio"
+  },
+  {
+    "japanese_advance": "七月",
+    "japanese_basic": "しちがつ",
+    "spanish": "julio"
+  },
+  {
+    "japanese_advance": "八月",
+    "japanese_basic": "はちがつ",
+    "spanish": "agosto"
+  },
+  {
+    "japanese_advance": "九月",
+    "japanese_basic": "くがつ",
+    "spanish": "septiembre"
+  },
+  {
+    "japanese_advance": "十月",
+    "japanese_basic": "じゅうがつ",
+    "spanish": "octubre"
+  },
+  {
+    "japanese_advance": "十一月",
+    "japanese_basic": "じゅういちがつ",
+    "spanish": "noviembre"
+  },
+  {
+    "japanese_advance": "十二月",
+    "japanese_basic": "じゅうにがつ",
+    "spanish": "diciembre"
+  },
+  {
+    "japanese_advance": "週",
+    "japanese_basic": "しゅう",
+    "spanish": "semana"
+  },
+  {
+    "japanese_advance": "先週",
+    "japanese_basic": "せんしゅう",
+    "spanish": "la semana pasada"
+  },
+  {
+    "japanese_advance": "今週",
+    "japanese_basic": "こんしゅう",
+    "spanish": "esta semana"
+  },
+  {
+    "japanese_advance": "来週",
+    "japanese_basic": "らいしゅう",
+    "spanish": "la próxima semana"
+  },
+  {
+    "japanese_advance": "毎週",
+    "japanese_basic": "まいしゅう",
+    "spanish": "cada semana"
+  },
+  {
+    "japanese_advance": "月",
+    "japanese_basic": "げつ",
+    "spanish": "mes"
+  },
+  {
+    "japanese_advance": "先月",
+    "japanese_basic": "せんげつ",
+    "spanish": "el mes pasado"
+  },
+  {
+    "japanese_advance": "今月",
+    "japanese_basic": "こんげつ",
+    "spanish": "este mes"
+  },
+  {
+    "japanese_advance": "来月",
+    "japanese_basic": "らいげつ",
+    "spanish": "el próximo mes"
+  },
+  {
+    "japanese_advance": "毎月",
+    "japanese_basic": "まいつき",
+    "spanish": "cada mes"
+  },
+  {
+    "japanese_advance": "年",
+    "japanese_basic": "とし",
+    "spanish": "año"
+  },
+  {
+    "japanese_advance": "去年",
+    "japanese_basic": "きょねん",
+    "spanish": "el año pasado"
+  },
+  {
+    "japanese_advance": "今年",
+    "japanese_basic": "ことし",
+    "spanish": "este año"
+  },
+  {
+    "japanese_advance": "来年",
+    "japanese_basic": "らいねん",
+    "spanish": "el próximo año"
+  },
+  {
+    "japanese_advance": "毎年",
+    "japanese_basic": "まいとし",
+    "spanish": "cada año"
+  }
+]

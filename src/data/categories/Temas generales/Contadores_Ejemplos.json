@@ -1,0 +1,402 @@
+[
+  {
+    "japanese_advance": "一",
+    "japanese_basic": "いち",
+    "spanish": "1, uno"
+  },
+  {
+    "japanese_advance": "二",
+    "japanese_basic": "に",
+    "spanish": "2, dos"
+  },
+  {
+    "japanese_advance": "三",
+    "japanese_basic": "さん",
+    "spanish": "3, tres"
+  },
+  {
+    "japanese_advance": "四",
+    "japanese_basic": "よん／し",
+    "spanish": "4, cuatro"
+  },
+  {
+    "japanese_advance": "五",
+    "japanese_basic": "ご",
+    "spanish": "5, cinco"
+  },
+  {
+    "japanese_advance": "六",
+    "japanese_basic": "ろく",
+    "spanish": "6, seis"
+  },
+  {
+    "japanese_advance": "七",
+    "japanese_basic": "なな／しち",
+    "spanish": "7, siete"
+  },
+  {
+    "japanese_advance": "八",
+    "japanese_basic": "はち",
+    "spanish": "8, ocho"
+  },
+  {
+    "japanese_advance": "九",
+    "japanese_basic": "きゅう／く",
+    "spanish": "9, nueve"
+  },
+  {
+    "japanese_advance": "十",
+    "japanese_basic": "じゅう",
+    "spanish": "10, diez"
+  },
+  {
+    "japanese_advance": "一つ",
+    "japanese_basic": "ひとつ",
+    "spanish": "1, una cosas (cosas en general)"
+  },
+  {
+    "japanese_advance": "二つ",
+    "japanese_basic": "ふたつ",
+    "spanish": "2, dos cosas (cosas en general)"
+  },
+  {
+    "japanese_advance": "三つ",
+    "japanese_basic": "みっつ",
+    "spanish": "3, tres cosas (cosas en general)"
+  },
+  {
+    "japanese_advance": "四つ",
+    "japanese_basic": "よっつ",
+    "spanish": "4, cuatro cosas (cosas en general)"
+  },
+  {
+    "japanese_advance": "五つ",
+    "japanese_basic": "いつつ",
+    "spanish": "5, cinco cosas (cosas en general)"
+  },
+  {
+    "japanese_advance": "六つ",
+    "japanese_basic": "むっつ",
+    "spanish": "6, seis cosas (cosas en general)"
+  },
+  {
+    "japanese_advance": "七つ",
+    "japanese_basic": "ななつ",
+    "spanish": "7, siete cosas (cosas en general)"
+  },
+  {
+    "japanese_advance": "八つ",
+    "japanese_basic": "やっつ",
+    "spanish": "8, ocho cosas (cosas en general)"
+  },
+  {
+    "japanese_advance": "九つ",
+    "japanese_basic": "ここのつ",
+    "spanish": "9, nueve cosas (cosas en general)"
+  },
+  {
+    "japanese_advance": "十",
+    "japanese_basic": "とお",
+    "spanish": "10, diez cosas (cosas en general)"
+  },
+  {
+    "japanese_advance": "一個",
+    "japanese_basic": "いっこ",
+    "spanish": "1, una piezas (objetos pequeños)"
+  },
+  {
+    "japanese_advance": "二個",
+    "japanese_basic": "にこ",
+    "spanish": "2, dos piezas (objetos pequeños)"
+  },
+  {
+    "japanese_advance": "三個",
+    "japanese_basic": "さんこ",
+    "spanish": "3, tres piezas (objetos pequeños)"
+  },
+  {
+    "japanese_advance": "四個",
+    "japanese_basic": "よんこ",
+    "spanish": "4, cuatro piezas (objetos pequeños)"
+  },
+  {
+    "japanese_advance": "五個",
+    "japanese_basic": "ごこ",
+    "spanish": "5, cinco piezas (objetos pequeños)"
+  },
+  {
+    "japanese_advance": "六個",
+    "japanese_basic": "ろっこ",
+    "spanish": "6, seis piezas (objetos pequeños)"
+  },
+  {
+    "japanese_advance": "七個",
+    "japanese_basic": "ななこ",
+    "spanish": "7, siete piezas (objetos pequeños)"
+  },
+  {
+    "japanese_advance": "八個",
+    "japanese_basic": "はっこ",
+    "spanish": "8, ocho piezas (objetos pequeños)"
+  },
+  {
+    "japanese_advance": "九個",
+    "japanese_basic": "きゅうこ",
+    "spanish": "9, nueve piezas (objetos pequeños)"
+  },
+  {
+    "japanese_advance": "十個",
+    "japanese_basic": "じゅっこ／じっこ",
+    "spanish": "10, diez piezas (objetos pequeños)"
+  },
+  {
+    "japanese_advance": "一人",
+    "japanese_basic": "ひとり",
+    "spanish": "1, una persona"
+  },
+  {
+    "japanese_advance": "二人",
+    "japanese_basic": "ふたり",
+    "spanish": "2, dos personas"
+  },
+  {
+    "japanese_advance": "三人",
+    "japanese_basic": "さんにん",
+    "spanish": "3, tres personas"
+  },
+  {
+    "japanese_advance": "四人",
+    "japanese_basic": "よにん",
+    "spanish": "4, cuatro personas"
+  },
+  {
+    "japanese_advance": "五人",
+    "japanese_basic": "ごにん",
+    "spanish": "5, cinco personas"
+  },
+  {
+    "japanese_advance": "六人",
+    "japanese_basic": "ろくにん",
+    "spanish": "6, seis personas"
+  },
+  {
+    "japanese_advance": "七人",
+    "japanese_basic": "しちにん／ななにん",
+    "spanish": "7, siete personas"
+  },
+  {
+    "japanese_advance": "八人",
+    "japanese_basic": "はちにん",
+    "spanish": "8, ocho personas"
+  },
+  {
+    "japanese_advance": "九人",
+    "japanese_basic": "きゅうにん",
+    "spanish": "9, nueve personas"
+  },
+  {
+    "japanese_advance": "十人",
+    "japanese_basic": "じゅうにん",
+    "spanish": "10, diez personas"
+  },
+  {
+    "japanese_advance": "一冊",
+    "japanese_basic": "いっさつ",
+    "spanish": "1, un libro"
+  },
+  {
+    "japanese_advance": "二冊",
+    "japanese_basic": "にさつ",
+    "spanish": "2, dos libros"
+  },
+  {
+    "japanese_advance": "三冊",
+    "japanese_basic": "さんさつ",
+    "spanish": "3, tres libros"
+  },
+  {
+    "japanese_advance": "四冊",
+    "japanese_basic": "よんさつ",
+    "spanish": "4, cuatro libros"
+  },
+  {
+    "japanese_advance": "五冊",
+    "japanese_basic": "ごさつ",
+    "spanish": "5, cinco libros"
+  },
+  {
+    "japanese_advance": "六冊",
+    "japanese_basic": "ろくさつ",
+    "spanish": "6, seis libros"
+  },
+  {
+    "japanese_advance": "七冊",
+    "japanese_basic": "ななさつ",
+    "spanish": "7, siete libros"
+  },
+  {
+    "japanese_advance": "八冊",
+    "japanese_basic": "はっさつ",
+    "spanish": "8, ocho libros"
+  },
+  {
+    "japanese_advance": "九冊",
+    "japanese_basic": "きゅうさつ",
+    "spanish": "9, nueve libros"
+  },
+  {
+    "japanese_advance": "十冊",
+    "japanese_basic": "じゅっさつ／じっさつ",
+    "spanish": "10, diez libros"
+  },
+  {
+    "japanese_advance": "一本",
+    "japanese_basic": "いっぽん",
+    "spanish": "1, una cosa larga"
+  },
+  {
+    "japanese_advance": "二本",
+    "japanese_basic": "にほん",
+    "spanish": "2, dos cosas largas"
+  },
+  {
+    "japanese_advance": "三本",
+    "japanese_basic": "さんぼん",
+    "spanish": "3, tres cosas largas"
+  },
+  {
+    "japanese_advance": "四本",
+    "japanese_basic": "よんほん",
+    "spanish": "4, cuatro cosas largas"
+  },
+  {
+    "japanese_advance": "五本",
+    "japanese_basic": "ごほん",
+    "spanish": "5, cinco cosas largas"
+  },
+  {
+    "japanese_advance": "六本",
+    "japanese_basic": "ろっぽん",
+    "spanish": "6, seis cosas largas"
+  },
+  {
+    "japanese_advance": "七本",
+    "japanese_basic": "ななほん",
+    "spanish": "7, siete cosas largas"
+  },
+  {
+    "japanese_advance": "八本",
+    "japanese_basic": "はっぽん",
+    "spanish": "8, ocho cosas largas"
+  },
+  {
+    "japanese_advance": "九本",
+    "japanese_basic": "きゅうほん",
+    "spanish": "9, nueve cosas largas"
+  },
+  {
+    "japanese_advance": "十本",
+    "japanese_basic": "じゅっぽん／じっぽん",
+    "spanish": "10, diez cosas largas"
+  },
+  {
+    "japanese_advance": "一枚",
+    "japanese_basic": "いちまい",
+    "spanish": "1, una hoja (plana)"
+  },
+  {
+    "japanese_advance": "二枚",
+    "japanese_basic": "にまい",
+    "spanish": "2, dos hojas (planas)"
+  },
+  {
+    "japanese_advance": "三枚",
+    "japanese_basic": "さんまい",
+    "spanish": "3, tres hojas (planas)"
+  },
+  {
+    "japanese_advance": "四枚",
+    "japanese_basic": "よんまい",
+    "spanish": "4, cuatro hojas (planas)"
+  },
+  {
+    "japanese_advance": "五枚",
+    "japanese_basic": "ごまい",
+    "spanish": "5, cinco hojas (planas)"
+  },
+  {
+    "japanese_advance": "六枚",
+    "japanese_basic": "ろくまい",
+    "spanish": "6, seis hojas (planas)"
+  },
+  {
+    "japanese_advance": "七枚",
+    "japanese_basic": "ななまい",
+    "spanish": "7, siete hojas (planas)"
+  },
+  {
+    "japanese_advance": "八枚",
+    "japanese_basic": "はちまい",
+    "spanish": "8, ocho hojas (planas)"
+  },
+  {
+    "japanese_advance": "九枚",
+    "japanese_basic": "きゅうまい",
+    "spanish": "9, nueve hojas (planas)"
+  },
+  {
+    "japanese_advance": "十枚",
+    "japanese_basic": "じゅうまい",
+    "spanish": "10, diez hojas (planas)"
+  },
+  {
+    "japanese_advance": "一歳",
+    "japanese_basic": "いっさい",
+    "spanish": "1, un año (de edad)"
+  },
+  {
+    "japanese_advance": "二歳",
+    "japanese_basic": "にさい",
+    "spanish": "2, dos años (de edad)"
+  },
+  {
+    "japanese_advance": "三歳",
+    "japanese_basic": "さんさい",
+    "spanish": "3, tres años (de edad)"
+  },
+  {
+    "japanese_advance": "四歳",
+    "japanese_basic": "よんさい",
+    "spanish": "4, cuatro años (de edad)"
+  },
+  {
+    "japanese_advance": "五歳",
+    "japanese_basic": "ごさい",
+    "spanish": "5, cinco años (de edad)"
+  },
+  {
+    "japanese_advance": "六歳",
+    "japanese_basic": "ろくさい",
+    "spanish": "6, seis años (de edad)"
+  },
+  {
+    "japanese_advance": "七歳",
+    "japanese_basic": "ななさい",
+    "spanish": "7, siete años (de edad)"
+  },
+  {
+    "japanese_advance": "八歳",
+    "japanese_basic": "はっさい",
+    "spanish": "8, ocho años (de edad)"
+  },
+  {
+    "japanese_advance": "九歳",
+    "japanese_basic": "きゅうさい",
+    "spanish": "9, nueve años (de edad)"
+  },
+  {
+    "japanese_advance": "十歳",
+    "japanese_basic": "じゅっさい／じっさい",
+    "spanish": "10, diez años (de edad)"
+  }
+]

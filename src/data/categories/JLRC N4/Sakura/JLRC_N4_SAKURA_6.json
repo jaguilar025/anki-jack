@@ -1,0 +1,227 @@
+[
+  {
+    "japanese_advance": "興味",
+    "japanese_basic": "きょうみ",
+    "english": "interests"
+  },
+  {
+    "japanese_advance": "趣味",
+    "japanese_basic": "しゅみ",
+    "english": "hobby"
+  },
+  {
+    "japanese_advance": "楽しみ",
+    "japanese_basic": "たのしみ",
+    "english": "enjoyment, pleasure"
+  },
+  {
+    "japanese_advance": "読書",
+    "japanese_basic": "どくしょ",
+    "english": "reading"
+  },
+  {
+    "japanese_advance": "海外旅⾏",
+    "japanese_basic": "かいがいりょこう",
+    "english": "foreign travel"
+  },
+  {
+    "japanese_advance": "⽇記",
+    "japanese_basic": "にっき",
+    "english": "diary"
+  },
+  {
+    "japanese_advance": "⾒学",
+    "japanese_basic": "けんがく",
+    "english": "field trip, study tour"
+  },
+  {
+    "japanese_advance": "スーツケース",
+    "japanese_basic": "スーツケース",
+    "english": "suitcase"
+  },
+  {
+    "japanese_advance": "国際",
+    "japanese_basic": "こくさい",
+    "english": "international"
+  },
+  {
+    "japanese_advance": "出発する",
+    "japanese_basic": "しゅっぱつする",
+    "english": "departure, to depart"
+  },
+  {
+    "japanese_advance": "到着する",
+    "japanese_basic": "とうちゃくする",
+    "english": "arrival, to arrive"
+  },
+  {
+    "japanese_advance": "⾒物する",
+    "japanese_basic": "けんぶつする",
+    "english": "sightseeing"
+  },
+  {
+    "japanese_advance": "下宿する",
+    "japanese_basic": "げしゅくする",
+    "english": "boarding, to stay in a lodge"
+  },
+  {
+    "japanese_advance": "釣り",
+    "japanese_basic": "つり",
+    "english": "fishing"
+  },
+  {
+    "japanese_advance": "釣る",
+    "japanese_basic": "つる",
+    "english": "to fish"
+  },
+  {
+    "japanese_advance": "連れる",
+    "japanese_basic": "つれる",
+    "english": "to lead, take"
+  },
+  {
+    "japanese_advance": "キャンセル（する）",
+    "japanese_basic": "キャンセル（する）",
+    "english": "cancellation, to cancel"
+  },
+  {
+    "japanese_advance": "迎えに⾏く",
+    "japanese_basic": "むかえにいく",
+    "english": "to go and meet someone"
+  },
+  {
+    "japanese_advance": "迎える",
+    "japanese_basic": "むかえる",
+    "english": "to go out to meet"
+  },
+  {
+    "japanese_advance": "案内する",
+    "japanese_basic": "あんないする",
+    "english": "information, to guide"
+  },
+  {
+    "japanese_advance": "迷う",
+    "japanese_basic": "まよう",
+    "english": "to be puzzled"
+  },
+  {
+    "japanese_advance": "選⼿",
+    "japanese_basic": "せんしゅ",
+    "english": "player"
+  },
+  {
+    "japanese_advance": "運動場",
+    "japanese_basic": "うんどうじょう",
+    "english": "sports ground"
+  },
+  {
+    "japanese_advance": "体育館",
+    "japanese_basic": "たいいくかん",
+    "english": "gymnasium"
+  },
+  {
+    "japanese_advance": "ジム",
+    "japanese_basic": "ジム",
+    "english": "gym"
+  },
+  {
+    "japanese_advance": "スキー場",
+    "japanese_basic": "スキーじょう",
+    "english": "ski resort/area"
+  },
+  {
+    "japanese_advance": "柔道",
+    "japanese_basic": "じゅうどう",
+    "english": "Judo"
+  },
+  {
+    "japanese_advance": "たっきゅう",
+    "japanese_basic": "たっきゅう",
+    "english": "pingpong"
+  },
+  {
+    "japanese_advance": "ミス",
+    "japanese_basic": "ミス",
+    "english": "miss, error"
+  },
+  {
+    "japanese_advance": "勝つ",
+    "japanese_basic": "かつ",
+    "english": "to win"
+  },
+  {
+    "japanese_advance": "負ける",
+    "japanese_basic": "まける",
+    "english": "to lose, be defeated"
+  },
+  {
+    "japanese_advance": "成功する",
+    "japanese_basic": "せいこう（する）",
+    "english": "success"
+  },
+  {
+    "japanese_advance": "失敗する",
+    "japanese_basic": "しっぱい（する）",
+    "english": "failure, to fail"
+  },
+  {
+    "japanese_advance": "応援する",
+    "japanese_basic": "おうえんする",
+    "english": "support, to support/cheer"
+  },
+  {
+    "japanese_advance": "叫ぶ",
+    "japanese_basic": "さけぶ",
+    "english": "to shout, cry"
+  },
+  {
+    "japanese_advance": "⽔泳する",
+    "japanese_basic": "すいえい（する）",
+    "english": "swimming, to swim"
+  },
+  {
+    "japanese_advance": "投げる",
+    "japanese_basic": "なげる",
+    "english": "to throw"
+  },
+  {
+    "japanese_advance": "たたく",
+    "japanese_basic": "たたく",
+    "english": "to strike, to clap"
+  },
+  {
+    "japanese_advance": "すべる",
+    "japanese_basic": "すべる",
+    "english": "to slide (ski), slip (fall)"
+  },
+  {
+    "japanese_advance": "やった！",
+    "japanese_basic": "やった！",
+    "english": "to do, accomplish"
+  },
+  {
+    "japanese_advance": "⼈気がある",
+    "japanese_basic": "にんきがある",
+    "english": "be famous, be popular"
+  },
+  {
+    "japanese_advance": "やっと",
+    "japanese_basic": "やっと",
+    "english": "at last, at length"
+  },
+  {
+    "japanese_advance": "きっと",
+    "japanese_basic": "きっと",
+    "english": "surely, certainly"
+  },
+  {
+    "japanese_advance": "絶対に",
+    "japanese_basic": "ぜったいに",
+    "english": "absolutely"
+  },
+  {
+    "japanese_advance": "必ず",
+    "japanese_basic": "かならず",
+    "english": "without fail, necessarily"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "japanese_advance": "ホテル",
+    "japanese_basic": "ホテル",
+    "english": "hotel"
+  },
+  {
+    "japanese_advance": "シャワー",
+    "japanese_basic": "シャワー",
+    "english": "shower"
+  },
+  {
+    "japanese_advance": "お風呂",
+    "japanese_basic": "おふろ",
+    "english": "bathtub"
+  },
+  {
+    "japanese_advance": "花瓶",
+    "japanese_basic": "かびん",
+    "english": "vase"
+  },
+  {
+    "japanese_advance": "ドア",
+    "japanese_basic": "ドア",
+    "english": "door"
+  },
+  {
+    "japanese_advance": "窓",
+    "japanese_basic": "まど",
+    "english": "window"
+  },
+  {
+    "japanese_advance": "箱",
+    "japanese_basic": "はこ",
+    "english": "box"
+  },
+  {
+    "japanese_advance": "葉書",
+    "japanese_basic": "はがき",
+    "english": "post card"
+  },
+  {
+    "japanese_advance": "封筒",
+    "japanese_basic": "ふうとう",
+    "english": "envelope"
+  },
+  {
+    "japanese_advance": "忘れ物",
+    "japanese_basic": "わすれもの",
+    "english": "lost item"
+  },
+  {
+    "japanese_advance": "送る",
+    "japanese_basic": "おくる",
+    "english": "send"
+  },
+  {
+    "japanese_advance": "取る",
+    "japanese_basic": "とる",
+    "english": "take"
+  },
+  {
+    "japanese_advance": "考える",
+    "japanese_basic": "かんがえる",
+    "english": "think about"
+  },
+  {
+    "japanese_advance": "留学（する）",
+    "japanese_basic": "りゅうがく（する）",
+    "english": "studying abroad"
+  },
+  {
+    "japanese_advance": "質問（する）",
+    "japanese_basic": "しつもん（する）",
+    "english": "ask, question"
+  },
+  {
+    "japanese_advance": "うるさい",
+    "japanese_basic": "うるさい",
+    "english": "noisy"
+  },
+  {
+    "japanese_advance": "先（に）",
+    "japanese_basic": "さき（に）",
+    "english": "ahead"
+  },
+  {
+    "japanese_advance": "住む",
+    "japanese_basic": "すむ",
+    "english": "live, reside"
+  },
+  {
+    "japanese_advance": "泊まる",
+    "japanese_basic": "とまる",
+    "english": "stay"
+  },
+  {
+    "japanese_advance": "着く",
+    "japanese_basic": "つく",
+    "english": "arrive"
+  },
+  {
+    "japanese_advance": "勤める",
+    "japanese_basic": "つとめる",
+    "english": "work (for)"
+  },
+  {
+    "japanese_advance": "乗る",
+    "japanese_basic": "のる",
+    "english": "ride"
+  },
+  {
+    "japanese_advance": "会う",
+    "japanese_basic": "あう",
+    "english": "meet"
+  },
+  {
+    "japanese_advance": "置く",
+    "japanese_basic": "おく",
+    "english": "put, place"
+  },
+  {
+    "japanese_advance": "入る",
+    "japanese_basic": "はいる",
+    "english": "enter"
+  },
+  {
+    "japanese_advance": "磨く",
+    "japanese_basic": "みがく",
+    "english": "brush"
+  },
+  {
+    "japanese_advance": "浴びる",
+    "japanese_basic": "あびる",
+    "english": "take a shower"
+  },
+  {
+    "japanese_advance": "お風呂に入る",
+    "japanese_basic": "おふろにはいる",
+    "english": "take a bath"
+  },
+  {
+    "japanese_advance": "登る",
+    "japanese_basic": "のぼる",
+    "english": "climb"
+  },
+  {
+    "japanese_advance": "入れる",
+    "japanese_basic": "いれる",
+    "english": "insert, put in"
+  }
+]

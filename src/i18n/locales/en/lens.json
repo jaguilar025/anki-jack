@@ -1,0 +1,43 @@
+{
+  "camera": "Camera",
+  "gallery": "Gallery",
+  "open": "Open",
+  "hubDesc": "Tools to understand Japanese text from a photo.",
+  "tools": {
+    "furigana": {
+      "title": "Furigana",
+      "description": "Take or choose a photo of Japanese text and see the same text with furigana over the kanji, ready to select and copy."
+    },
+    "kanji": {
+      "title": "Identify kanji",
+      "description": "Point at a kanji to see its details (N5 kanji)."
+    },
+    "words": {
+      "title": "Words",
+      "description": "Scan Japanese text and tap any word to hear it, see its furigana, translate it or copy it."
+    }
+  },
+  "processing": "Reading the text…",
+  "furigana": "Furigana",
+  "clean": "Clean text",
+  "copyAll": "Copy all",
+  "copied": "Copied!",
+  "zoomIn": "Zoom in",
+  "zoomOut": "Zoom out",
+  "errors": {
+    "vision": "The text recognition service rejected the request.",
+    "config": "Text recognition isn't configured on the server.",
+    "noText": "No text was found in the photo.",
+    "generic": "Couldn't process the photo."
+  },
+  "words": {
+    "ready": "Done. Tap a word in the text.",
+    "hint": "Tap a word",
+    "listen": "Listen",
+    "translate": "Translate",
+    "translating": "Translating…",
+    "copy": "Copy",
+    "dictionary": "Dictionary form",
+    "translateError": "Couldn't translate the word."
+  }
+}

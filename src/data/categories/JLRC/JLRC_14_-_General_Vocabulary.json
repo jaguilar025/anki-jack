@@ -1,0 +1,157 @@
+[
+  {
+    "japanese_advance": "服",
+    "japanese_basic": "ふく",
+    "english": "clothes"
+  },
+  {
+    "japanese_advance": "洋服",
+    "japanese_basic": "ようふく",
+    "english": "western style clothes"
+  },
+  {
+    "japanese_advance": "シャツ",
+    "japanese_basic": "シャツ",
+    "english": "shirt"
+  },
+  {
+    "japanese_advance": "Yシャツ",
+    "japanese_basic": "Yシャツ",
+    "english": "(white) shirt"
+  },
+  {
+    "japanese_advance": "背広",
+    "japanese_basic": "せびろ",
+    "english": "suit"
+  },
+  {
+    "japanese_advance": "セーター",
+    "japanese_basic": "セーター",
+    "english": "sweater"
+  },
+  {
+    "japanese_advance": "コート",
+    "japanese_basic": "コート",
+    "english": "coat"
+  },
+  {
+    "japanese_advance": "オーバー",
+    "japanese_basic": "オーバー",
+    "english": "overcoat"
+  },
+  {
+    "japanese_advance": "上着",
+    "japanese_basic": "うわぎ",
+    "english": "jacket"
+  },
+  {
+    "japanese_advance": "下着",
+    "japanese_basic": "したぎ",
+    "english": "underwear"
+  },
+  {
+    "japanese_advance": "ズボン・パンツ",
+    "japanese_basic": "ズボン・パンツ",
+    "english": "pants"
+  },
+  {
+    "japanese_advance": "スカート",
+    "japanese_basic": "スカート",
+    "english": "skirt"
+  },
+  {
+    "japanese_advance": "スリッパ",
+    "japanese_basic": "スリッパ",
+    "english": "slippers"
+  },
+  {
+    "japanese_advance": "靴",
+    "japanese_basic": "くつ",
+    "english": "shoes"
+  },
+  {
+    "japanese_advance": "靴下",
+    "japanese_basic": "くつした",
+    "english": "socks"
+  },
+  {
+    "japanese_advance": "帽子",
+    "japanese_basic": "ぼうし",
+    "english": "hat"
+  },
+  {
+    "japanese_advance": "ネクタイ",
+    "japanese_basic": "ネクタイ",
+    "english": "necktie"
+  },
+  {
+    "japanese_advance": "ハンカチ",
+    "japanese_basic": "ハンカチ",
+    "english": "handkerchief"
+  },
+  {
+    "japanese_advance": "ベルト",
+    "japanese_basic": "ベルト",
+    "english": "belt"
+  },
+  {
+    "japanese_advance": "ポケット",
+    "japanese_basic": "ポケット",
+    "english": "pocket"
+  },
+  {
+    "japanese_advance": "サングラス",
+    "japanese_basic": "サングラス",
+    "english": "sunglasses"
+  },
+  {
+    "japanese_advance": "イヤリング",
+    "japanese_basic": "イヤリング",
+    "english": "earrings"
+  },
+  {
+    "japanese_advance": "ネックレス",
+    "japanese_basic": "ネックレス",
+    "english": "necklace"
+  },
+  {
+    "japanese_advance": "指輪",
+    "japanese_basic": "ゆびわ",
+    "english": "ring"
+  },
+  {
+    "japanese_advance": "着る",
+    "japanese_basic": "きる",
+    "english": "wear (upper garment)"
+  },
+  {
+    "japanese_advance": "はく",
+    "japanese_basic": "はく",
+    "english": "wear (lower garment)"
+  },
+  {
+    "japanese_advance": "かぶる",
+    "japanese_basic": "かぶる",
+    "english": "wear (hat)"
+  },
+  {
+    "japanese_advance": "（眼鏡を）かける",
+    "japanese_basic": "（めがねを）かける",
+    "english": "wear (glasses)"
+  },
+  {
+    "japanese_advance": "（ネクタイを）しめる",
+    "japanese_basic": "（ネクタイを）しめる",
+    "english": "wear (necktie, belt)"
+  },
+  {
+    "japanese_advance": "脱ぐ",
+    "japanese_basic": "ぬぐ",
+    "english": "take off (clothes)"
+  },
+  {
+    "japanese_advance": "外す",
+    "japanese_basic": "はずす",
+    "english": "remove"
+  }
+]

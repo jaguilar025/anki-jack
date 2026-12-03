@@ -1,0 +1,212 @@
+[
+  {
+    "japanese_advance": "文化",
+    "japanese_basic": "ぶんか",
+    "english": "culture"
+  },
+  {
+    "japanese_advance": "歴史",
+    "japanese_basic": "れきし",
+    "english": "history"
+  },
+  {
+    "japanese_advance": "習慣",
+    "japanese_basic": "しゅうかん",
+    "english": "habit, custom"
+  },
+  {
+    "japanese_advance": "伝統",
+    "japanese_basic": "でんとう",
+    "english": "tradition"
+  },
+  {
+    "japanese_advance": "茶道",
+    "japanese_basic": "さどう",
+    "english": "tea ceremony"
+  },
+  {
+    "japanese_advance": "踊り",
+    "japanese_basic": "おどり",
+    "english": "dance"
+  },
+  {
+    "japanese_advance": "折り紙",
+    "japanese_basic": "おりがみ",
+    "english": "paper folding"
+  },
+  {
+    "japanese_advance": "たいこ",
+    "japanese_basic": "たいこ",
+    "english": "drum"
+  },
+  {
+    "japanese_advance": "おみくじ",
+    "japanese_basic": "おみくじ",
+    "english": "fortune slip"
+  },
+  {
+    "japanese_advance": "生け花",
+    "japanese_basic": "いけばな",
+    "english": "flower arrangement"
+  },
+  {
+    "japanese_advance": "展覧会",
+    "japanese_basic": "てんらんかい",
+    "english": "exhibition"
+  },
+  {
+    "japanese_advance": "おもちゃ",
+    "japanese_basic": "おもちゃ",
+    "english": "toy"
+  },
+  {
+    "japanese_advance": "人形",
+    "japanese_basic": "にんぎょう",
+    "english": "doll"
+  },
+  {
+    "japanese_advance": "ベル",
+    "japanese_basic": "ベル",
+    "english": "bell"
+  },
+  {
+    "japanese_advance": "神社",
+    "japanese_basic": "じんじゃ",
+    "english": "Shinto shrine"
+  },
+  {
+    "japanese_advance": "神・神様",
+    "japanese_basic": "かみ・かみさま",
+    "english": "God"
+  },
+  {
+    "japanese_advance": "うわさ",
+    "japanese_basic": "うわさ",
+    "english": "rumor"
+  },
+  {
+    "japanese_advance": "ひみつ",
+    "japanese_basic": "ひみつ",
+    "english": "secret"
+  },
+  {
+    "japanese_advance": "原因",
+    "japanese_basic": "げんいん",
+    "english": "cause"
+  },
+  {
+    "japanese_advance": "話",
+    "japanese_basic": "はなし",
+    "english": "story, talk"
+  },
+  {
+    "japanese_advance": "冗談",
+    "japanese_basic": "じょうだん",
+    "english": "joke"
+  },
+  {
+    "japanese_advance": "お勧め",
+    "japanese_basic": "おすすめ",
+    "english": "recommendation"
+  },
+  {
+    "japanese_advance": "夢",
+    "japanese_basic": "ゆめ",
+    "english": "dream"
+  },
+  {
+    "japanese_advance": "祈る",
+    "japanese_basic": "いのる",
+    "english": "to pray"
+  },
+  {
+    "japanese_advance": "なれる",
+    "japanese_basic": "なれる",
+    "english": "to get used to"
+  },
+  {
+    "japanese_advance": "喜ぶ",
+    "japanese_basic": "よろこぶ",
+    "english": "to be happy"
+  },
+  {
+    "japanese_advance": "誤る",
+    "japanese_basic": "あやまる",
+    "english": "to apologize"
+  },
+  {
+    "japanese_advance": "生きる",
+    "japanese_basic": "いきる",
+    "english": "to live"
+  },
+  {
+    "japanese_advance": "し終わる",
+    "japanese_basic": "しおわる",
+    "english": "to finish, accomplish"
+  },
+  {
+    "japanese_advance": "片づける・片づく",
+    "japanese_basic": "かたづける・かたづく",
+    "english": "to arrange, declutter"
+  },
+  {
+    "japanese_advance": "見つける・見つかる",
+    "japanese_basic": "みつける・みつかる",
+    "english": "to find, be found"
+  },
+  {
+    "japanese_advance": "触る",
+    "japanese_basic": "さわる",
+    "english": "to touch, feel"
+  },
+  {
+    "japanese_advance": "素晴らしい",
+    "japanese_basic": "すばらしい",
+    "english": "lovely, wonderful"
+  },
+  {
+    "japanese_advance": "見事な",
+    "japanese_basic": "みごとな",
+    "english": "splendid, admirable"
+  },
+  {
+    "japanese_advance": "さかんな",
+    "japanese_basic": "さかんな",
+    "english": "prosperous, popular"
+  },
+  {
+    "japanese_advance": "小さな・大きな",
+    "japanese_basic": "ちいさな・おおきな",
+    "english": "small / big"
+  },
+  {
+    "japanese_advance": "熱心な",
+    "japanese_basic": "ねっしんな",
+    "english": "enthusiastic, zealous"
+  },
+  {
+    "japanese_advance": "不思議な",
+    "japanese_basic": "ふしぎな",
+    "english": "mysterious, strange"
+  },
+  {
+    "japanese_advance": "それぞれ",
+    "japanese_basic": "それぞれ",
+    "english": "each, every, respectively"
+  },
+  {
+    "japanese_advance": "すっかり",
+    "japanese_basic": "すっかり",
+    "english": "all, completely"
+  },
+  {
+    "japanese_advance": "へいき",
+    "japanese_basic": "へいき",
+    "english": "cool, composed, calm"
+  },
+  {
+    "japanese_advance": "ばかり",
+    "japanese_basic": "ばかり",
+    "english": "just, only"
+  }
+]

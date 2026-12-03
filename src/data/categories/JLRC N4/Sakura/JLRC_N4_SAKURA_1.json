@@ -1,0 +1,232 @@
+[
+  {
+    "japanese_advance": "僕",
+    "japanese_basic": "ぼく",
+    "english": "I"
+  },
+  {
+    "japanese_advance": "君",
+    "japanese_basic": "きみ",
+    "english": "you"
+  },
+  {
+    "japanese_advance": "⾃分",
+    "japanese_basic": "じぶん",
+    "english": "oneself"
+  },
+  {
+    "japanese_advance": "〜たち",
+    "japanese_basic": "〜たち",
+    "english": "plural suffix"
+  },
+  {
+    "japanese_advance": "ひとたち",
+    "japanese_basic": "ひとたち",
+    "english": "people"
+  },
+  {
+    "japanese_advance": "わたしたち",
+    "japanese_basic": "わたしたち",
+    "english": "we"
+  },
+  {
+    "japanese_advance": "相⼿",
+    "japanese_basic": "あいて",
+    "english": "counterpart, the other person, the other party"
+  },
+  {
+    "japanese_advance": "客",
+    "japanese_basic": "きゃく",
+    "english": "customer"
+  },
+  {
+    "japanese_advance": "担当者",
+    "japanese_basic": "たんとうしゃ",
+    "english": "person in charge"
+  },
+  {
+    "japanese_advance": "⼥性",
+    "japanese_basic": "じょせい",
+    "english": "woman, female"
+  },
+  {
+    "japanese_advance": "男性",
+    "japanese_basic": "だんせい",
+    "english": "man, male"
+  },
+  {
+    "japanese_advance": "後輩",
+    "japanese_basic": "こうはい",
+    "english": "junior (at work, school, etc)"
+  },
+  {
+    "japanese_advance": "先輩",
+    "japanese_basic": "せんぱい",
+    "english": "senior (at work, school, etc)"
+  },
+  {
+    "japanese_advance": "メンバー",
+    "japanese_basic": "メンバー",
+    "english": "member"
+  },
+  {
+    "japanese_advance": "迷⼦",
+    "japanese_basic": "まいご",
+    "english": "lost child"
+  },
+  {
+    "japanese_advance": "⼈⼝",
+    "japanese_basic": "じんこう",
+    "english": "population"
+  },
+  {
+    "japanese_advance": "⼈数",
+    "japanese_basic": "にんずう",
+    "english": "number of people"
+  },
+  {
+    "japanese_advance": "おかげ（で）",
+    "japanese_basic": "おかげ（で）",
+    "english": "thanks to (+)"
+  },
+  {
+    "japanese_advance": "せい（で）",
+    "japanese_basic": "せい（で）",
+    "english": "due to (-)"
+  },
+  {
+    "japanese_advance": "遅れる",
+    "japanese_basic": "おくれる",
+    "english": "to be late"
+  },
+  {
+    "japanese_advance": "間に合う",
+    "japanese_basic": "まにあう",
+    "english": "to be on time"
+  },
+  {
+    "japanese_advance": "時間がたつ",
+    "japanese_basic": "（じかんが）たつ",
+    "english": "time passes"
+  },
+  {
+    "japanese_advance": "まだ〜している",
+    "japanese_basic": "まだ〜している",
+    "english": "still doing~"
+  },
+  {
+    "japanese_advance": "昼間",
+    "japanese_basic": "ひるま",
+    "english": "daytime"
+  },
+  {
+    "japanese_advance": "夜中",
+    "japanese_basic": "よなか",
+    "english": "middle of the night"
+  },
+  {
+    "japanese_advance": "先⽇",
+    "japanese_basic": "せんじつ",
+    "english": "the other day"
+  },
+  {
+    "japanese_advance": "数⽇前",
+    "japanese_basic": "すうじつまえ",
+    "english": "a few days ago"
+  },
+  {
+    "japanese_advance": "明⽇",
+    "japanese_basic": "あす",
+    "english": "tomorrow"
+  },
+  {
+    "japanese_advance": "⽇々",
+    "japanese_basic": "ひび",
+    "english": "daily, day after day"
+  },
+  {
+    "japanese_advance": "時代",
+    "japanese_basic": "じだい",
+    "english": "era, period"
+  },
+  {
+    "japanese_advance": "将来",
+    "japanese_basic": "しょうらい",
+    "english": "future"
+  },
+  {
+    "japanese_advance": "過去",
+    "japanese_basic": "かこ",
+    "english": "past"
+  },
+  {
+    "japanese_advance": "昔",
+    "japanese_basic": "むかし",
+    "english": "long time ago"
+  },
+  {
+    "japanese_advance": "以前",
+    "japanese_basic": "いぜん",
+    "english": "before, previous"
+  },
+  {
+    "japanese_advance": "もうすぐ",
+    "japanese_basic": "もうすぐ",
+    "english": "very soon"
+  },
+  {
+    "japanese_advance": "しばらく",
+    "japanese_basic": "しばらく",
+    "english": "in a short while"
+  },
+  {
+    "japanese_advance": "初めて",
+    "japanese_basic": "はじめて",
+    "english": "for the first time"
+  },
+  {
+    "japanese_advance": "さっき",
+    "japanese_basic": "さっき",
+    "english": "some time ago"
+  },
+  {
+    "japanese_advance": "このごろ",
+    "japanese_basic": "このごろ",
+    "english": "nowadays"
+  },
+  {
+    "japanese_advance": "早めに",
+    "japanese_basic": "はやめに",
+    "english": "ahead of time"
+  },
+  {
+    "japanese_advance": "今度",
+    "japanese_basic": "こんど",
+    "english": "next time"
+  },
+  {
+    "japanese_advance": "急に",
+    "japanese_basic": "きゅうに",
+    "english": "urgently"
+  },
+  {
+    "japanese_advance": "突然",
+    "japanese_basic": "とつぜん",
+    "english": "suddenly"
+  },
+  {
+    "japanese_advance": "いつか",
+    "japanese_basic": "いつか",
+    "english": "someday"
+  },
+  {
+    "japanese_advance": "たまに",
+    "japanese_basic": "たまに",
+    "english": "once in a while, occasionally"
+  },
+  {
+    "japanese_advance": "ほとんど",
+    "japanese_basic": "ほとんど",
+    "english": "almost, mostly"
+  }
+]

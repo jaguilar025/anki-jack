@@ -1,0 +1,197 @@
+[
+  {
+    "japanese_advance": "時間",
+    "japanese_basic": "じかん",
+    "spanish": "tiempo, hora"
+  },
+  {
+    "japanese_advance": "朝",
+    "japanese_basic": "あさ",
+    "spanish": "mañana (temprano)"
+  },
+  {
+    "japanese_advance": "昼",
+    "japanese_basic": "ひる",
+    "spanish": "mediodía, día"
+  },
+  {
+    "japanese_advance": "夜",
+    "japanese_basic": "よる",
+    "spanish": "noche"
+  },
+  {
+    "japanese_advance": "午前",
+    "japanese_basic": "ごぜん",
+    "spanish": "a.m., mañana"
+  },
+  {
+    "japanese_advance": "午後",
+    "japanese_basic": "ごご",
+    "spanish": "p.m., tarde"
+  },
+  {
+    "japanese_advance": "いつ",
+    "japanese_basic": "いつ",
+    "spanish": "cuando?"
+  },
+  {
+    "japanese_advance": "何時",
+    "japanese_basic": "なんじ",
+    "spanish": "qué hora"
+  },
+  {
+    "japanese_advance": "〜時",
+    "japanese_basic": "〜じ",
+    "spanish": "en punto"
+  },
+  {
+    "japanese_advance": "〜半",
+    "japanese_basic": "〜はん",
+    "spanish": "y media"
+  },
+  {
+    "japanese_advance": "〜分",
+    "japanese_basic": "〜ふん／〜ぷん",
+    "spanish": "minuto(s)"
+  },
+  {
+    "japanese_advance": "〜ごろ",
+    "japanese_basic": "〜ごろ",
+    "spanish": "aproximadamente (hora)"
+  },
+  {
+    "japanese_advance": "一時",
+    "japanese_basic": "いちじ",
+    "spanish": "la una"
+  },
+  {
+    "japanese_advance": "二時",
+    "japanese_basic": "にじ",
+    "spanish": "las dos"
+  },
+  {
+    "japanese_advance": "三時",
+    "japanese_basic": "さんじ",
+    "spanish": "las tres"
+  },
+  {
+    "japanese_advance": "四時",
+    "japanese_basic": "よじ",
+    "spanish": "las cuatro"
+  },
+  {
+    "japanese_advance": "五時",
+    "japanese_basic": "ごじ",
+    "spanish": "las cinco"
+  },
+  {
+    "japanese_advance": "六時",
+    "japanese_basic": "ろくじ",
+    "spanish": "las seis"
+  },
+  {
+    "japanese_advance": "七時",
+    "japanese_basic": "しちじ",
+    "spanish": "las siete"
+  },
+  {
+    "japanese_advance": "八時",
+    "japanese_basic": "はちじ",
+    "spanish": "las ocho"
+  },
+  {
+    "japanese_advance": "九時",
+    "japanese_basic": "くじ",
+    "spanish": "las nueve"
+  },
+  {
+    "japanese_advance": "十時",
+    "japanese_basic": "じゅうじ",
+    "spanish": "las diez"
+  },
+  {
+    "japanese_advance": "十一時",
+    "japanese_basic": "じゅういちじ",
+    "spanish": "las once"
+  },
+  {
+    "japanese_advance": "十二時",
+    "japanese_basic": "じゅうにじ",
+    "spanish": "las doce"
+  },
+  {
+    "japanese_advance": "時間",
+    "japanese_basic": "じかん",
+    "spanish": "hora"
+  },
+  {
+    "japanese_advance": "一時間",
+    "japanese_basic": "いちじかん",
+    "spanish": "una hora"
+  },
+  {
+    "japanese_advance": "何時間",
+    "japanese_basic": "なんじかん",
+    "spanish": "cuántas horas"
+  },
+  {
+    "japanese_advance": "日",
+    "japanese_basic": "ひ",
+    "spanish": "día"
+  },
+  {
+    "japanese_advance": "一日",
+    "japanese_basic": "いちにち",
+    "spanish": "un día"
+  },
+  {
+    "japanese_advance": "何日",
+    "japanese_basic": "なんにち",
+    "spanish": "cuántos días"
+  },
+  {
+    "japanese_advance": "週",
+    "japanese_basic": "しゅう",
+    "spanish": "semana"
+  },
+  {
+    "japanese_advance": "一週間",
+    "japanese_basic": "いっしゅうかん",
+    "spanish": "una semana"
+  },
+  {
+    "japanese_advance": "何週間",
+    "japanese_basic": "なんしゅうかん",
+    "spanish": "cuántas semanas"
+  },
+  {
+    "japanese_advance": "月",
+    "japanese_basic": "つき",
+    "spanish": "mes"
+  },
+  {
+    "japanese_advance": "一か月",
+    "japanese_basic": "いっかげつ",
+    "spanish": "un mes"
+  },
+  {
+    "japanese_advance": "何か月",
+    "japanese_basic": "なんかげつ",
+    "spanish": "cuántos meses"
+  },
+  {
+    "japanese_advance": "年",
+    "japanese_basic": "とし",
+    "spanish": "año"
+  },
+  {
+    "japanese_advance": "一年",
+    "japanese_basic": "いちねん",
+    "spanish": "un año"
+  },
+  {
+    "japanese_advance": "何年",
+    "japanese_basic": "なんねん",
+    "spanish": "cuántos años"
+  }
+]

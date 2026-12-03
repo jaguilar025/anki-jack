@@ -1,0 +1,222 @@
+[
+  {
+    "japanese_advance": "カレー",
+    "japanese_basic": "カレー",
+    "english": "curry"
+  },
+  {
+    "japanese_advance": "卵焼き",
+    "japanese_basic": "たまごやき",
+    "english": "rolled fried egg, omelette"
+  },
+  {
+    "japanese_advance": "ステーキ",
+    "japanese_basic": "ステーキ",
+    "english": "steak"
+  },
+  {
+    "japanese_advance": "みそ",
+    "japanese_basic": "みそ",
+    "english": "soy bean paste"
+  },
+  {
+    "japanese_advance": "みそ汁",
+    "japanese_basic": "みそしる",
+    "english": "miso soup"
+  },
+  {
+    "japanese_advance": "材料",
+    "japanese_basic": "ざいりょう",
+    "english": "ingredients"
+  },
+  {
+    "japanese_advance": "調味料",
+    "japanese_basic": "ちょうみりょう",
+    "english": "seasoning, flavoring"
+  },
+  {
+    "japanese_advance": "食料品",
+    "japanese_basic": "しょくりょうひん",
+    "english": "foodstuff, groceries"
+  },
+  {
+    "japanese_advance": "朝食",
+    "japanese_basic": "ちょうしょく",
+    "english": "breakfast"
+  },
+  {
+    "japanese_advance": "昼食",
+    "japanese_basic": "ちゅうしょく",
+    "english": "lunch"
+  },
+  {
+    "japanese_advance": "夕食・夕飯",
+    "japanese_basic": "ゆうしょく・ゆうはん",
+    "english": "dinner"
+  },
+  {
+    "japanese_advance": "食欲",
+    "japanese_basic": "しょくよく",
+    "english": "appetite"
+  },
+  {
+    "japanese_advance": "氷",
+    "japanese_basic": "こおり",
+    "english": "ice"
+  },
+  {
+    "japanese_advance": "えいよう",
+    "japanese_basic": "えいよう",
+    "english": "nutrition, nutrient"
+  },
+  {
+    "japanese_advance": "食事会",
+    "japanese_basic": "しょくじかい",
+    "english": "get together to eat"
+  },
+  {
+    "japanese_advance": "観光地",
+    "japanese_basic": "かんこうち",
+    "english": "tourist attraction"
+  },
+  {
+    "japanese_advance": "山登り",
+    "japanese_basic": "やまのぼり",
+    "english": "mountain climbing"
+  },
+  {
+    "japanese_advance": "食事する",
+    "japanese_basic": "しょくじする",
+    "english": "meal, to eat a meal"
+  },
+  {
+    "japanese_advance": "外食する",
+    "japanese_basic": "がいしょくする",
+    "english": "eating out, to eat out"
+  },
+  {
+    "japanese_advance": "注文する",
+    "japanese_basic": "ちゅうもんする",
+    "english": "to order (for an item)"
+  },
+  {
+    "japanese_advance": "かむ",
+    "japanese_basic": "かむ",
+    "english": "to bite"
+  },
+  {
+    "japanese_advance": "嫌がる",
+    "japanese_basic": "いやがる",
+    "english": "to hate, to express dislike"
+  },
+  {
+    "japanese_advance": "ぬれる",
+    "japanese_basic": "ぬれる",
+    "english": "to get wet"
+  },
+  {
+    "japanese_advance": "下す",
+    "japanese_basic": "おろす",
+    "english": "to bring down, to lower"
+  },
+  {
+    "japanese_advance": "付く",
+    "japanese_basic": "つく",
+    "english": "to stain, to dye"
+  },
+  {
+    "japanese_advance": "終える",
+    "japanese_basic": "おえる",
+    "english": "to finish"
+  },
+  {
+    "japanese_advance": "鳴る",
+    "japanese_basic": "なる",
+    "english": "to sound, to ring"
+  },
+  {
+    "japanese_advance": "頑張る",
+    "japanese_basic": "がんばる",
+    "english": "to do one's best"
+  },
+  {
+    "japanese_advance": "済む",
+    "japanese_basic": "すむ",
+    "english": "to finish, to accomplish"
+  },
+  {
+    "japanese_advance": "いじめる",
+    "japanese_basic": "いじめる",
+    "english": "to bully, to tease"
+  },
+  {
+    "japanese_advance": "曲げる",
+    "japanese_basic": "まげる",
+    "english": "to bend, to curve"
+  },
+  {
+    "japanese_advance": "割れる",
+    "japanese_basic": "われる",
+    "english": "to break, be smashed"
+  },
+  {
+    "japanese_advance": "間違える",
+    "japanese_basic": "まちがえる",
+    "english": "to make a mistake"
+  },
+  {
+    "japanese_advance": "やめる",
+    "japanese_basic": "やめる",
+    "english": "to stop (an activity), to discontinue"
+  },
+  {
+    "japanese_advance": "進む",
+    "japanese_basic": "すすむ",
+    "english": "to advance, to go forward"
+  },
+  {
+    "japanese_advance": "断る",
+    "japanese_basic": "ことわる",
+    "english": "to refuse, to turn down"
+  },
+  {
+    "japanese_advance": "得意",
+    "japanese_basic": "とくい",
+    "english": "be good at (something)"
+  },
+  {
+    "japanese_advance": "偉い",
+    "japanese_basic": "えらい",
+    "english": "excellent, admirable"
+  },
+  {
+    "japanese_advance": "凄い",
+    "japanese_basic": "すごい",
+    "english": "amazing, great, terrible"
+  },
+  {
+    "japanese_advance": "ひどい",
+    "japanese_basic": "ひどい",
+    "english": "cruel, heartless"
+  },
+  {
+    "japanese_advance": "怖い",
+    "japanese_basic": "こわい",
+    "english": "scary, frightening"
+  },
+  {
+    "japanese_advance": "詳しい",
+    "japanese_basic": "くわしい",
+    "english": "detailed, with knowledge of"
+  },
+  {
+    "japanese_advance": "それほど〜ない",
+    "japanese_basic": "それほど〜ない",
+    "english": "not that much, not so much"
+  },
+  {
+    "japanese_advance": "なかなか〜できない",
+    "japanese_basic": "なかなか〜できない",
+    "english": "not easily, find it hard"
+  }
+]

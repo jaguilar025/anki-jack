@@ -1,0 +1,112 @@
+[
+  {
+    "japanese_advance": "この",
+    "japanese_basic": "この",
+    "english": "this (noun)"
+  },
+  {
+    "japanese_advance": "これ",
+    "japanese_basic": "これ",
+    "english": "this (object)"
+  },
+  {
+    "japanese_advance": "ここ",
+    "japanese_basic": "ここ",
+    "english": "here"
+  },
+  {
+    "japanese_advance": "こちら",
+    "japanese_basic": "こちら",
+    "english": "this way"
+  },
+  {
+    "japanese_advance": "その",
+    "japanese_basic": "その",
+    "english": "that (noun)"
+  },
+  {
+    "japanese_advance": "それ",
+    "japanese_basic": "それ",
+    "english": "that (object)"
+  },
+  {
+    "japanese_advance": "そこ",
+    "japanese_basic": "そこ",
+    "english": "there"
+  },
+  {
+    "japanese_advance": "そちら",
+    "japanese_basic": "そちら",
+    "english": "that way"
+  },
+  {
+    "japanese_advance": "あの",
+    "japanese_basic": "あの",
+    "english": "that (noun) (over there)"
+  },
+  {
+    "japanese_advance": "あれ",
+    "japanese_basic": "あれ",
+    "english": "that (object) (over there)"
+  },
+  {
+    "japanese_advance": "あそこ",
+    "japanese_basic": "あそこ",
+    "english": "there (over there)"
+  },
+  {
+    "japanese_advance": "あちら",
+    "japanese_basic": "あちら",
+    "english": "that way (over there)"
+  },
+  {
+    "japanese_advance": "どの",
+    "japanese_basic": "どの",
+    "english": "which (noun)"
+  },
+  {
+    "japanese_advance": "どれ",
+    "japanese_basic": "どれ",
+    "english": "which (object)"
+  },
+  {
+    "japanese_advance": "どこ",
+    "japanese_basic": "どこ",
+    "english": "where"
+  },
+  {
+    "japanese_advance": "どちら",
+    "japanese_basic": "どちら",
+    "english": "which way"
+  },
+  {
+    "japanese_advance": "どなた",
+    "japanese_basic": "どなた",
+    "english": "who (formal)"
+  },
+  {
+    "japanese_advance": "だれ",
+    "japanese_basic": "だれ",
+    "english": "who (informal)"
+  },
+  {
+    "japanese_advance": "どなたの",
+    "japanese_basic": "どなたの",
+    "english": "whose (formal)"
+  },
+  {
+    "japanese_advance": "だれの",
+    "japanese_basic": "だれの",
+    "english": "whose (informal)"
+  },
+  {
+    "japanese_advance": "何",
+    "japanese_basic": "なん / なに",
+    "english": "what"
+  },
+  {
+    "japanese_advance": "何の",
+    "japanese_basic": "なんの / なにの",
+    "english": "what kind of"
+  }
+]

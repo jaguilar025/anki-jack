@@ -1,0 +1,222 @@
+[
+  {
+    "japanese_advance": "食べ物",
+    "japanese_basic": "たべもの",
+    "english": "food"
+  },
+  {
+    "japanese_advance": "スプーン",
+    "japanese_basic": "スプーン",
+    "english": "spoon"
+  },
+  {
+    "japanese_advance": "朝ごはん",
+    "japanese_basic": "あさごはん",
+    "english": "breakfast"
+  },
+  {
+    "japanese_advance": "フォーク",
+    "japanese_basic": "フォーク",
+    "english": "fork"
+  },
+  {
+    "japanese_advance": "昼ごはん",
+    "japanese_basic": "ひるごはん",
+    "english": "lunch"
+  },
+  {
+    "japanese_advance": "箸",
+    "japanese_basic": "はし",
+    "english": "chopsticks"
+  },
+  {
+    "japanese_advance": "晩ごはん",
+    "japanese_basic": "ばんごはん",
+    "english": "dinner"
+  },
+  {
+    "japanese_advance": "歌",
+    "japanese_basic": "うた",
+    "english": "song"
+  },
+  {
+    "japanese_advance": "ご飯",
+    "japanese_basic": "ごはん",
+    "english": "meal (rice meal)"
+  },
+  {
+    "japanese_advance": "音楽",
+    "japanese_basic": "おんがく",
+    "english": "music"
+  },
+  {
+    "japanese_advance": "ラーメン",
+    "japanese_basic": "ラーメン",
+    "english": "ramen"
+  },
+  {
+    "japanese_advance": "ニュース",
+    "japanese_basic": "ニュース",
+    "english": "news"
+  },
+  {
+    "japanese_advance": "パン",
+    "japanese_basic": "パン",
+    "english": "bread"
+  },
+  {
+    "japanese_advance": "タバコ",
+    "japanese_basic": "タバコ",
+    "english": "cigarette"
+  },
+  {
+    "japanese_advance": "食堂",
+    "japanese_basic": "しょくどう",
+    "english": "cafeteria"
+  },
+  {
+    "japanese_advance": "カラオケ",
+    "japanese_basic": "カラオケ",
+    "english": "karaoke"
+  },
+  {
+    "japanese_advance": "飲み物",
+    "japanese_basic": "のみもの",
+    "english": "drinks"
+  },
+  {
+    "japanese_advance": "水",
+    "japanese_basic": "みず",
+    "english": "water"
+  },
+  {
+    "japanese_advance": "お茶",
+    "japanese_basic": "おちゃ",
+    "english": "tea"
+  },
+  {
+    "japanese_advance": "食べます",
+    "japanese_basic": "たべます",
+    "english": "eat"
+  },
+  {
+    "japanese_advance": "紅茶",
+    "japanese_basic": "こうちゃ",
+    "english": "black tea"
+  },
+  {
+    "japanese_advance": "飲みます",
+    "japanese_basic": "のみます",
+    "english": "drink"
+  },
+  {
+    "japanese_advance": "牛乳",
+    "japanese_basic": "ぎゅうにゅう",
+    "english": "milk"
+  },
+  {
+    "japanese_advance": "読みます",
+    "japanese_basic": "よみます",
+    "english": "read"
+  },
+  {
+    "japanese_advance": "コーヒー",
+    "japanese_basic": "コーヒー",
+    "english": "coffee"
+  },
+  {
+    "japanese_advance": "書きます",
+    "japanese_basic": "かきます",
+    "english": "write"
+  },
+  {
+    "japanese_advance": "コーラ",
+    "japanese_basic": "コーラ",
+    "english": "cola"
+  },
+  {
+    "japanese_advance": "聞きます",
+    "japanese_basic": "ききます",
+    "english": "listen, ask"
+  },
+  {
+    "japanese_advance": "ジュース",
+    "japanese_basic": "ジュース",
+    "english": "juice"
+  },
+  {
+    "japanese_advance": "話します",
+    "japanese_basic": "はなします",
+    "english": "speak, talk"
+  },
+  {
+    "japanese_advance": "お酒",
+    "japanese_basic": "おさけ",
+    "english": "liquor"
+  },
+  {
+    "japanese_advance": "見ます",
+    "japanese_basic": "みます",
+    "english": "watch, look, see"
+  },
+  {
+    "japanese_advance": "ビール",
+    "japanese_basic": "ビール",
+    "english": "beer"
+  },
+  {
+    "japanese_advance": "買います",
+    "japanese_basic": "かいます",
+    "english": "buy"
+  },
+  {
+    "japanese_advance": "ワイン",
+    "japanese_basic": "ワイン",
+    "english": "wine"
+  },
+  {
+    "japanese_advance": "売ります",
+    "japanese_basic": "うります",
+    "english": "sell"
+  },
+  {
+    "japanese_advance": "教えます",
+    "japanese_basic": "おしえます",
+    "english": "teach, tell"
+  },
+  {
+    "japanese_advance": "読み物",
+    "japanese_basic": "よみもの",
+    "english": "reading materials"
+  },
+  {
+    "japanese_advance": "歌います",
+    "japanese_basic": "うたいます",
+    "english": "sing"
+  },
+  {
+    "japanese_advance": "小説",
+    "japanese_basic": "しょうせつ",
+    "english": "novel"
+  },
+  {
+    "japanese_advance": "吸います",
+    "japanese_basic": "すいます",
+    "english": "smoke"
+  },
+  {
+    "japanese_advance": "雑誌",
+    "japanese_basic": "ざっし",
+    "english": "magazine"
+  },
+  {
+    "japanese_advance": "電話をかけます",
+    "japanese_basic": "でんわをかけます",
+    "english": "call (a phone)"
+  },
+  {
+    "japanese_advance": "新聞",
+    "japanese_basic": "しんぶん",
+    "english": "newspaper"
+  }
+]

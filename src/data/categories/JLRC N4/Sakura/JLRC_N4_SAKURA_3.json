@@ -1,0 +1,227 @@
+[
+  {
+    "japanese_advance": "家族全員",
+    "japanese_basic": "かぞくぜんいん",
+    "english": "all family members"
+  },
+  {
+    "japanese_advance": "祖⽗",
+    "japanese_basic": "そふ",
+    "english": "grandfather"
+  },
+  {
+    "japanese_advance": "祖⺟",
+    "japanese_basic": "そぼ",
+    "english": "grandmother"
+  },
+  {
+    "japanese_advance": "おじ",
+    "japanese_basic": "おじ",
+    "english": "uncle"
+  },
+  {
+    "japanese_advance": "おば",
+    "japanese_basic": "おば",
+    "english": "auntie"
+  },
+  {
+    "japanese_advance": "あかちゃん",
+    "japanese_basic": "あかちゃん",
+    "english": "baby/ infant"
+  },
+  {
+    "japanese_advance": "あかんぼう",
+    "japanese_basic": "あかんぼう",
+    "english": "baby/ infant"
+  },
+  {
+    "japanese_advance": "おじょうさん",
+    "japanese_basic": "おじょうさん",
+    "english": "another`s daughter, young lady"
+  },
+  {
+    "japanese_advance": "お⼦さん",
+    "japanese_basic": "おこさん",
+    "english": "child"
+  },
+  {
+    "japanese_advance": "息⼦",
+    "japanese_basic": "むすこ",
+    "english": "son"
+  },
+  {
+    "japanese_advance": "娘",
+    "japanese_basic": "むすめ",
+    "english": "daughter"
+  },
+  {
+    "japanese_advance": "親",
+    "japanese_basic": "おや",
+    "english": "parents"
+  },
+  {
+    "japanese_advance": "奥様",
+    "japanese_basic": "おくさま",
+    "english": "wife"
+  },
+  {
+    "japanese_advance": "ふるさと",
+    "japanese_basic": "ふるさと",
+    "english": "hometown"
+  },
+  {
+    "japanese_advance": "恋⼈",
+    "japanese_basic": "こいびと",
+    "english": "lover, sweetheart"
+  },
+  {
+    "japanese_advance": "うそ",
+    "japanese_basic": "うそ",
+    "english": "lie"
+  },
+  {
+    "japanese_advance": "恋",
+    "japanese_basic": "こい",
+    "english": "love (romantic)"
+  },
+  {
+    "japanese_advance": "マナー",
+    "japanese_basic": "マナー",
+    "english": "manners"
+  },
+  {
+    "japanese_advance": "⼤声",
+    "japanese_basic": "おおごえ",
+    "english": "loud voice"
+  },
+  {
+    "japanese_advance": "ホームステイ",
+    "japanese_basic": "ホームステイ",
+    "english": "homestay"
+  },
+  {
+    "japanese_advance": "感じ",
+    "japanese_basic": "かんじ",
+    "english": "feelings, sense"
+  },
+  {
+    "japanese_advance": "感じる",
+    "japanese_basic": "かんじる",
+    "english": "to feel, sense"
+  },
+  {
+    "japanese_advance": "匂う",
+    "japanese_basic": "におう",
+    "english": "to smell"
+  },
+  {
+    "japanese_advance": "思い出す",
+    "japanese_basic": "おもいだす",
+    "english": "to remember"
+  },
+  {
+    "japanese_advance": "別れる",
+    "japanese_basic": "わかれる",
+    "english": "be separated"
+  },
+  {
+    "japanese_advance": "約束する",
+    "japanese_basic": "やくそくする",
+    "english": "promise, to promise"
+  },
+  {
+    "japanese_advance": "感動する",
+    "japanese_basic": "かんどうする",
+    "english": "admiration, be deeply moved"
+  },
+  {
+    "japanese_advance": "けんかする",
+    "japanese_basic": "けんかする",
+    "english": "fight, to fight"
+  },
+  {
+    "japanese_advance": "⽀度する",
+    "japanese_basic": "したくする",
+    "english": "preparations, to prepare"
+  },
+  {
+    "japanese_advance": "育てる",
+    "japanese_basic": "そだてる",
+    "english": "to bring up, rear"
+  },
+  {
+    "japanese_advance": "育つ",
+    "japanese_basic": "そだつ",
+    "english": "be brought up"
+  },
+  {
+    "japanese_advance": "飼う",
+    "japanese_basic": "かう",
+    "english": "to take care of pets"
+  },
+  {
+    "japanese_advance": "信じる",
+    "japanese_basic": "しんじる",
+    "english": "to believe"
+  },
+  {
+    "japanese_advance": "眠る",
+    "japanese_basic": "ねむる",
+    "english": "to feel sleepy"
+  },
+  {
+    "japanese_advance": "起こす",
+    "japanese_basic": "おこす",
+    "english": "to wake up, bring about"
+  },
+  {
+    "japanese_advance": "ねぼう",
+    "japanese_basic": "ねぼう",
+    "english": "oversleeping"
+  },
+  {
+    "japanese_advance": "あさねぼうする",
+    "japanese_basic": "あさねぼうする",
+    "english": "oversleeping, to oversleep"
+  },
+  {
+    "japanese_advance": "おかしい",
+    "japanese_basic": "おかしい",
+    "english": "funny, amusing"
+  },
+  {
+    "japanese_advance": "おとなしい",
+    "japanese_basic": "おとなしい",
+    "english": "mature"
+  },
+  {
+    "japanese_advance": "親切な",
+    "japanese_basic": "しんせつな",
+    "english": "kind"
+  },
+  {
+    "japanese_advance": "最初",
+    "japanese_basic": "さいしょ",
+    "english": "beginning"
+  },
+  {
+    "japanese_advance": "最終",
+    "japanese_basic": "さいしゅう",
+    "english": "last, end"
+  },
+  {
+    "japanese_advance": "ちゃんと",
+    "japanese_basic": "ちゃんと",
+    "english": "diligently, seriously"
+  },
+  {
+    "japanese_advance": "しっかり",
+    "japanese_basic": "しっかり",
+    "english": "firmly, steadily"
+  },
+  {
+    "japanese_advance": "なるべく",
+    "japanese_basic": "なるべく",
+    "english": "as much as possible"
+  }
+]

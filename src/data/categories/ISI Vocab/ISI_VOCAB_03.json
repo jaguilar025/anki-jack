@@ -1,0 +1,332 @@
+[
+  {
+    "japanese_advance": "笑顔",
+    "japanese_basic": "えがお",
+    "english": "smile"
+  },
+  {
+    "japanese_advance": "悲しい",
+    "japanese_basic": "かなしい",
+    "english": "sad"
+  },
+  {
+    "japanese_advance": "給料",
+    "japanese_basic": "きゅうりょう",
+    "english": "salary"
+  },
+  {
+    "japanese_advance": "サークル",
+    "japanese_basic": "サークル",
+    "english": "club, group"
+  },
+  {
+    "japanese_advance": "説明会",
+    "japanese_basic": "せつめいかい",
+    "english": "explanatory meeting"
+  },
+  {
+    "japanese_advance": "専門学校",
+    "japanese_basic": "せんもんがっこう",
+    "english": "vocational school"
+  },
+  {
+    "japanese_advance": "見学会",
+    "japanese_basic": "けんがくかい",
+    "english": "observation tour"
+  },
+  {
+    "japanese_advance": "学部",
+    "japanese_basic": "がくぶ",
+    "english": "academic department"
+  },
+  {
+    "japanese_advance": "経済",
+    "japanese_basic": "けいざい",
+    "english": "economics, economy"
+  },
+  {
+    "japanese_advance": "法律",
+    "japanese_basic": "ほうりつ",
+    "english": "law"
+  },
+  {
+    "japanese_advance": "カナダ",
+    "japanese_basic": "カナダ",
+    "english": "Canada"
+  },
+  {
+    "japanese_advance": "聴解",
+    "japanese_basic": "ちょうかい",
+    "english": "listening comprehension"
+  },
+  {
+    "japanese_advance": "アクセサリー",
+    "japanese_basic": "アクセサリー",
+    "english": "jewelry"
+  },
+  {
+    "japanese_advance": "一生懸命",
+    "japanese_basic": "いっしょうけんめい",
+    "english": "(do) one's very best"
+  },
+  {
+    "japanese_advance": "答え",
+    "japanese_basic": "こたえ",
+    "english": "answer, response"
+  },
+  {
+    "japanese_advance": "試験",
+    "japanese_basic": "しけん",
+    "english": "examination"
+  },
+  {
+    "japanese_advance": "将来",
+    "japanese_basic": "しょうらい",
+    "english": "future"
+  },
+  {
+    "japanese_advance": "ビジネス",
+    "japanese_basic": "ビジネス",
+    "english": "business"
+  },
+  {
+    "japanese_advance": "日本語能力試験",
+    "japanese_basic": "にほんごのうりょくしけん",
+    "english": "Japanese Language Proficiency Test"
+  },
+  {
+    "japanese_advance": "間違い",
+    "japanese_basic": "まちがい",
+    "english": "mistake"
+  },
+  {
+    "japanese_advance": "寮",
+    "japanese_basic": "りょう",
+    "english": "dormitory"
+  },
+  {
+    "japanese_advance": "目標",
+    "japanese_basic": "もくひょう",
+    "english": "goal, target"
+  },
+  {
+    "japanese_advance": "～料（例：授業料）",
+    "japanese_basic": "～りょう（れい：じゅぎょうりょう）",
+    "english": "charges, fees (example: tuition)"
+  },
+  {
+    "japanese_advance": "翻訳・する",
+    "japanese_basic": "ほんやく・する",
+    "english": "translate"
+  },
+  {
+    "japanese_advance": "調べる",
+    "japanese_basic": "しらべる",
+    "english": "examine"
+  },
+  {
+    "japanese_advance": "見学・する",
+    "japanese_basic": "けんがく・する",
+    "english": "tour, observe"
+  },
+  {
+    "japanese_advance": "相談・する",
+    "japanese_basic": "そうだん・する",
+    "english": "consult with, ask someone's advice"
+  },
+  {
+    "japanese_advance": "貯金・する",
+    "japanese_basic": "ちょきん・する",
+    "english": "save up money"
+  },
+  {
+    "japanese_advance": "留学・する",
+    "japanese_basic": "りゅうがく・する",
+    "english": "study abroad"
+  },
+  {
+    "japanese_advance": "開く",
+    "japanese_basic": "ひらく",
+    "english": "open"
+  },
+  {
+    "japanese_advance": "自分の店を開く。",
+    "japanese_basic": "じぶんのみせをひらく。",
+    "english": "open your own store"
+  },
+  {
+    "japanese_advance": "続ける",
+    "japanese_basic": "つづける",
+    "english": "continue"
+  },
+  {
+    "japanese_advance": "やめる",
+    "japanese_basic": "やめる",
+    "english": "stop"
+  },
+  {
+    "japanese_advance": "受ける",
+    "japanese_basic": "うける",
+    "english": "receive"
+  },
+  {
+    "japanese_advance": "案内・する",
+    "japanese_basic": "あんない・する",
+    "english": "guide"
+  },
+  {
+    "japanese_advance": "進学・する",
+    "japanese_basic": "しんがく・する",
+    "english": "proceed to higher education"
+  },
+  {
+    "japanese_advance": "通学・する",
+    "japanese_basic": "つうがく・する",
+    "english": "commute to school"
+  },
+  {
+    "japanese_advance": "選ぶ",
+    "japanese_basic": "えらぶ",
+    "english": "select, choose"
+  },
+  {
+    "japanese_advance": "迷う",
+    "japanese_basic": "まよう",
+    "english": "waver, hesitate"
+  },
+  {
+    "japanese_advance": "国へ帰るかどうか迷っている。",
+    "japanese_basic": "くにへかえるかどうかまよっている。",
+    "english": "\"wavering whether to return to my country or not\""
+  },
+  {
+    "japanese_advance": "考える",
+    "japanese_basic": "かんがえる",
+    "english": "think about"
+  },
+  {
+    "japanese_advance": "決める",
+    "japanese_basic": "きめる",
+    "english": "decide"
+  },
+  {
+    "japanese_advance": "合格・する",
+    "japanese_basic": "ごうかく・する",
+    "english": "pass (an examination)"
+  },
+  {
+    "japanese_advance": "専攻・する",
+    "japanese_basic": "せんこう・する",
+    "english": "specialize in, major in"
+  },
+  {
+    "japanese_advance": "悩む",
+    "japanese_basic": "なやむ",
+    "english": "be troubled over, be worried about"
+  },
+  {
+    "japanese_advance": "就職・する",
+    "japanese_basic": "しゅうしょく・する",
+    "english": "find a job"
+  },
+  {
+    "japanese_advance": "確認・する",
+    "japanese_basic": "かくにん・する",
+    "english": "confirm, check"
+  },
+  {
+    "japanese_advance": "正しい",
+    "japanese_basic": "ただしい",
+    "english": "correct"
+  },
+  {
+    "japanese_advance": "建築家",
+    "japanese_basic": "けんちくか",
+    "english": "architect"
+  },
+  {
+    "japanese_advance": "デザイナー",
+    "japanese_basic": "デザイナー",
+    "english": "designer"
+  },
+  {
+    "japanese_advance": "夢",
+    "japanese_basic": "ゆめ",
+    "english": "dream"
+  },
+  {
+    "japanese_advance": "スーツ",
+    "japanese_basic": "スーツ",
+    "english": "business suit"
+  },
+  {
+    "japanese_advance": "願書",
+    "japanese_basic": "がんしょ",
+    "english": "application"
+  },
+  {
+    "japanese_advance": "事務室",
+    "japanese_basic": "じむしつ",
+    "english": "office"
+  },
+  {
+    "japanese_advance": "書類",
+    "japanese_basic": "しょるい",
+    "english": "documents"
+  },
+  {
+    "japanese_advance": "～中（例：今日中）",
+    "japanese_basic": "～じゅう（れい：きょうじゅう）",
+    "english": "during (a period) (example: during today)"
+  },
+  {
+    "japanese_advance": "経営・する",
+    "japanese_basic": "けいえい・する",
+    "english": "manage (a business)"
+  },
+  {
+    "japanese_advance": "体験・する",
+    "japanese_basic": "たいけん・する",
+    "english": "experience"
+  },
+  {
+    "japanese_advance": "頑張る",
+    "japanese_basic": "がんばる",
+    "english": "do one's best"
+  },
+  {
+    "japanese_advance": "スピーチ・する",
+    "japanese_basic": "スピーチ・する",
+    "english": "give a speech"
+  },
+  {
+    "japanese_advance": "受験・する",
+    "japanese_basic": "じゅけん・する",
+    "english": "take an examination"
+  },
+  {
+    "japanese_advance": "復習・する",
+    "japanese_basic": "ふくしゅう・する",
+    "english": "review (a lesson)"
+  },
+  {
+    "japanese_advance": "予習・する",
+    "japanese_basic": "よしゅう・する",
+    "english": "prepare for (a lesson)"
+  },
+  {
+    "japanese_advance": "デッサン・する",
+    "japanese_basic": "デッサン・する",
+    "english": "produce a drawing"
+  },
+  {
+    "japanese_advance": "通訳",
+    "japanese_basic": "つうやく",
+    "english": "interpreting"
+  },
+  {
+    "japanese_advance": "パティシエ",
+    "japanese_basic": "パティシエ",
+    "english": "pastry baker (from the French word pâtissier)"
+  }
+]

@@ -25,6 +25,7 @@
     "vroid": "Sample 3D avatars",
     "hiyori": "Sample Live2D avatar",
     "cubism": "Live2D model runtime",
-    "oss": "And other open-source libraries (MIT and similar licenses)"
+    "oss": "And other open-source libraries (MIT and similar licenses)",
+    "gyosho": "行書 writing models for calligraphy practice"
   }
 }

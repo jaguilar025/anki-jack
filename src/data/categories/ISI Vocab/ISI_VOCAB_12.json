@@ -1,0 +1,327 @@
+[
+  {
+    "japanese_advance": "インスタント",
+    "japanese_basic": "インスタント",
+    "english": "instant"
+  },
+  {
+    "japanese_advance": "食品",
+    "japanese_basic": "しょくひん",
+    "english": "food"
+  },
+  {
+    "japanese_advance": "冷凍・する",
+    "japanese_basic": "れいとう・する",
+    "english": "freeze"
+  },
+  {
+    "japanese_advance": "残す",
+    "japanese_basic": "のこす",
+    "english": "leave, save"
+  },
+  {
+    "japanese_advance": "残る",
+    "japanese_basic": "のこる",
+    "english": "be left remaining"
+  },
+  {
+    "japanese_advance": "おにぎり",
+    "japanese_basic": "おにぎり",
+    "english": "rice ball"
+  },
+  {
+    "japanese_advance": "元気",
+    "japanese_basic": "げんき",
+    "english": "healthy, lively, spirited"
+  },
+  {
+    "japanese_advance": "元気がない",
+    "japanese_basic": "げんきがない",
+    "english": "feel down, low-spirited"
+  },
+  {
+    "japanese_advance": "胃",
+    "japanese_basic": "い",
+    "english": "stomach"
+  },
+  {
+    "japanese_advance": "痛み",
+    "japanese_basic": "いたみ",
+    "english": "pain"
+  },
+  {
+    "japanese_advance": "疲れ",
+    "japanese_basic": "つかれ",
+    "english": "fatigue, tiredness"
+  },
+  {
+    "japanese_advance": "湿布",
+    "japanese_basic": "しっぷ",
+    "english": "cold (hot) compress"
+  },
+  {
+    "japanese_advance": "うがい",
+    "japanese_basic": "うがい",
+    "english": "gargling"
+  },
+  {
+    "japanese_advance": "ジム",
+    "japanese_basic": "ジム",
+    "english": "gym, gymnasium"
+  },
+  {
+    "japanese_advance": "氷",
+    "japanese_basic": "こおり",
+    "english": "ice"
+  },
+  {
+    "japanese_advance": "ドレッシング",
+    "japanese_basic": "ドレッシング",
+    "english": "dressing"
+  },
+  {
+    "japanese_advance": "～金（例：入会金）",
+    "japanese_basic": "～きん（れい：にゅうかいきん）",
+    "english": "~ fee, ~ charge (example: admission fee)"
+  },
+  {
+    "japanese_advance": "酔う",
+    "japanese_basic": "よう",
+    "english": "get drunk, feel sick (at the stomach)"
+  },
+  {
+    "japanese_advance": "取れる",
+    "japanese_basic": "とれる",
+    "english": "relieve, break free from"
+  },
+  {
+    "japanese_advance": "入会・する",
+    "japanese_basic": "にゅうかい・する",
+    "english": "join, become a member of a group"
+  },
+  {
+    "japanese_advance": "さす",
+    "japanese_basic": "さす",
+    "english": "hold over one's head"
+  },
+  {
+    "japanese_advance": "傘をさす。",
+    "japanese_basic": "かさをさす。",
+    "english": "open an umbrella"
+  },
+  {
+    "japanese_advance": "ガンガン",
+    "japanese_basic": "ガンガン",
+    "english": "pounding, throbbing (state where it feels as if the pain in your head is making a large sound)"
+  },
+  {
+    "japanese_advance": "頭がガンガンする。",
+    "japanese_basic": "あたまがガンガンする。",
+    "english": "\"I have a pounding headache.\""
+  },
+  {
+    "japanese_advance": "パンパン",
+    "japanese_basic": "パンパン",
+    "english": "throbbing (state where if feels as if your muscles are being stretched tightly)"
+  },
+  {
+    "japanese_advance": "足がパンパンだ。",
+    "japanese_basic": "あしがパンパンだ。",
+    "english": "\"My legs are throbbing.\""
+  },
+  {
+    "japanese_advance": "フラフラ",
+    "japanese_basic": "フラフラ",
+    "english": "groggy, dizzy, woozy (state where you cannot gather any power, are weary, or your body is swaying)"
+  },
+  {
+    "japanese_advance": "フラフラする。",
+    "japanese_basic": "フラフラする。",
+    "english": "\"I am groggy.\""
+  },
+  {
+    "japanese_advance": "ムカムカ",
+    "japanese_basic": "ムカムカ",
+    "english": "nauseous, queasy (state where you feel like you are going to vomit due to overeating, overdrinking, or other cause)"
+  },
+  {
+    "japanese_advance": "胃がムカムカする。",
+    "japanese_basic": "いがムカムカする。",
+    "english": "\"I feel sick to my stomach.\""
+  },
+  {
+    "japanese_advance": "肩",
+    "japanese_basic": "かた",
+    "english": "shoulder"
+  },
+  {
+    "japanese_advance": "首",
+    "japanese_basic": "くび",
+    "english": "neck"
+  },
+  {
+    "japanese_advance": "カロリー",
+    "japanese_basic": "カロリー",
+    "english": "calorie"
+  },
+  {
+    "japanese_advance": "ジューサー",
+    "japanese_basic": "ジューサー",
+    "english": "juicer"
+  },
+  {
+    "japanese_advance": "体脂肪計",
+    "japanese_basic": "たいしぼうけい",
+    "english": "body fat scale"
+  },
+  {
+    "japanese_advance": "体脂肪率",
+    "japanese_basic": "たいしぼうりつ",
+    "english": "body fat percentage"
+  },
+  {
+    "japanese_advance": "ネックストレッチ",
+    "japanese_basic": "ネックストレッチ",
+    "english": "neck stretch"
+  },
+  {
+    "japanese_advance": "マッサージ器",
+    "japanese_basic": "マッサージき",
+    "english": "massage machine"
+  },
+  {
+    "japanese_advance": "万歩計",
+    "japanese_basic": "まんぽけい",
+    "english": "pedometer"
+  },
+  {
+    "japanese_advance": "ストレス",
+    "japanese_basic": "ストレス",
+    "english": "stress"
+  },
+  {
+    "japanese_advance": "虫歯",
+    "japanese_basic": "むしば",
+    "english": "(tooth) cavity"
+  },
+  {
+    "japanese_advance": "ビタミンC",
+    "japanese_basic": "ビタミンC",
+    "english": "vitamin C"
+  },
+  {
+    "japanese_advance": "方法",
+    "japanese_basic": "ほうほう",
+    "english": "method, technique, way of doing something"
+  },
+  {
+    "japanese_advance": "健康",
+    "japanese_basic": "けんこう",
+    "english": "health, fitness"
+  },
+  {
+    "japanese_advance": "栄養",
+    "japanese_basic": "えいよう",
+    "english": "nutrition"
+  },
+  {
+    "japanese_advance": "ショウガ",
+    "japanese_basic": "ショウガ",
+    "english": "ginger"
+  },
+  {
+    "japanese_advance": "バランス",
+    "japanese_basic": "バランス",
+    "english": "balance"
+  },
+  {
+    "japanese_advance": "～不足（例：運動不足）",
+    "japanese_basic": "～ぶそく（れい：うんどうぶそく）",
+    "english": "deficiency in ~, not enough ~ (example: not enough exercise)"
+  },
+  {
+    "japanese_advance": "取る",
+    "japanese_basic": "とる",
+    "english": "break free from, relieve"
+  },
+  {
+    "japanese_advance": "疲れを取る。",
+    "japanese_basic": "つかれをとる。",
+    "english": "relieve one's fatigue"
+  },
+  {
+    "japanese_advance": "測る",
+    "japanese_basic": "はかる",
+    "english": "measure"
+  },
+  {
+    "japanese_advance": "計算・する",
+    "japanese_basic": "けいさん・する",
+    "english": "calculate"
+  },
+  {
+    "japanese_advance": "マッサージ・する",
+    "japanese_basic": "マッサージ・する",
+    "english": "massage"
+  },
+  {
+    "japanese_advance": "たまる",
+    "japanese_basic": "たまる",
+    "english": "build up"
+  },
+  {
+    "japanese_advance": "やせる",
+    "japanese_basic": "やせる",
+    "english": "lose weight, become thin"
+  },
+  {
+    "japanese_advance": "こる",
+    "japanese_basic": "こる",
+    "english": "become stiff"
+  },
+  {
+    "japanese_advance": "動かす",
+    "japanese_basic": "うごかす",
+    "english": "move, set in motion"
+  },
+  {
+    "japanese_advance": "眠る",
+    "japanese_basic": "ねむる",
+    "english": "sleep"
+  },
+  {
+    "japanese_advance": "冷える",
+    "japanese_basic": "ひえる",
+    "english": "chill, get cold"
+  },
+  {
+    "japanese_advance": "このごろ",
+    "japanese_basic": "このごろ",
+    "english": "these days, nowadays"
+  },
+  {
+    "japanese_advance": "ふーん",
+    "japanese_basic": "ふーん",
+    "english": "well..."
+  },
+  {
+    "japanese_advance": "グレープフルーツ",
+    "japanese_basic": "グレープフルーツ",
+    "english": "grapefruit"
+  },
+  {
+    "japanese_advance": "二日酔い",
+    "japanese_basic": "ふつかよい",
+    "english": "hangover"
+  },
+  {
+    "japanese_advance": "温める",
+    "japanese_basic": "あたためる",
+    "english": "warm"
+  },
+  {
+    "japanese_advance": "気をつける",
+    "japanese_basic": "きをつける",
+    "english": "be careful"
+  }
+]

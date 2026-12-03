@@ -18,6 +18,13 @@ export const CREDITS = [
     useKey: 'menu.uses.kanjivg',
   },
   {
+    name: '衡山毛筆フォント行書',
+    author: '青柳衡山 (Kouzan Aoyagi)',
+    license: 'Public domain',
+    url: 'https://opentype.jp/kouzangyousho.htm',
+    useKey: 'menu.uses.gyosho',
+  },
+  {
     name: 'Project AIRI',
     author: 'Moeru AI',
     license: 'MIT',
