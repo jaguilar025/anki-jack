@@ -1,0 +1,32 @@
+[
+  {
+    "japanese_advance": "頻度",
+    "japanese_basic": "ひんど",
+    "spanish": "frecuencia"
+  },
+  {
+    "japanese_advance": "いつも",
+    "japanese_basic": "いつも",
+    "spanish": "siempre"
+  },
+  {
+    "japanese_advance": "よく",
+    "japanese_basic": "よく",
+    "spanish": "a menudo"
+  },
+  {
+    "japanese_advance": "時々",
+    "japanese_basic": "ときどき",
+    "spanish": "a veces"
+  },
+  {
+    "japanese_advance": "あまり",
+    "japanese_basic": "あまり",
+    "spanish": "pocas veces (con negación)"
+  },
+  {
+    "japanese_advance": "全然",
+    "japanese_basic": "ぜんぜん",
+    "spanish": "nunca (con negación)"
+  }
+]

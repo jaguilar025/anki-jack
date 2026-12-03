@@ -1,0 +1,317 @@
+[
+  {
+    "japanese_advance": "自然",
+    "japanese_basic": "しぜん",
+    "english": "nature"
+  },
+  {
+    "japanese_advance": "ラベンダー畑",
+    "japanese_basic": "ラベンダーばたけ",
+    "english": "Lavender Farm"
+  },
+  {
+    "japanese_advance": "湿原",
+    "japanese_basic": "しつげん",
+    "english": "marsh"
+  },
+  {
+    "japanese_advance": "牧場",
+    "japanese_basic": "ぼくじょう",
+    "english": "ranch"
+  },
+  {
+    "japanese_advance": "ジャガイモ",
+    "japanese_basic": "ジャガイモ",
+    "english": "potato"
+  },
+  {
+    "japanese_advance": "トウモロコシ",
+    "japanese_basic": "トウモロコシ",
+    "english": "corn"
+  },
+  {
+    "japanese_advance": "ウニ",
+    "japanese_basic": "ウニ",
+    "english": "sea urchin"
+  },
+  {
+    "japanese_advance": "乗馬",
+    "japanese_basic": "じょうば",
+    "english": "horseback riding"
+  },
+  {
+    "japanese_advance": "カヌー",
+    "japanese_basic": "カヌー",
+    "english": "canoe"
+  },
+  {
+    "japanese_advance": "楽しむ",
+    "japanese_basic": "たのしむ",
+    "english": "enjoy"
+  },
+  {
+    "japanese_advance": "カニ",
+    "japanese_basic": "カニ",
+    "english": "crab"
+  },
+  {
+    "japanese_advance": "着物",
+    "japanese_basic": "きもの",
+    "english": "clothing"
+  },
+  {
+    "japanese_advance": "ショッピングセンター",
+    "japanese_basic": "ショッピングセンター",
+    "english": "shopping center, mall"
+  },
+  {
+    "japanese_advance": "水族館",
+    "japanese_basic": "すいぞくかん",
+    "english": "aquarium"
+  },
+  {
+    "japanese_advance": "スノーボード",
+    "japanese_basic": "スノーボード",
+    "english": "snowboard"
+  },
+  {
+    "japanese_advance": "船",
+    "japanese_basic": "ふね",
+    "english": "ship, boat"
+  },
+  {
+    "japanese_advance": "雰囲気",
+    "japanese_basic": "ふんいき",
+    "english": "atmosphere, mood"
+  },
+  {
+    "japanese_advance": "街",
+    "japanese_basic": "まち",
+    "english": "town"
+  },
+  {
+    "japanese_advance": "こっち",
+    "japanese_basic": "こっち",
+    "english": "this way (informal)"
+  },
+  {
+    "japanese_advance": "そっち",
+    "japanese_basic": "そっち",
+    "english": "that way (informal)"
+  },
+  {
+    "japanese_advance": "市内",
+    "japanese_basic": "しない",
+    "english": "within the city"
+  },
+  {
+    "japanese_advance": "最後",
+    "japanese_basic": "さいご",
+    "english": "last"
+  },
+  {
+    "japanese_advance": "旅館",
+    "japanese_basic": "りょかん",
+    "english": "Japanese-style inn"
+  },
+  {
+    "japanese_advance": "朝食",
+    "japanese_basic": "ちょうしょく",
+    "english": "breakfast"
+  },
+  {
+    "japanese_advance": "夕食",
+    "japanese_basic": "ゆうしょく",
+    "english": "dinner"
+  },
+  {
+    "japanese_advance": "観光地",
+    "japanese_basic": "かんこうち",
+    "english": "tourist spot"
+  },
+  {
+    "japanese_advance": "登山",
+    "japanese_basic": "とざん",
+    "english": "mountain climbing"
+  },
+  {
+    "japanese_advance": "虫",
+    "japanese_basic": "むし",
+    "english": "bugs, insects"
+  },
+  {
+    "japanese_advance": "宿泊",
+    "japanese_basic": "しゅくはく",
+    "english": "lodging"
+  },
+  {
+    "japanese_advance": "代金",
+    "japanese_basic": "だいきん",
+    "english": "charges, fees"
+  },
+  {
+    "japanese_advance": "内容",
+    "japanese_basic": "ないよう",
+    "english": "details"
+  },
+  {
+    "japanese_advance": "なし",
+    "japanese_basic": "なし",
+    "english": "none"
+  },
+  {
+    "japanese_advance": "値段",
+    "japanese_basic": "ねだん",
+    "english": "price"
+  },
+  {
+    "japanese_advance": "大人",
+    "japanese_basic": "おとな",
+    "english": "adult"
+  },
+  {
+    "japanese_advance": "～付き（例：朝食付き）",
+    "japanese_basic": "～つき（れい：ちょうしょくつき）",
+    "english": "~ included (example: breakfast included)"
+  },
+  {
+    "japanese_advance": "～泊～日（例：２泊３日）",
+    "japanese_basic": "～はく～にち（れい：にはくみっか）",
+    "english": "~ nights ~ days (example: 2 nights 3 days)"
+  },
+  {
+    "japanese_advance": "～費（例：交通費）",
+    "japanese_basic": "～ひ（れい：こうつうひ）",
+    "english": "~ fee (example: transportation fee)"
+  },
+  {
+    "japanese_advance": "待ち合わせる",
+    "japanese_basic": "まちあわせる",
+    "english": "meet with"
+  },
+  {
+    "japanese_advance": "ガイド・する",
+    "japanese_basic": "ガイド・する",
+    "english": "guide"
+  },
+  {
+    "japanese_advance": "観光・する",
+    "japanese_basic": "かんこう・する",
+    "english": "go sightseeing, tour"
+  },
+  {
+    "japanese_advance": "出発・する",
+    "japanese_basic": "しゅっぱつ・する",
+    "english": "leave, depart"
+  },
+  {
+    "japanese_advance": "キャンプ・する",
+    "japanese_basic": "キャンプ・する",
+    "english": "camp"
+  },
+  {
+    "japanese_advance": "珍しい",
+    "japanese_basic": "めずらしい",
+    "english": "unusual"
+  },
+  {
+    "japanese_advance": "伝統的（な）",
+    "japanese_basic": "でんとうてき（な）",
+    "english": "traditional"
+  },
+  {
+    "japanese_advance": "それに",
+    "japanese_basic": "それに",
+    "english": "also, in addition"
+  },
+  {
+    "japanese_advance": "どっち",
+    "japanese_basic": "どっち",
+    "english": "which"
+  },
+  {
+    "japanese_advance": "イルカ",
+    "japanese_basic": "イルカ",
+    "english": "dolphin"
+  },
+  {
+    "japanese_advance": "ショー",
+    "japanese_basic": "ショー",
+    "english": "show"
+  },
+  {
+    "japanese_advance": "手袋",
+    "japanese_basic": "てぶくろ",
+    "english": "gloves"
+  },
+  {
+    "japanese_advance": "マフラー",
+    "japanese_basic": "マフラー",
+    "english": "scarf"
+  },
+  {
+    "japanese_advance": "年末",
+    "japanese_basic": "ねんまつ",
+    "english": "end of year"
+  },
+  {
+    "japanese_advance": "ガイドブック",
+    "japanese_basic": "ガイドブック",
+    "english": "guidebook"
+  },
+  {
+    "japanese_advance": "パーク",
+    "japanese_basic": "パーク",
+    "english": "park"
+  },
+  {
+    "japanese_advance": "早割",
+    "japanese_basic": "はやわり",
+    "english": "discount for early purchase"
+  },
+  {
+    "japanese_advance": "～中（例：旅行中）",
+    "japanese_basic": "～ちゅう（れい：りょこうちゅう）",
+    "english": "during ~ (example: during travel)"
+  },
+  {
+    "japanese_advance": "取る",
+    "japanese_basic": "とる",
+    "english": "take"
+  },
+  {
+    "japanese_advance": "休みを取る。",
+    "japanese_basic": "やすみをとる。",
+    "english": "take a vacation"
+  },
+  {
+    "japanese_advance": "ぬれる",
+    "japanese_basic": "ぬれる",
+    "english": "get wet"
+  },
+  {
+    "japanese_advance": "用意・する",
+    "japanese_basic": "ようい・する",
+    "english": "prepare"
+  },
+  {
+    "japanese_advance": "伝える",
+    "japanese_basic": "つたえる",
+    "english": "tell (someone something)"
+  },
+  {
+    "japanese_advance": "コピー・する",
+    "japanese_basic": "コピー・する",
+    "english": "make a photocopy"
+  },
+  {
+    "japanese_advance": "お願いします",
+    "japanese_basic": "おねがいします",
+    "english": "\"Please (do it).\""
+  },
+  {
+    "japanese_advance": "あとで",
+    "japanese_basic": "あとで",
+    "english": "later"
+  }
+]

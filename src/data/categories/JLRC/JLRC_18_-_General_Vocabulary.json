@@ -1,0 +1,142 @@
+[
+  {
+    "japanese_advance": "カーテン",
+    "japanese_basic": "カーテン",
+    "english": "curtain"
+  },
+  {
+    "japanese_advance": "スイッチ",
+    "japanese_basic": "スイッチ",
+    "english": "switch"
+  },
+  {
+    "japanese_advance": "入り口",
+    "japanese_basic": "いりぐち",
+    "english": "entrance"
+  },
+  {
+    "japanese_advance": "出口",
+    "japanese_basic": "でぐち",
+    "english": "exit"
+  },
+  {
+    "japanese_advance": "門",
+    "japanese_basic": "もん",
+    "english": "gate"
+  },
+  {
+    "japanese_advance": "荷物",
+    "japanese_basic": "にもつ",
+    "english": "luggage"
+  },
+  {
+    "japanese_advance": "飲み会",
+    "japanese_basic": "のみかい",
+    "english": "drinking party"
+  },
+  {
+    "japanese_advance": "仲間",
+    "japanese_basic": "なかま",
+    "english": "friend, colleague"
+  },
+  {
+    "japanese_advance": "貼る",
+    "japanese_basic": "はる",
+    "english": "attach, paste"
+  },
+  {
+    "japanese_advance": "開ける",
+    "japanese_basic": "あける",
+    "english": "open (tr)"
+  },
+  {
+    "japanese_advance": "開く",
+    "japanese_basic": "あく",
+    "english": "open (in)"
+  },
+  {
+    "japanese_advance": "閉める",
+    "japanese_basic": "しめる",
+    "english": "close (tr)"
+  },
+  {
+    "japanese_advance": "閉まる",
+    "japanese_basic": "しまる",
+    "english": "close (in)"
+  },
+  {
+    "japanese_advance": "つける",
+    "japanese_basic": "つける",
+    "english": "turn on (tr)"
+  },
+  {
+    "japanese_advance": "つく",
+    "japanese_basic": "つく",
+    "english": "turn on (in)"
+  },
+  {
+    "japanese_advance": "消す",
+    "japanese_basic": "けす",
+    "english": "turn off (tr)"
+  },
+  {
+    "japanese_advance": "消える",
+    "japanese_basic": "きえる",
+    "english": "turn off (in)"
+  },
+  {
+    "japanese_advance": "集める",
+    "japanese_basic": "あつめる",
+    "english": "gather, collect (tr)"
+  },
+  {
+    "japanese_advance": "集まる",
+    "japanese_basic": "あつまる",
+    "english": "gather, collect (in)"
+  },
+  {
+    "japanese_advance": "並べる",
+    "japanese_basic": "ならべる",
+    "english": "line up, arrange (tr)"
+  },
+  {
+    "japanese_advance": "並ぶ",
+    "japanese_basic": "ならぶ",
+    "english": "line up, arrange (in)"
+  },
+  {
+    "japanese_advance": "止める",
+    "japanese_basic": "とめる",
+    "english": "stop, park (tr)"
+  },
+  {
+    "japanese_advance": "止まる",
+    "japanese_basic": "とまる",
+    "english": "stop, park (in)"
+  },
+  {
+    "japanese_advance": "壊す",
+    "japanese_basic": "こわす",
+    "english": "destroy (tr)"
+  },
+  {
+    "japanese_advance": "壊れる",
+    "japanese_basic": "こわれる",
+    "english": "destroy (in)"
+  },
+  {
+    "japanese_advance": "複雑",
+    "japanese_basic": "ふくざつ",
+    "english": "complicated"
+  },
+  {
+    "japanese_advance": "羨ましい",
+    "japanese_basic": "うらやましい",
+    "english": "envious, jealous"
+  },
+  {
+    "japanese_advance": "珍しい",
+    "japanese_basic": "めずらしい",
+    "english": "unusual, rare"
+  }
+]

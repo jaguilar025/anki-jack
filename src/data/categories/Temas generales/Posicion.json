@@ -1,0 +1,52 @@
+[
+  {
+    "japanese_advance": "位置",
+    "japanese_basic": "いち",
+    "spanish": "posición, lugar"
+  },
+  {
+    "japanese_advance": "上",
+    "japanese_basic": "うえ",
+    "spanish": "arriba, sobre"
+  },
+  {
+    "japanese_advance": "前",
+    "japanese_basic": "まえ",
+    "spanish": "delante"
+  },
+  {
+    "japanese_advance": "中",
+    "japanese_basic": "なか",
+    "spanish": "dentro"
+  },
+  {
+    "japanese_advance": "下",
+    "japanese_basic": "した",
+    "spanish": "abajo, debajo"
+  },
+  {
+    "japanese_advance": "後ろ",
+    "japanese_basic": "うしろ",
+    "spanish": "detrás"
+  },
+  {
+    "japanese_advance": "外",
+    "japanese_basic": "そと",
+    "spanish": "afuera"
+  },
+  {
+    "japanese_advance": "近く",
+    "japanese_basic": "ちかく",
+    "spanish": "cerca"
+  },
+  {
+    "japanese_advance": "隣",
+    "japanese_basic": "となり",
+    "spanish": "al lado, vecino"
+  },
+  {
+    "japanese_advance": "横",
+    "japanese_basic": "よこ",
+    "spanish": "al costado, junto a"
+  }
+]

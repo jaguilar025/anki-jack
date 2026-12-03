@@ -1,0 +1,19 @@
+{
+  "title": "Escritura semicursiva",
+  "intro": "Practica el 行書 por componentes: aprende cómo se simplifica cada parte y aplícalo a varios kanji. Calca el modelo y pulsa «Validar».",
+  "units": "Unidades",
+  "unit": "Unidad {n}",
+  "prev": "Anterior",
+  "next": "Siguiente",
+  "validate": "Validar",
+  "validating": "Validando…",
+  "showGuide": "Modelo de fondo",
+  "strokeNote": "Orden de trazos en 楷書 (estilo normal) como referencia: el 行書 lo sigue casi siempre, uniendo trazos.",
+  "recognized": "¡Reconocido!",
+  "notRecognized": "Se reconoció otro kanji:",
+  "trace": "Calcado",
+  "coverage": "Cobertura",
+  "precision": "Precisión",
+  "traceNote": "Sin el modelo de fondo, el calcado compara con dónde estaría el modelo.",
+  "error": "No se pudo validar. Revisa tu conexión e inténtalo de nuevo."
+}

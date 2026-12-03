@@ -2,7 +2,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap');
 
 @import "tailwindcss";
+
 @import "tw-animate-css";
+
+/* 行書 (escritura semicursiva) para la práctica de caligrafía: 衡山毛筆フォント行書 de 青柳衡山,
+   dominio público. Recortada a los kanji de src/data/gyosho.js (scripts/build-gyosho-font.py). */
+@font-face {
+  font-family: 'Kouzan Gyosho';
+  src: url('/fonts/kouzan-gyosho.woff2') format('woff2');
+  font-display: block;
+}
+
 
 @custom-variant dark (&:is(.dark *));
 

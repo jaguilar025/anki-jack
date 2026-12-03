@@ -1,0 +1,227 @@
+[
+  {
+    "japanese_advance": "うりば",
+    "japanese_basic": "うりば",
+    "english": "selling area, counter"
+  },
+  {
+    "japanese_advance": "コーナー",
+    "japanese_basic": "コーナー",
+    "english": "corner, section"
+  },
+  {
+    "japanese_advance": "レジ",
+    "japanese_basic": "レジ",
+    "english": "cash register"
+  },
+  {
+    "japanese_advance": "おつり",
+    "japanese_basic": "おつり",
+    "english": "change (money)"
+  },
+  {
+    "japanese_advance": "じどうはんばいき",
+    "japanese_basic": "じどうはんばいき",
+    "english": "vending machine"
+  },
+  {
+    "japanese_advance": "コンビニ",
+    "japanese_basic": "コンビニ",
+    "english": "convenience store"
+  },
+  {
+    "japanese_advance": "機械",
+    "japanese_basic": "きかい",
+    "english": "machine"
+  },
+  {
+    "japanese_advance": "割引",
+    "japanese_basic": "わりびき",
+    "english": "discount"
+  },
+  {
+    "japanese_advance": "店長",
+    "japanese_basic": "てんちょう",
+    "english": "shop manager"
+  },
+  {
+    "japanese_advance": "店員",
+    "japanese_basic": "てんいん",
+    "english": "store clerk"
+  },
+  {
+    "japanese_advance": "きぬ",
+    "japanese_basic": "きぬ",
+    "english": "silk"
+  },
+  {
+    "japanese_advance": "もめん",
+    "japanese_basic": "もめん",
+    "english": "cotton"
+  },
+  {
+    "japanese_advance": "着物",
+    "japanese_basic": "きもの",
+    "english": "kimono (Japanese traditional clothing)"
+  },
+  {
+    "japanese_advance": "ゆかた",
+    "japanese_basic": "ゆかた",
+    "english": "yukata (light summer kimono)"
+  },
+  {
+    "japanese_advance": "水着",
+    "japanese_basic": "みずぎ",
+    "english": "swimsuit"
+  },
+  {
+    "japanese_advance": "手袋",
+    "japanese_basic": "てぶくろ",
+    "english": "gloves"
+  },
+  {
+    "japanese_advance": "運動靴",
+    "japanese_basic": "うんどうぐつ",
+    "english": "sneakers, sports shoes"
+  },
+  {
+    "japanese_advance": "かっこう",
+    "japanese_basic": "かっこう",
+    "english": "shape, figure"
+  },
+  {
+    "japanese_advance": "服装",
+    "japanese_basic": "ふくそう",
+    "english": "attire"
+  },
+  {
+    "japanese_advance": "タイプ",
+    "japanese_basic": "タイプ",
+    "english": "type, kind"
+  },
+  {
+    "japanese_advance": "取り替える",
+    "japanese_basic": "とりかえる",
+    "english": "to exchange, to swap"
+  },
+  {
+    "japanese_advance": "売り切る",
+    "japanese_basic": "うりきる",
+    "english": "to sell out"
+  },
+  {
+    "japanese_advance": "着替える",
+    "japanese_basic": "きがえる",
+    "english": "to change clothes"
+  },
+  {
+    "japanese_advance": "汚れる",
+    "japanese_basic": "よごれる",
+    "english": "to get dirty"
+  },
+  {
+    "japanese_advance": "かける",
+    "japanese_basic": "かける",
+    "english": "to hang"
+  },
+  {
+    "japanese_advance": "しゃべる",
+    "japanese_basic": "しゃべる",
+    "english": "to talk, to chat"
+  },
+  {
+    "japanese_advance": "流れる",
+    "japanese_basic": "ながれる",
+    "english": "to flow (intransitive)"
+  },
+  {
+    "japanese_advance": "流す",
+    "japanese_basic": "ながす",
+    "english": "to drain, to wash away (transitive)"
+  },
+  {
+    "japanese_advance": "巻く",
+    "japanese_basic": "まく",
+    "english": "to wind, to coil"
+  },
+  {
+    "japanese_advance": "怒る",
+    "japanese_basic": "おこる",
+    "english": "to get angry"
+  },
+  {
+    "japanese_advance": "あきる",
+    "japanese_basic": "あきる",
+    "english": "to get tired of, to lose interest"
+  },
+  {
+    "japanese_advance": "おしゃれな",
+    "japanese_basic": "おしゃれな",
+    "english": "stylish, fashionable"
+  },
+  {
+    "japanese_advance": "素敵な",
+    "japanese_basic": "すてきな",
+    "english": "lovely, wonderful"
+  },
+  {
+    "japanese_advance": "おしゃべりな",
+    "japanese_basic": "おしゃべりな",
+    "english": "talkative, chatty"
+  },
+  {
+    "japanese_advance": "大事な",
+    "japanese_basic": "だいじな",
+    "english": "important"
+  },
+  {
+    "japanese_advance": "幸せな",
+    "japanese_basic": "しあわせな",
+    "english": "happy"
+  },
+  {
+    "japanese_advance": "楽な",
+    "japanese_basic": "らくな",
+    "english": "easy, simple"
+  },
+  {
+    "japanese_advance": "特別な",
+    "japanese_basic": "とくべつな",
+    "english": "special"
+  },
+  {
+    "japanese_advance": "かっこいい",
+    "japanese_basic": "かっこいい",
+    "english": "attractive, cool"
+  },
+  {
+    "japanese_advance": "かっこよい",
+    "japanese_basic": "かっこよい",
+    "english": "attractive, cool"
+  },
+  {
+    "japanese_advance": "こい",
+    "japanese_basic": "こい",
+    "english": "deep (color), strong (flavor)"
+  },
+  {
+    "japanese_advance": "美しい",
+    "japanese_basic": "うつくしい",
+    "english": "beautiful"
+  },
+  {
+    "japanese_advance": "ずっと",
+    "japanese_basic": "ずっと",
+    "english": "continuously, throughout"
+  },
+  {
+    "japanese_advance": "大分",
+    "japanese_basic": "だいぶ",
+    "english": "considerably, greatly"
+  },
+  {
+    "japanese_advance": "かなり",
+    "japanese_basic": "かなり",
+    "english": "quite, fairly"
+  }
+]

@@ -31,11 +31,17 @@
     "write": {
       "title": "文字を書く",
       "description": "手書きの文を認識"
+    },
+    "gyosho": {
+      "title": "行書",
+      "description": "部首ごとに行書を練習"
     }
   },
   "copyright": "Copyright © All rights reserved · ELNEA 2026",
   "category": {
-    "search": "検索..."
+    "search": "検索...",
+    "back": "戻る",
+    "root": "カテゴリ"
   },
   "data": {
     "export": "進捗をエクスポート",

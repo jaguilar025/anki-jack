@@ -1,0 +1,222 @@
+[
+  {
+    "japanese_advance": "いちご",
+    "japanese_basic": "いちご",
+    "english": "strawberry"
+  },
+  {
+    "japanese_advance": "すいか",
+    "japanese_basic": "すいか",
+    "english": "watermelon"
+  },
+  {
+    "japanese_advance": "なし",
+    "japanese_basic": "なし",
+    "english": "pear"
+  },
+  {
+    "japanese_advance": "きゅうり",
+    "japanese_basic": "きゅうり",
+    "english": "cucumber"
+  },
+  {
+    "japanese_advance": "じゃがいも",
+    "japanese_basic": "じゃがいも",
+    "english": "potato"
+  },
+  {
+    "japanese_advance": "なす",
+    "japanese_basic": "なす",
+    "english": "eggplant"
+  },
+  {
+    "japanese_advance": "にんじん",
+    "japanese_basic": "にんじん",
+    "english": "carrots"
+  },
+  {
+    "japanese_advance": "玉ねぎ",
+    "japanese_basic": "たまねぎ",
+    "english": "onion"
+  },
+  {
+    "japanese_advance": "生物",
+    "japanese_basic": "なまもの",
+    "english": "raw food"
+  },
+  {
+    "japanese_advance": "こな",
+    "japanese_basic": "こな",
+    "english": "powder"
+  },
+  {
+    "japanese_advance": "米",
+    "japanese_basic": "こめ",
+    "english": "rice"
+  },
+  {
+    "japanese_advance": "うどん",
+    "japanese_basic": "うどん",
+    "english": "udon (noodles)"
+  },
+  {
+    "japanese_advance": "そば",
+    "japanese_basic": "そば",
+    "english": "soba (noodles)"
+  },
+  {
+    "japanese_advance": "しょうゆ",
+    "japanese_basic": "しょうゆ",
+    "english": "soy sauce"
+  },
+  {
+    "japanese_advance": "す",
+    "japanese_basic": "す",
+    "english": "vinegar"
+  },
+  {
+    "japanese_advance": "とうふ",
+    "japanese_basic": "とうふ",
+    "english": "bean curd"
+  },
+  {
+    "japanese_advance": "なっとう",
+    "japanese_basic": "なっとう",
+    "english": "fermented soybeans"
+  },
+  {
+    "japanese_advance": "ヨーグルト",
+    "japanese_basic": "ヨーグルト",
+    "english": "yoghurt"
+  },
+  {
+    "japanese_advance": "お湯",
+    "japanese_basic": "おゆ",
+    "english": "hot water"
+  },
+  {
+    "japanese_advance": "沸かす",
+    "japanese_basic": "おゆをわかす",
+    "english": "to boil water"
+  },
+  {
+    "japanese_advance": "湧く",
+    "japanese_basic": "おゆがわく",
+    "english": "be boiled"
+  },
+  {
+    "japanese_advance": "揚げる",
+    "japanese_basic": "あげる",
+    "english": "to fry"
+  },
+  {
+    "japanese_advance": "にる",
+    "japanese_basic": "にる",
+    "english": "to simmer, cook"
+  },
+  {
+    "japanese_advance": "焼く・焼ける",
+    "japanese_basic": "やく・やける",
+    "english": "to grill, be grilled"
+  },
+  {
+    "japanese_advance": "冷やす",
+    "japanese_basic": "ひやす",
+    "english": "to chill, refrigerate"
+  },
+  {
+    "japanese_advance": "冷える",
+    "japanese_basic": "ひえる",
+    "english": "to get chilly, grow cold"
+  },
+  {
+    "japanese_advance": "包む",
+    "japanese_basic": "つつむ",
+    "english": "to wrap, tuck in, cover with"
+  },
+  {
+    "japanese_advance": "かぶす",
+    "japanese_basic": "かぶす",
+    "english": "to cover with something"
+  },
+  {
+    "japanese_advance": "凍る",
+    "japanese_basic": "こおる",
+    "english": "to freeze, be frozen"
+  },
+  {
+    "japanese_advance": "くさる",
+    "japanese_basic": "くさる",
+    "english": "to spoil, rot, go bad"
+  },
+  {
+    "japanese_advance": "残る",
+    "japanese_basic": "のこる",
+    "english": "to remain, be left"
+  },
+  {
+    "japanese_advance": "持ち運ぶ",
+    "japanese_basic": "もちはこぶ",
+    "english": "to carry, bring (to a place)"
+  },
+  {
+    "japanese_advance": "役に立つ",
+    "japanese_basic": "やくにたつ",
+    "english": "be helpful, useful"
+  },
+  {
+    "japanese_advance": "切れる",
+    "japanese_basic": "きれる",
+    "english": "to snap, to break, to be cut"
+  },
+  {
+    "japanese_advance": "しんせんな",
+    "japanese_basic": "しんせんな",
+    "english": "fresh"
+  },
+  {
+    "japanese_advance": "上手い",
+    "japanese_basic": "うまい",
+    "english": "skillful, clever, expert"
+  },
+  {
+    "japanese_advance": "くさい",
+    "japanese_basic": "くさい",
+    "english": "smelly, stinky"
+  },
+  {
+    "japanese_advance": "細かい",
+    "japanese_basic": "こまかい",
+    "english": "detailed, fine"
+  },
+  {
+    "japanese_advance": "硬い・固い",
+    "japanese_basic": "かたい",
+    "english": "hard"
+  },
+  {
+    "japanese_advance": "やわらかい",
+    "japanese_basic": "やわらかい",
+    "english": "soft"
+  },
+  {
+    "japanese_advance": "たっぷりな",
+    "japanese_basic": "たっぷり(な)",
+    "english": "full, plenty"
+  },
+  {
+    "japanese_advance": "コンパクトな",
+    "japanese_basic": "コンパクト(な)",
+    "english": "compact"
+  },
+  {
+    "japanese_advance": "たしかに",
+    "japanese_basic": "たしかに",
+    "english": "surely, certainly"
+  },
+  {
+    "japanese_advance": "ただし",
+    "japanese_basic": "ただし",
+    "english": "but, however"
+  }
+]

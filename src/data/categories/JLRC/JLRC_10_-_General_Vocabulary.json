@@ -1,0 +1,162 @@
+[
+  {
+    "japanese_advance": "相談（する）",
+    "japanese_basic": "そうだん（する）",
+    "english": "consultation"
+  },
+  {
+    "japanese_advance": "歩く",
+    "japanese_basic": "あるく",
+    "english": "walk"
+  },
+  {
+    "japanese_advance": "紹介（する）",
+    "japanese_basic": "しょうかい（する）",
+    "english": "introduction"
+  },
+  {
+    "japanese_advance": "出す",
+    "japanese_basic": "だす",
+    "english": "submit, send, take out"
+  },
+  {
+    "japanese_advance": "説明（する）",
+    "japanese_basic": "せつめい（する）",
+    "english": "explanation"
+  },
+  {
+    "japanese_advance": "使う",
+    "japanese_basic": "つかう",
+    "english": "use"
+  },
+  {
+    "japanese_advance": "返事（する）",
+    "japanese_basic": "へんじ（する）",
+    "english": "reply"
+  },
+  {
+    "japanese_advance": "作る",
+    "japanese_basic": "つくる",
+    "english": "make, cook"
+  },
+  {
+    "japanese_advance": "予約（する）",
+    "japanese_basic": "よやく（する）",
+    "english": "reservation"
+  },
+  {
+    "japanese_advance": "待つ",
+    "japanese_basic": "まつ",
+    "english": "wait"
+  },
+  {
+    "japanese_advance": "コピー（する）",
+    "japanese_basic": "コピー（する）",
+    "english": "copy"
+  },
+  {
+    "japanese_advance": "持つ",
+    "japanese_basic": "もつ",
+    "english": "hold, carry"
+  },
+  {
+    "japanese_advance": "運転（する）",
+    "japanese_basic": "うんてん（する）",
+    "english": "driving"
+  },
+  {
+    "japanese_advance": "覚える",
+    "japanese_basic": "おぼえる",
+    "english": "remember, memorize"
+  },
+  {
+    "japanese_advance": "掃除（する）",
+    "japanese_basic": "そうじ（する）",
+    "english": "cleaning"
+  },
+  {
+    "japanese_advance": "知る",
+    "japanese_basic": "しる",
+    "english": "know"
+  },
+  {
+    "japanese_advance": "洗濯（する）",
+    "japanese_basic": "せんたく（する）",
+    "english": "laundry"
+  },
+  {
+    "japanese_advance": "分かる",
+    "japanese_basic": "わかる",
+    "english": "understand"
+  },
+  {
+    "japanese_advance": "スポーツ",
+    "japanese_basic": "スポーツ",
+    "english": "sports"
+  },
+  {
+    "japanese_advance": "死ぬ",
+    "japanese_basic": "しぬ",
+    "english": "die"
+  },
+  {
+    "japanese_advance": "バスケットボール",
+    "japanese_basic": "バスケットボール",
+    "english": "basketball"
+  },
+  {
+    "japanese_advance": "ゴルフ",
+    "japanese_basic": "ゴルフ",
+    "english": "golf"
+  },
+  {
+    "japanese_advance": "サッカー",
+    "japanese_basic": "サッカー",
+    "english": "soccer"
+  },
+  {
+    "japanese_advance": "テニス",
+    "japanese_basic": "テニス",
+    "english": "tennis"
+  },
+  {
+    "japanese_advance": "バドミントン",
+    "japanese_basic": "バドミントン",
+    "english": "badminton"
+  },
+  {
+    "japanese_advance": "ゲーム",
+    "japanese_basic": "ゲーム",
+    "english": "game"
+  },
+  {
+    "japanese_advance": "チーム",
+    "japanese_basic": "チーム",
+    "english": "team"
+  },
+  {
+    "japanese_advance": "ルール",
+    "japanese_basic": "ルール",
+    "english": "rules"
+  },
+  {
+    "japanese_advance": "花見",
+    "japanese_basic": "はなみ",
+    "english": "flower viewing"
+  },
+  {
+    "japanese_advance": "花火",
+    "japanese_basic": "はなび",
+    "english": "fireworks"
+  },
+  {
+    "japanese_advance": "大丈夫です",
+    "japanese_basic": "だいじょうぶです",
+    "english": "I’m fine"
+  },
+  {
+    "japanese_advance": "もう一度",
+    "japanese_basic": "もういちど",
+    "english": "once more, again"
+  }
+]

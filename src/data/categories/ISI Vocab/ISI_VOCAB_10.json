@@ -1,0 +1,472 @@
+[
+  {
+    "japanese_advance": "王様",
+    "japanese_basic": "おうさま",
+    "english": "king"
+  },
+  {
+    "japanese_advance": "お菓子",
+    "japanese_basic": "おかし",
+    "english": "snack, sweets"
+  },
+  {
+    "japanese_advance": "丸い",
+    "japanese_basic": "まるい",
+    "english": "round"
+  },
+  {
+    "japanese_advance": "あめ",
+    "japanese_basic": "あめ",
+    "english": "candy, sweets"
+  },
+  {
+    "japanese_advance": "クルミ",
+    "japanese_basic": "クルミ",
+    "english": "walnut"
+  },
+  {
+    "japanese_advance": "ゴマ",
+    "japanese_basic": "ゴマ",
+    "english": "sesame"
+  },
+  {
+    "japanese_advance": "誰でも",
+    "japanese_basic": "だれでも",
+    "english": "anyone"
+  },
+  {
+    "japanese_advance": "伸ばす",
+    "japanese_basic": "のばす",
+    "english": "stretch, extend"
+  },
+  {
+    "japanese_advance": "巻く",
+    "japanese_basic": "まく",
+    "english": "wind up, wrap around"
+  },
+  {
+    "japanese_advance": "おばあさん",
+    "japanese_basic": "おばあさん",
+    "english": "an old lady"
+  },
+  {
+    "japanese_advance": "知らないおばあさん",
+    "japanese_basic": "しらないおばあさん",
+    "english": "an old lady one doesn’t know"
+  },
+  {
+    "japanese_advance": "おじいさん",
+    "japanese_basic": "おじいさん",
+    "english": "an old man"
+  },
+  {
+    "japanese_advance": "近所のおじいさん",
+    "japanese_basic": "きんじょのおじいさん",
+    "english": "an old man in the neighbourhood"
+  },
+  {
+    "japanese_advance": "赤ちゃん",
+    "japanese_basic": "あかちゃん",
+    "english": "baby"
+  },
+  {
+    "japanese_advance": "蚊",
+    "japanese_basic": "か",
+    "english": "mosquito"
+  },
+  {
+    "japanese_advance": "係",
+    "japanese_basic": "かかり",
+    "english": "person in charge"
+  },
+  {
+    "japanese_advance": "口紅",
+    "japanese_basic": "くちべに",
+    "english": "lipstick"
+  },
+  {
+    "japanese_advance": "誰か",
+    "japanese_basic": "だれか",
+    "english": "someone"
+  },
+  {
+    "japanese_advance": "泥棒",
+    "japanese_basic": "どろぼう",
+    "english": "thief, burglar"
+  },
+  {
+    "japanese_advance": "～点（例：100点）",
+    "japanese_basic": "～てん（れい：ひゃくてん）",
+    "english": "point(s) (e.g., 100 points)"
+  },
+  {
+    "japanese_advance": "シングル",
+    "japanese_basic": "シングル",
+    "english": "single"
+  },
+  {
+    "japanese_advance": "ツイン",
+    "japanese_basic": "ツイン",
+    "english": "twin"
+  },
+  {
+    "japanese_advance": "フロント",
+    "japanese_basic": "フロント",
+    "english": "front desk"
+  },
+  {
+    "japanese_advance": "ところ",
+    "japanese_basic": "ところ",
+    "english": "place, location"
+  },
+  {
+    "japanese_advance": "駅員さんのところ",
+    "japanese_basic": "えきいんさんのところ",
+    "english": "location of station employee"
+  },
+  {
+    "japanese_advance": "アイスクリーム",
+    "japanese_basic": "アイスクリーム",
+    "english": "ice cream"
+  },
+  {
+    "japanese_advance": "サンプル",
+    "japanese_basic": "サンプル",
+    "english": "sample"
+  },
+  {
+    "japanese_advance": "商品",
+    "japanese_basic": "しょうひん",
+    "english": "product, goods"
+  },
+  {
+    "japanese_advance": "まんじゅう",
+    "japanese_basic": "まんじゅう",
+    "english": "manju (bun with bean-jam filling)"
+  },
+  {
+    "japanese_advance": "ライブ",
+    "japanese_basic": "ライブ",
+    "english": "live (concert, broadcast)"
+  },
+  {
+    "japanese_advance": "ロック",
+    "japanese_basic": "ロック",
+    "english": "rock"
+  },
+  {
+    "japanese_advance": "かむ",
+    "japanese_basic": "かむ",
+    "english": "chew"
+  },
+  {
+    "japanese_advance": "壊す",
+    "japanese_basic": "こわす",
+    "english": "break, destroy"
+  },
+  {
+    "japanese_advance": "刺す",
+    "japanese_basic": "さす",
+    "english": "bite, sting, stick with"
+  },
+  {
+    "japanese_advance": "誘う",
+    "japanese_basic": "さそう",
+    "english": "invite, take out"
+  },
+  {
+    "japanese_advance": "叱る",
+    "japanese_basic": "しかる",
+    "english": "scold"
+  },
+  {
+    "japanese_advance": "頼む",
+    "japanese_basic": "たのむ",
+    "english": "ask, request"
+  },
+  {
+    "japanese_advance": "違う",
+    "japanese_basic": "ちがう",
+    "english": "differ from, be different"
+  },
+  {
+    "japanese_advance": "取る",
+    "japanese_basic": "とる",
+    "english": "take, get"
+  },
+  {
+    "japanese_advance": "100点を取る。",
+    "japanese_basic": "ひゃくてんをとる。",
+    "english": "get 100 points"
+  },
+  {
+    "japanese_advance": "踏む",
+    "japanese_basic": "ふむ",
+    "english": "step on"
+  },
+  {
+    "japanese_advance": "褒める",
+    "japanese_basic": "ほめる",
+    "english": "praise"
+  },
+  {
+    "japanese_advance": "招待・する",
+    "japanese_basic": "しょうたい・する",
+    "english": "invite, ask"
+  },
+  {
+    "japanese_advance": "配る",
+    "japanese_basic": "くばる",
+    "english": "distribute"
+  },
+  {
+    "japanese_advance": "ぶつかる",
+    "japanese_basic": "ぶつかる",
+    "english": "hit, run against"
+  },
+  {
+    "japanese_advance": "撮影・する",
+    "japanese_basic": "さつえい・する",
+    "english": "take a picture, record video"
+  },
+  {
+    "japanese_advance": "発売・する",
+    "japanese_basic": "はつばい・する",
+    "english": "sell"
+  },
+  {
+    "japanese_advance": "注意・する",
+    "japanese_basic": "ちゅうい・する",
+    "english": "advise, admonish"
+  },
+  {
+    "japanese_advance": "係の人に注意される。",
+    "japanese_basic": "かかりのひとにちゅういされる。",
+    "english": "be given notice by the staff"
+  },
+  {
+    "japanese_advance": "うまい",
+    "japanese_basic": "うまい",
+    "english": "taste good, delicious"
+  },
+  {
+    "japanese_advance": "いっぱい",
+    "japanese_basic": "いっぱい",
+    "english": "full"
+  },
+  {
+    "japanese_advance": "あれ？",
+    "japanese_basic": "あれ？",
+    "english": "What?"
+  },
+  {
+    "japanese_advance": "会場",
+    "japanese_basic": "かいじょう",
+    "english": "meeting place, conference hall"
+  },
+  {
+    "japanese_advance": "あっち",
+    "japanese_basic": "あっち",
+    "english": "(over) there (informal)"
+  },
+  {
+    "japanese_advance": "お化け屋敷",
+    "japanese_basic": "おばけやしき",
+    "english": "haunted house"
+  },
+  {
+    "japanese_advance": "向こう",
+    "japanese_basic": "むこう",
+    "english": "over there, the opposite (other) side"
+  },
+  {
+    "japanese_advance": "トラ",
+    "japanese_basic": "トラ",
+    "english": "tiger"
+  },
+  {
+    "japanese_advance": "ミルク",
+    "japanese_basic": "ミルク",
+    "english": "milk"
+  },
+  {
+    "japanese_advance": "屋根",
+    "japanese_basic": "やね",
+    "english": "roof"
+  },
+  {
+    "japanese_advance": "鉛筆",
+    "japanese_basic": "えんぴつ",
+    "english": "pencil"
+  },
+  {
+    "japanese_advance": "月",
+    "japanese_basic": "つき",
+    "english": "moon, month"
+  },
+  {
+    "japanese_advance": "プロ",
+    "japanese_basic": "プロ",
+    "english": "pro, professional"
+  },
+  {
+    "japanese_advance": "モデル",
+    "japanese_basic": "モデル",
+    "english": "model"
+  },
+  {
+    "japanese_advance": "多く",
+    "japanese_basic": "おおく",
+    "english": "many"
+  },
+  {
+    "japanese_advance": "鏡",
+    "japanese_basic": "かがみ",
+    "english": "mirror"
+  },
+  {
+    "japanese_advance": "カタカナ",
+    "japanese_basic": "カタカナ",
+    "english": "Japanese katakana script"
+  },
+  {
+    "japanese_advance": "国際",
+    "japanese_basic": "こくさい",
+    "english": "international"
+  },
+  {
+    "japanese_advance": "柔道",
+    "japanese_basic": "じゅうどう",
+    "english": "judo"
+  },
+  {
+    "japanese_advance": "世界",
+    "japanese_basic": "せかい",
+    "english": "world"
+  },
+  {
+    "japanese_advance": "麦",
+    "japanese_basic": "むぎ",
+    "english": "wheat, barley, flour"
+  },
+  {
+    "japanese_advance": "工場",
+    "japanese_basic": "こうじょう",
+    "english": "factory"
+  },
+  {
+    "japanese_advance": "博物館",
+    "japanese_basic": "はくぶつかん",
+    "english": "museum"
+  },
+  {
+    "japanese_advance": "ヨーロッパ",
+    "japanese_basic": "ヨーロッパ",
+    "english": "Europe"
+  },
+  {
+    "japanese_advance": "おやき",
+    "japanese_basic": "おやき",
+    "english": "oyaki (Japanese dumpling popular in Nagano prefecture)"
+  },
+  {
+    "japanese_advance": "～中（例：世界中）",
+    "japanese_basic": "～じゅう（れい：せかいじゅう）",
+    "english": "all over ~, throughout ~ (example: all over the world)"
+  },
+  {
+    "japanese_advance": "～時代（例：江戸時代）",
+    "japanese_basic": "～じだい（れい：えどじだい）",
+    "english": "~ period (example: Edo period)"
+  },
+  {
+    "japanese_advance": "向かう",
+    "japanese_basic": "むかう",
+    "english": "leave for, face (a certain direction)"
+  },
+  {
+    "japanese_advance": "逃げる",
+    "japanese_basic": "にげる",
+    "english": "run away, escape"
+  },
+  {
+    "japanese_advance": "生きる",
+    "japanese_basic": "いきる",
+    "english": "live, to be alive"
+  },
+  {
+    "japanese_advance": "生まれる",
+    "japanese_basic": "うまれる",
+    "english": "be born"
+  },
+  {
+    "japanese_advance": "行う",
+    "japanese_basic": "おこなう",
+    "english": "perform"
+  },
+  {
+    "japanese_advance": "造る",
+    "japanese_basic": "つくる",
+    "english": "create, build"
+  },
+  {
+    "japanese_advance": "開く",
+    "japanese_basic": "ひらく",
+    "english": "open, hold"
+  },
+  {
+    "japanese_advance": "コンサートが開かれる。",
+    "japanese_basic": "コンサートがひらかれる。",
+    "english": "hold a concert"
+  },
+  {
+    "japanese_advance": "建てる",
+    "japanese_basic": "たてる",
+    "english": "build"
+  },
+  {
+    "japanese_advance": "発見・する",
+    "japanese_basic": "はっけん・する",
+    "english": "find, discover"
+  },
+  {
+    "japanese_advance": "発明・する",
+    "japanese_basic": "はつめい・する",
+    "english": "invent"
+  },
+  {
+    "japanese_advance": "これから",
+    "japanese_basic": "これから",
+    "english": "from now on, after this"
+  },
+  {
+    "japanese_advance": "～によって",
+    "japanese_basic": "～によって",
+    "english": "due to ~"
+  },
+  {
+    "japanese_advance": "乗り場",
+    "japanese_basic": "のりば",
+    "english": "platform, gate, loading zone"
+  },
+  {
+    "japanese_advance": "ロープウエー",
+    "japanese_basic": "ロープウエー",
+    "english": "ropeway"
+  },
+  {
+    "japanese_advance": "遠く",
+    "japanese_basic": "とおく",
+    "english": "far away"
+  },
+  {
+    "japanese_advance": "お待たせ",
+    "japanese_basic": "おまたせ",
+    "english": "\"Sorry to keep you waiting\""
+  },
+  {
+    "japanese_advance": "ちょうど",
+    "japanese_basic": "ちょうど",
+    "english": "exactly, precisely"
+  }
+]

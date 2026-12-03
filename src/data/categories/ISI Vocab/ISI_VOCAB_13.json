@@ -1,0 +1,227 @@
+[
+  {
+    "japanese_advance": "自然",
+    "japanese_basic": "しぜん",
+    "english": "nature"
+  },
+  {
+    "japanese_advance": "釣る",
+    "japanese_basic": "つる",
+    "english": "fish"
+  },
+  {
+    "japanese_advance": "不利（な）",
+    "japanese_basic": "ふり（な）",
+    "english": "disadvantageous"
+  },
+  {
+    "japanese_advance": "手に入れる",
+    "japanese_basic": "てにいれる",
+    "english": "obtain, acquire"
+  },
+  {
+    "japanese_advance": "親",
+    "japanese_basic": "おや",
+    "english": "parent"
+  },
+  {
+    "japanese_advance": "父親",
+    "japanese_basic": "ちちおや",
+    "english": "father"
+  },
+  {
+    "japanese_advance": "母親",
+    "japanese_basic": "ははおや",
+    "english": "mother"
+  },
+  {
+    "japanese_advance": "子ども",
+    "japanese_basic": "こども",
+    "english": "child, kid"
+  },
+  {
+    "japanese_advance": "近所の子ども",
+    "japanese_basic": "きんじょのこども",
+    "english": "neighborhood child"
+  },
+  {
+    "japanese_advance": "家事",
+    "japanese_basic": "かじ",
+    "english": "housework"
+  },
+  {
+    "japanese_advance": "コーチ",
+    "japanese_basic": "コーチ",
+    "english": "coach"
+  },
+  {
+    "japanese_advance": "塾",
+    "japanese_basic": "じゅく",
+    "english": "after-school cram school"
+  },
+  {
+    "japanese_advance": "数学",
+    "japanese_basic": "すうがく",
+    "english": "mathematics, math"
+  },
+  {
+    "japanese_advance": "ゲームセンター",
+    "japanese_basic": "ゲームセンター",
+    "english": "game center"
+  },
+  {
+    "japanese_advance": "ころ",
+    "japanese_basic": "ころ",
+    "english": "when I was ~"
+  },
+  {
+    "japanese_advance": "～キロ",
+    "japanese_basic": "～キロ",
+    "english": "~ kilometers, ~ kilograms"
+  },
+  {
+    "japanese_advance": "～ずつ",
+    "japanese_basic": "～ずつ",
+    "english": "every ~"
+  },
+  {
+    "japanese_advance": "騒ぐ",
+    "japanese_basic": "さわぐ",
+    "english": "be noisy, act up"
+  },
+  {
+    "japanese_advance": "世話・する",
+    "japanese_basic": "せわ・する",
+    "english": "take care of"
+  },
+  {
+    "japanese_advance": "えらい",
+    "japanese_basic": "えらい",
+    "english": "great, excellent, well done"
+  },
+  {
+    "japanese_advance": "この間",
+    "japanese_basic": "このあいだ",
+    "english": "the other day, during this time"
+  },
+  {
+    "japanese_advance": "必ず",
+    "japanese_basic": "かならず",
+    "english": "by all means, certainly"
+  },
+  {
+    "japanese_advance": "やっぱり",
+    "japanese_basic": "やっぱり",
+    "english": "after all"
+  },
+  {
+    "japanese_advance": "夜遅く",
+    "japanese_basic": "よるおそく",
+    "english": "late at night"
+  },
+  {
+    "japanese_advance": "うち",
+    "japanese_basic": "うち",
+    "english": "I, me"
+  },
+  {
+    "japanese_advance": "うちの親",
+    "japanese_basic": "うちのおや",
+    "english": "my parents"
+  },
+  {
+    "japanese_advance": "海外",
+    "japanese_basic": "かいがい",
+    "english": "overseas"
+  },
+  {
+    "japanese_advance": "曲",
+    "japanese_basic": "きょく",
+    "english": "song track"
+  },
+  {
+    "japanese_advance": "教育",
+    "japanese_basic": "きょういく",
+    "english": "education"
+  },
+  {
+    "japanese_advance": "化粧品",
+    "japanese_basic": "けしょうひん",
+    "english": "cosmetics"
+  },
+  {
+    "japanese_advance": "けんか・する",
+    "japanese_basic": "けんか・する",
+    "english": "argue"
+  },
+  {
+    "japanese_advance": "泣く",
+    "japanese_basic": "なく",
+    "english": "cry"
+  },
+  {
+    "japanese_advance": "残す",
+    "japanese_basic": "のこす",
+    "english": "leave, save"
+  },
+  {
+    "japanese_advance": "やる",
+    "japanese_basic": "やる",
+    "english": "do"
+  },
+  {
+    "japanese_advance": "宿題をやる。",
+    "japanese_basic": "しゅくだいをやる。",
+    "english": "do my homework"
+  },
+  {
+    "japanese_advance": "厳しい",
+    "japanese_basic": "きびしい",
+    "english": "strict, severe"
+  },
+  {
+    "japanese_advance": "うれしい",
+    "japanese_basic": "うれしい",
+    "english": "happy, glad"
+  },
+  {
+    "japanese_advance": "熱心（な）",
+    "japanese_basic": "ねっしん（な）",
+    "english": "eager, enthusiastic, devoted"
+  },
+  {
+    "japanese_advance": "何でも",
+    "japanese_basic": "なんでも",
+    "english": "anything"
+  },
+  {
+    "japanese_advance": "僕",
+    "japanese_basic": "ぼく",
+    "english": "I, me (informal, used primarily by young men)"
+  },
+  {
+    "japanese_advance": "祖母",
+    "japanese_basic": "そぼ",
+    "english": "grandmother"
+  },
+  {
+    "japanese_advance": "おもちゃ",
+    "japanese_basic": "おもちゃ",
+    "english": "toy"
+  },
+  {
+    "japanese_advance": "役に立つ",
+    "japanese_basic": "やくにたつ",
+    "english": "be useful"
+  },
+  {
+    "japanese_advance": "ちゃんと",
+    "japanese_basic": "ちゃんと",
+    "english": "properly"
+  },
+  {
+    "japanese_advance": "仕方がない",
+    "japanese_basic": "しかたがない",
+    "english": "no choice, have no alternative"
+  }
+]

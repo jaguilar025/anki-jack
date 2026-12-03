@@ -1,0 +1,342 @@
+[
+  {
+    "japanese_advance": "恥ずかしい",
+    "japanese_basic": "はずかしい",
+    "english": "embarrassing"
+  },
+  {
+    "japanese_advance": "次",
+    "japanese_basic": "つぎ",
+    "english": "next"
+  },
+  {
+    "japanese_advance": "うれしい",
+    "japanese_basic": "うれしい",
+    "english": "happy, glad"
+  },
+  {
+    "japanese_advance": "画面",
+    "japanese_basic": "がめん",
+    "english": "screen"
+  },
+  {
+    "japanese_advance": "腕時計",
+    "japanese_basic": "うでどけい",
+    "english": "wristwatch"
+  },
+  {
+    "japanese_advance": "セーター",
+    "japanese_basic": "セーター",
+    "english": "sweater"
+  },
+  {
+    "japanese_advance": "スーツケース",
+    "japanese_basic": "スーツケース",
+    "english": "suitcase"
+  },
+  {
+    "japanese_advance": "コート",
+    "japanese_basic": "コート",
+    "english": "coat"
+  },
+  {
+    "japanese_advance": "棚",
+    "japanese_basic": "たな",
+    "english": "shelf"
+  },
+  {
+    "japanese_advance": "指輪",
+    "japanese_basic": "ゆびわ",
+    "english": "ring"
+  },
+  {
+    "japanese_advance": "サイズ",
+    "japanese_basic": "サイズ",
+    "english": "size"
+  },
+  {
+    "japanese_advance": "数字",
+    "japanese_basic": "すうじ",
+    "english": "number"
+  },
+  {
+    "japanese_advance": "ヒール",
+    "japanese_basic": "ヒール",
+    "english": "(high) heels"
+  },
+  {
+    "japanese_advance": "ボタン",
+    "japanese_basic": "ボタン",
+    "english": "button"
+  },
+  {
+    "japanese_advance": "ジーンズ",
+    "japanese_basic": "ジーンズ",
+    "english": "jeans"
+  },
+  {
+    "japanese_advance": "売り場",
+    "japanese_basic": "うりば",
+    "english": "sales section"
+  },
+  {
+    "japanese_advance": "動く",
+    "japanese_basic": "うごく",
+    "english": "move"
+  },
+  {
+    "japanese_advance": "説明・する",
+    "japanese_basic": "せつめい・する",
+    "english": "explain"
+  },
+  {
+    "japanese_advance": "配達・する",
+    "japanese_basic": "はいたつ・する",
+    "english": "deliver"
+  },
+  {
+    "japanese_advance": "重い",
+    "japanese_basic": "おもい",
+    "english": "heavy (weight)"
+  },
+  {
+    "japanese_advance": "軽い",
+    "japanese_basic": "かるい",
+    "english": "light (weight)"
+  },
+  {
+    "japanese_advance": "ちょうどいい",
+    "japanese_basic": "ちょうどいい",
+    "english": "perfect"
+  },
+  {
+    "japanese_advance": "丈夫（な）",
+    "japanese_basic": "じょうぶ（な）",
+    "english": "sturdy"
+  },
+  {
+    "japanese_advance": "もっと",
+    "japanese_basic": "もっと",
+    "english": "more"
+  },
+  {
+    "japanese_advance": "もっと大きいかばんがほしいです。",
+    "japanese_basic": "もっとおおきいかばんがほしいです。",
+    "english": "\"I want a larger bag\""
+  },
+  {
+    "japanese_advance": "ちょっと",
+    "japanese_basic": "ちょっと",
+    "english": "a little"
+  },
+  {
+    "japanese_advance": "いかがですか",
+    "japanese_basic": "いかがですか",
+    "english": "\"How is it?\""
+  },
+  {
+    "japanese_advance": "かしこまりました",
+    "japanese_basic": "かしこまりました",
+    "english": "\"I understand\" (humble language)"
+  },
+  {
+    "japanese_advance": "壁",
+    "japanese_basic": "かべ",
+    "english": "wall"
+  },
+  {
+    "japanese_advance": "カレンダー",
+    "japanese_basic": "カレンダー",
+    "english": "calendar"
+  },
+  {
+    "japanese_advance": "世界地図",
+    "japanese_basic": "せかいちず",
+    "english": "world map"
+  },
+  {
+    "japanese_advance": "最新",
+    "japanese_basic": "さいしん",
+    "english": "latest, newest"
+  },
+  {
+    "japanese_advance": "飲み放題",
+    "japanese_basic": "のみほうだい",
+    "english": "unlimited drinks"
+  },
+  {
+    "japanese_advance": "期間限定",
+    "japanese_basic": "きかんげんてい",
+    "english": "limited period"
+  },
+  {
+    "japanese_advance": "セット",
+    "japanese_basic": "セット",
+    "english": "set"
+  },
+  {
+    "japanese_advance": "フロアガイド",
+    "japanese_basic": "フロアガイド",
+    "english": "floor guide"
+  },
+  {
+    "japanese_advance": "意味",
+    "japanese_basic": "いみ",
+    "english": "meaning"
+  },
+  {
+    "japanese_advance": "営業中",
+    "japanese_basic": "えいぎょうちゅう",
+    "english": "open (for business)"
+  },
+  {
+    "japanese_advance": "大盛り",
+    "japanese_basic": "おおもり",
+    "english": "extra-large helping"
+  },
+  {
+    "japanese_advance": "おかわり",
+    "japanese_basic": "おかわり",
+    "english": "refill, second helping"
+  },
+  {
+    "japanese_advance": "送料",
+    "japanese_basic": "そうりょう",
+    "english": "shipping charges"
+  },
+  {
+    "japanese_advance": "タイムサービス",
+    "japanese_basic": "タイムサービス",
+    "english": "limited time offer"
+  },
+  {
+    "japanese_advance": "定休日",
+    "japanese_basic": "ていきゅうび",
+    "english": "regular holiday"
+  },
+  {
+    "japanese_advance": "本日",
+    "japanese_basic": "ほんじつ",
+    "english": "today"
+  },
+  {
+    "japanese_advance": "半額",
+    "japanese_basic": "はんがく",
+    "english": "half-price"
+  },
+  {
+    "japanese_advance": "レディースデー",
+    "japanese_basic": "レディースデー",
+    "english": "Lady's Day"
+  },
+  {
+    "japanese_advance": "量",
+    "japanese_basic": "りょう",
+    "english": "amount"
+  },
+  {
+    "japanese_advance": "親子丼",
+    "japanese_basic": "おやこどん",
+    "english": "oyako-don (bowl of rice topped with boiled chicken and eggs)"
+  },
+  {
+    "japanese_advance": "牛丼",
+    "japanese_basic": "ぎゅうどん",
+    "english": "gyu-don (bowl of rice topped with seasoned beef)"
+  },
+  {
+    "japanese_advance": "サンドイッチ",
+    "japanese_basic": "サンドイッチ",
+    "english": "Sandwich"
+  },
+  {
+    "japanese_advance": "ソース",
+    "japanese_basic": "ソース",
+    "english": "Sauce"
+  },
+  {
+    "japanese_advance": "とんかつにソースをかける。",
+    "japanese_basic": "とんかつにソースをかける。",
+    "english": "\"put sauce on pork cutlet\""
+  },
+  {
+    "japanese_advance": "～券（例：割引券）",
+    "japanese_basic": "～けん（れい：わりびきけん）",
+    "english": "ticket (example: discount ticket, coupon)"
+  },
+  {
+    "japanese_advance": "かける",
+    "japanese_basic": "かける",
+    "english": "hang, attach"
+  },
+  {
+    "japanese_advance": "カレンダーをかける。",
+    "japanese_basic": "カレンダーをかける。",
+    "english": "hang up a calendar"
+  },
+  {
+    "japanese_advance": "貼る",
+    "japanese_basic": "はる",
+    "english": "affix"
+  },
+  {
+    "japanese_advance": "かける",
+    "japanese_basic": "かける",
+    "english": "put on (something)"
+  },
+  {
+    "japanese_advance": "ソースをかける。",
+    "japanese_basic": "ソースをかける。",
+    "english": "put on sauce"
+  },
+  {
+    "japanese_advance": "注文・する",
+    "japanese_basic": "ちゅうもん・する",
+    "english": "order"
+  },
+  {
+    "japanese_advance": "割引・する",
+    "japanese_basic": "わりびき・する",
+    "english": "discount"
+  },
+  {
+    "japanese_advance": "両替・する",
+    "japanese_basic": "りょうがえ・する",
+    "english": "exchange for small money"
+  },
+  {
+    "japanese_advance": "得（な）",
+    "japanese_basic": "とく（な）",
+    "english": "good at (something)"
+  },
+  {
+    "japanese_advance": "特別（な）",
+    "japanese_basic": "とくべつ（な）",
+    "english": "Special"
+  },
+  {
+    "japanese_advance": "どういう",
+    "japanese_basic": "どういう",
+    "english": "what kind of"
+  },
+  {
+    "japanese_advance": "もう",
+    "japanese_basic": "もう",
+    "english": "another"
+  },
+  {
+    "japanese_advance": "もう一杯",
+    "japanese_basic": "もういっぱい",
+    "english": "another drink"
+  },
+  {
+    "japanese_advance": "大変",
+    "japanese_basic": "たいへん",
+    "english": "very"
+  },
+  {
+    "japanese_advance": "デザート",
+    "japanese_basic": "デザート",
+    "english": "dessert"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "japanese_advance": "季節",
+    "japanese_basic": "きせつ",
+    "spanish": "estación (del año)"
+  },
+  {
+    "japanese_advance": "春",
+    "japanese_basic": "はる",
+    "spanish": "primavera"
+  },
+  {
+    "japanese_advance": "夏",
+    "japanese_basic": "なつ",
+    "spanish": "verano"
+  },
+  {
+    "japanese_advance": "秋",
+    "japanese_basic": "あき",
+    "spanish": "otoño"
+  },
+  {
+    "japanese_advance": "冬",
+    "japanese_basic": "ふゆ",
+    "spanish": "invierno"
+  }
+]

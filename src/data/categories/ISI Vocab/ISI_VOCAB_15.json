@@ -1,0 +1,297 @@
+[
+  {
+    "japanese_advance": "自信",
+    "japanese_basic": "じしん",
+    "english": "confidence"
+  },
+  {
+    "japanese_advance": "知り合い",
+    "japanese_basic": "しりあい",
+    "english": "acquaintance"
+  },
+  {
+    "japanese_advance": "大成功",
+    "japanese_basic": "だいせいこう",
+    "english": "great success"
+  },
+  {
+    "japanese_advance": "ポスター",
+    "japanese_basic": "ポスター",
+    "english": "poster"
+  },
+  {
+    "japanese_advance": "積極的（な）",
+    "japanese_basic": "せっきょくてき（な）",
+    "english": "proactive, positive"
+  },
+  {
+    "japanese_advance": "原因",
+    "japanese_basic": "げんいん",
+    "english": "cause"
+  },
+  {
+    "japanese_advance": "食料品",
+    "japanese_basic": "しょくりょうひん",
+    "english": "food items"
+  },
+  {
+    "japanese_advance": "増加・する",
+    "japanese_basic": "ぞうか・する",
+    "english": "increase"
+  },
+  {
+    "japanese_advance": "問題",
+    "japanese_basic": "もんだい",
+    "english": "problem, issue"
+  },
+  {
+    "japanese_advance": "レコード",
+    "japanese_basic": "レコード",
+    "english": "record"
+  },
+  {
+    "japanese_advance": "貿易",
+    "japanese_basic": "ぼうえき",
+    "english": "foreign trade"
+  },
+  {
+    "japanese_advance": "事情",
+    "japanese_basic": "じじょう",
+    "english": "situation, circumstances, conditions"
+  },
+  {
+    "japanese_advance": "温暖（な）",
+    "japanese_basic": "おんだん（な）",
+    "english": "warm"
+  },
+  {
+    "japanese_advance": "英会話",
+    "japanese_basic": "えいかいわ",
+    "english": "English conversation"
+  },
+  {
+    "japanese_advance": "女性",
+    "japanese_basic": "じょせい",
+    "english": "female"
+  },
+  {
+    "japanese_advance": "男性",
+    "japanese_basic": "だんせい",
+    "english": "male"
+  },
+  {
+    "japanese_advance": "地球",
+    "japanese_basic": "ちきゅう",
+    "english": "the Earth"
+  },
+  {
+    "japanese_advance": "直接",
+    "japanese_basic": "ちょくせつ",
+    "english": "direct"
+  },
+  {
+    "japanese_advance": "輸入・する",
+    "japanese_basic": "ゆにゅう・する",
+    "english": "import"
+  },
+  {
+    "japanese_advance": "洋服",
+    "japanese_basic": "ようふく",
+    "english": "(Western-style) clothing"
+  },
+  {
+    "japanese_advance": "理由",
+    "japanese_basic": "りゆう",
+    "english": "reason"
+  },
+  {
+    "japanese_advance": "グラフ",
+    "japanese_basic": "グラフ",
+    "english": "graph"
+  },
+  {
+    "japanese_advance": "～化（例：温暖化）",
+    "japanese_basic": "～か（れい：おんだんか）",
+    "english": "change into ~ (example: global warming)"
+  },
+  {
+    "japanese_advance": "～倍（例：２倍）",
+    "japanese_basic": "～ばい（れい：にばい）",
+    "english": "by ~ times (example: twice as much)"
+  },
+  {
+    "japanese_advance": "下がる",
+    "japanese_basic": "さがる",
+    "english": "fall, drop"
+  },
+  {
+    "japanese_advance": "値段が下がる。",
+    "japanese_basic": "ねだんがさがる。",
+    "english": "the price drops"
+  },
+  {
+    "japanese_advance": "飼う",
+    "japanese_basic": "かう",
+    "english": "raise (a pet or other animal)"
+  },
+  {
+    "japanese_advance": "咲く",
+    "japanese_basic": "さく",
+    "english": "blossom"
+  },
+  {
+    "japanese_advance": "アンケート・する",
+    "japanese_basic": "アンケート・する",
+    "english": "take a survey"
+  },
+  {
+    "japanese_advance": "インタビュー・する",
+    "japanese_basic": "インタビュー・する",
+    "english": "interview"
+  },
+  {
+    "japanese_advance": "発表・する",
+    "japanese_basic": "はっぴょう・する",
+    "english": "announce"
+  },
+  {
+    "japanese_advance": "来日・する",
+    "japanese_basic": "らいにち・する",
+    "english": "visit Japan"
+  },
+  {
+    "japanese_advance": "流行・する",
+    "japanese_basic": "りゅうこう・する",
+    "english": "become fashionable, popular"
+  },
+  {
+    "japanese_advance": "過ごす",
+    "japanese_basic": "すごす",
+    "english": "spend time"
+  },
+  {
+    "japanese_advance": "比べる",
+    "japanese_basic": "くらべる",
+    "english": "compare"
+  },
+  {
+    "japanese_advance": "汚い",
+    "japanese_basic": "きたない",
+    "english": "dirty"
+  },
+  {
+    "japanese_advance": "ほとんど",
+    "japanese_basic": "ほとんど",
+    "english": "hardly"
+  },
+  {
+    "japanese_advance": "クッキー",
+    "japanese_basic": "クッキー",
+    "english": "cookie"
+  },
+  {
+    "japanese_advance": "輸出・する",
+    "japanese_basic": "ゆしゅつ・する",
+    "english": "export"
+  },
+  {
+    "japanese_advance": "インフルエンザ",
+    "japanese_basic": "インフルエンザ",
+    "english": "flu, influenza"
+  },
+  {
+    "japanese_advance": "円高",
+    "japanese_basic": "えんだか",
+    "english": "strong yen, yen appreciation"
+  },
+  {
+    "japanese_advance": "気温",
+    "japanese_basic": "きおん",
+    "english": "air temperature"
+  },
+  {
+    "japanese_advance": "立入禁止",
+    "japanese_basic": "たちいりきんし",
+    "english": "entry prohibited"
+  },
+  {
+    "japanese_advance": "南極",
+    "japanese_basic": "なんきょく",
+    "english": "south pole"
+  },
+  {
+    "japanese_advance": "北極",
+    "japanese_basic": "ほっきょく",
+    "english": "north pole"
+  },
+  {
+    "japanese_advance": "ダウンロード・する",
+    "japanese_basic": "ダウンロード・する",
+    "english": "download"
+  },
+  {
+    "japanese_advance": "進む",
+    "japanese_basic": "すすむ",
+    "english": "move forward, advance"
+  },
+  {
+    "japanese_advance": "研究が進む。",
+    "japanese_basic": "けんきゅうがすすむ。",
+    "english": "\"The research moves forward.\""
+  },
+  {
+    "japanese_advance": "溶ける",
+    "japanese_basic": "とける",
+    "english": "melt"
+  },
+  {
+    "japanese_advance": "減る",
+    "japanese_basic": "へる",
+    "english": "decrease, reduce in number"
+  },
+  {
+    "japanese_advance": "欠席・する",
+    "japanese_basic": "けっせき・する",
+    "english": "be absent, not attend"
+  },
+  {
+    "japanese_advance": "危険（な）",
+    "japanese_basic": "きけん（な）",
+    "english": "dangerous, hazardous"
+  },
+  {
+    "japanese_advance": "大変",
+    "japanese_basic": "たいへん",
+    "english": "very"
+  },
+  {
+    "japanese_advance": "しかし",
+    "japanese_basic": "しかし",
+    "english": "however, but"
+  },
+  {
+    "japanese_advance": "どんどん",
+    "japanese_basic": "どんどん",
+    "english": "more and more"
+  },
+  {
+    "japanese_advance": "～によると",
+    "japanese_basic": "～によると",
+    "english": "according to ~"
+  },
+  {
+    "japanese_advance": "いろんな",
+    "japanese_basic": "いろんな",
+    "english": "various"
+  },
+  {
+    "japanese_advance": "約",
+    "japanese_basic": "やく",
+    "english": "about, approximately"
+  },
+  {
+    "japanese_advance": "（お）礼",
+    "japanese_basic": "（お）れい",
+    "english": "thanks, appreciation"
+  }
+]

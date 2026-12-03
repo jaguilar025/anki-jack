@@ -1,0 +1,212 @@
+[
+  {
+    "japanese_advance": "長い",
+    "japanese_basic": "ながい",
+    "english": "long"
+  },
+  {
+    "japanese_advance": "短い",
+    "japanese_basic": "みじかい",
+    "english": "short"
+  },
+  {
+    "japanese_advance": "近い",
+    "japanese_basic": "ちかい",
+    "english": "near"
+  },
+  {
+    "japanese_advance": "遠い",
+    "japanese_basic": "とおい",
+    "english": "far"
+  },
+  {
+    "japanese_advance": "強い",
+    "japanese_basic": "つよい",
+    "english": "strong"
+  },
+  {
+    "japanese_advance": "弱い",
+    "japanese_basic": "よわい",
+    "english": "weak"
+  },
+  {
+    "japanese_advance": "簡単",
+    "japanese_basic": "かんたん",
+    "english": "easy"
+  },
+  {
+    "japanese_advance": "難しい",
+    "japanese_basic": "むずかしい",
+    "english": "difficult"
+  },
+  {
+    "japanese_advance": "大きい",
+    "japanese_basic": "おおきい",
+    "english": "big"
+  },
+  {
+    "japanese_advance": "小さい",
+    "japanese_basic": "ちいさい",
+    "english": "small"
+  },
+  {
+    "japanese_advance": "重い",
+    "japanese_basic": "おもい",
+    "english": "heavy"
+  },
+  {
+    "japanese_advance": "軽い",
+    "japanese_basic": "かるい",
+    "english": "light (weight)"
+  },
+  {
+    "japanese_advance": "面白い",
+    "japanese_basic": "おもしろい",
+    "english": "interesting, funny"
+  },
+  {
+    "japanese_advance": "つまらない",
+    "japanese_basic": "つまらない",
+    "english": "boring"
+  },
+  {
+    "japanese_advance": "広い",
+    "japanese_basic": "ひろい",
+    "english": "wide"
+  },
+  {
+    "japanese_advance": "狭い",
+    "japanese_basic": "せまい",
+    "english": "narrow"
+  },
+  {
+    "japanese_advance": "綺麗",
+    "japanese_basic": "きれい",
+    "english": "clean, beautiful"
+  },
+  {
+    "japanese_advance": "汚い",
+    "japanese_basic": "きたない",
+    "english": "dirty"
+  },
+  {
+    "japanese_advance": "新しい",
+    "japanese_basic": "あたらしい",
+    "english": "new"
+  },
+  {
+    "japanese_advance": "古い",
+    "japanese_basic": "ふるい",
+    "english": "old"
+  },
+  {
+    "japanese_advance": "明るい",
+    "japanese_basic": "あかるい",
+    "english": "bright"
+  },
+  {
+    "japanese_advance": "暗い",
+    "japanese_basic": "くらい",
+    "english": "dark"
+  },
+  {
+    "japanese_advance": "静か",
+    "japanese_basic": "しずか",
+    "english": "silent, quiet"
+  },
+  {
+    "japanese_advance": "賑やか",
+    "japanese_basic": "にぎやか",
+    "english": "lively"
+  },
+  {
+    "japanese_advance": "高い",
+    "japanese_basic": "たかい",
+    "english": "expensive"
+  },
+  {
+    "japanese_advance": "安い",
+    "japanese_basic": "やすい",
+    "english": "cheap"
+  },
+  {
+    "japanese_advance": "高い",
+    "japanese_basic": "たかい",
+    "english": "high, tall"
+  },
+  {
+    "japanese_advance": "低い",
+    "japanese_basic": "ひくい",
+    "english": "low"
+  },
+  {
+    "japanese_advance": "暇",
+    "japanese_basic": "ひま",
+    "english": "free (time)"
+  },
+  {
+    "japanese_advance": "忙しい",
+    "japanese_basic": "いそがしい",
+    "english": "busy"
+  },
+  {
+    "japanese_advance": "便利",
+    "japanese_basic": "べんり",
+    "english": "convenient"
+  },
+  {
+    "japanese_advance": "不便",
+    "japanese_basic": "ふべん",
+    "english": "inconvenient"
+  },
+  {
+    "japanese_advance": "良い",
+    "japanese_basic": "いい・よい",
+    "english": "good"
+  },
+  {
+    "japanese_advance": "悪い",
+    "japanese_basic": "わるい",
+    "english": "bad"
+  },
+  {
+    "japanese_advance": "熱い",
+    "japanese_basic": "あつい",
+    "english": "hot (things)"
+  },
+  {
+    "japanese_advance": "冷たい",
+    "japanese_basic": "つめたい",
+    "english": "cold (things)"
+  },
+  {
+    "japanese_advance": "暑い",
+    "japanese_basic": "あつい",
+    "english": "hot (weather)"
+  },
+  {
+    "japanese_advance": "寒い",
+    "japanese_basic": "さむい",
+    "english": "cold (weather)"
+  },
+  {
+    "japanese_advance": "厚い",
+    "japanese_basic": "あつい",
+    "english": "thick"
+  },
+  {
+    "japanese_advance": "薄い",
+    "japanese_basic": "うすい",
+    "english": "thin"
+  },
+  {
+    "japanese_advance": "美味しい",
+    "japanese_basic": "おいしい",
+    "english": "delicious"
+  },
+  {
+    "japanese_advance": "まずい",
+    "japanese_basic": "まずい",
+    "english": "bad taste"
+  }
+]

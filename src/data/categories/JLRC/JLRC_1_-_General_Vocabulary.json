@@ -1,0 +1,202 @@
+[
+  {
+    "japanese_advance": "私",
+    "japanese_basic": "わたし",
+    "english": "I, me"
+  },
+  {
+    "japanese_advance": "会社",
+    "japanese_basic": "かいしゃ",
+    "english": "company"
+  },
+  {
+    "japanese_advance": "あなた",
+    "japanese_basic": "あなた",
+    "english": "you"
+  },
+  {
+    "japanese_advance": "オフィス",
+    "japanese_basic": "オフィス",
+    "english": "office"
+  },
+  {
+    "japanese_advance": "社員",
+    "japanese_basic": "しゃいん",
+    "english": "company employee"
+  },
+  {
+    "japanese_advance": "学校",
+    "japanese_basic": "がっこう",
+    "english": "school"
+  },
+  {
+    "japanese_advance": "大学",
+    "japanese_basic": "だいがく",
+    "english": "university"
+  },
+  {
+    "japanese_advance": "社長",
+    "japanese_basic": "しゃちょう",
+    "english": "company president"
+  },
+  {
+    "japanese_advance": "内 / 家",
+    "japanese_basic": "うち",
+    "english": "house"
+  },
+  {
+    "japanese_advance": "部長",
+    "japanese_basic": "ぶちょう",
+    "english": "department head"
+  },
+  {
+    "japanese_advance": "部屋",
+    "japanese_basic": "へや",
+    "english": "room"
+  },
+  {
+    "japanese_advance": "課長",
+    "japanese_basic": "かちょう",
+    "english": "section head / supervisor"
+  },
+  {
+    "japanese_advance": "駐車場",
+    "japanese_basic": "ちゅうしゃじょう",
+    "english": "parking lot"
+  },
+  {
+    "japanese_advance": "男",
+    "japanese_basic": "おとこ",
+    "english": "male"
+  },
+  {
+    "japanese_advance": "お手洗い",
+    "japanese_basic": "おてあらい",
+    "english": "washroom"
+  },
+  {
+    "japanese_advance": "女",
+    "japanese_basic": "おんな",
+    "english": "female"
+  },
+  {
+    "japanese_advance": "先生",
+    "japanese_basic": "せんせい",
+    "english": "teacher"
+  },
+  {
+    "japanese_advance": "コンピュータ",
+    "japanese_basic": "コンピュータ",
+    "english": "computer"
+  },
+  {
+    "japanese_advance": "学生",
+    "japanese_basic": "がくせい",
+    "english": "student"
+  },
+  {
+    "japanese_advance": "パソコン",
+    "japanese_basic": "パソコン",
+    "english": "personal computer"
+  },
+  {
+    "japanese_advance": "日本人",
+    "japanese_basic": "にほんじん",
+    "english": "Japanese person"
+  },
+  {
+    "japanese_advance": "カメラ",
+    "japanese_basic": "カメラ",
+    "english": "camera"
+  },
+  {
+    "japanese_advance": "アメリカ人",
+    "japanese_basic": "アメリカじん",
+    "english": "American person"
+  },
+  {
+    "japanese_advance": "ノート",
+    "japanese_basic": "ノート",
+    "english": "notebook"
+  },
+  {
+    "japanese_advance": "フィリピン人",
+    "japanese_basic": "フィリピンじん",
+    "english": "Filipino person"
+  },
+  {
+    "japanese_advance": "スリッパ",
+    "japanese_basic": "スリッパ",
+    "english": "slippers"
+  },
+  {
+    "japanese_advance": "皆 / 皆さん",
+    "japanese_basic": "みんな / みなさん",
+    "english": "everyone"
+  },
+  {
+    "japanese_advance": "車",
+    "japanese_basic": "くるま",
+    "english": "car"
+  },
+  {
+    "japanese_advance": "友達",
+    "japanese_basic": "ともだち",
+    "english": "friend"
+  },
+  {
+    "japanese_advance": "本",
+    "japanese_basic": "ほん",
+    "english": "book"
+  },
+  {
+    "japanese_advance": "人",
+    "japanese_basic": "ひと",
+    "english": "person (informal)"
+  },
+  {
+    "japanese_advance": "方",
+    "japanese_basic": "かた",
+    "english": "person (formal)"
+  },
+  {
+    "japanese_advance": "国",
+    "japanese_basic": "くに",
+    "english": "country"
+  },
+  {
+    "japanese_advance": "家族",
+    "japanese_basic": "かぞく",
+    "english": "family"
+  },
+  {
+    "japanese_advance": "言葉",
+    "japanese_basic": "ことば",
+    "english": "language, word"
+  },
+  {
+    "japanese_advance": "エンジニア",
+    "japanese_basic": "エンジニア",
+    "english": "engineer"
+  },
+  {
+    "japanese_advance": "研修生",
+    "japanese_basic": "けんしゅうせい",
+    "english": "trainee"
+  },
+  {
+    "japanese_advance": "〜さん",
+    "japanese_basic": "〜さん",
+    "english": "Mr./Miss/Mrs. (honorific)"
+  },
+  {
+    "japanese_advance": "〜先生",
+    "japanese_basic": "〜せんせい",
+    "english": "teacher/doctor (honorific)"
+  },
+  {
+    "japanese_advance": "名前",
+    "japanese_basic": "なまえ",
+    "english": "name"
+  }
+]

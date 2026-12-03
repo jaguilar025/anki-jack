@@ -1,0 +1,472 @@
+[
+  {
+    "japanese_advance": "漫画家",
+    "japanese_basic": "まんがか",
+    "english": "cartoonist"
+  },
+  {
+    "japanese_advance": "～部",
+    "japanese_basic": "～ぶ",
+    "english": "~ department, ~ section"
+  },
+  {
+    "japanese_advance": "メジャー（な）",
+    "japanese_basic": "メジャー（な）",
+    "english": "major"
+  },
+  {
+    "japanese_advance": "連載・する",
+    "japanese_basic": "れんさい・する",
+    "english": "appear serially (in a publication)"
+  },
+  {
+    "japanese_advance": "スタート・する",
+    "japanese_basic": "スタート・する",
+    "english": "start"
+  },
+  {
+    "japanese_advance": "ヒット・する",
+    "japanese_basic": "ヒット・する",
+    "english": "be a hit"
+  },
+  {
+    "japanese_advance": "奨学金",
+    "japanese_basic": "しょうがくきん",
+    "english": "scholarship"
+  },
+  {
+    "japanese_advance": "支援・する",
+    "japanese_basic": "しえん・する",
+    "english": "support"
+  },
+  {
+    "japanese_advance": "女の子",
+    "japanese_basic": "おんなのこ",
+    "english": "girl"
+  },
+  {
+    "japanese_advance": "おせち料理",
+    "japanese_basic": "おせちりょうり",
+    "english": "traditional New Year's food (primarily food eaten to celebrate the New Year)"
+  },
+  {
+    "japanese_advance": "行事",
+    "japanese_basic": "ぎょうじ",
+    "english": "event, occasion"
+  },
+  {
+    "japanese_advance": "敬老の日",
+    "japanese_basic": "けいろうのひ",
+    "english": "Respect-for-the-Aged Day (A national holiday held on the 3rd month of September for revering the elderly and wishing them a long life)"
+  },
+  {
+    "japanese_advance": "（お）正月",
+    "japanese_basic": "（お）しょうがつ",
+    "english": "New Year's holidays"
+  },
+  {
+    "japanese_advance": "七五三",
+    "japanese_basic": "しちごさん",
+    "english": "Seven-Five-Three Festival (Festival celebrating the growth of children for boys when they are three and five years old and for girls when they are three and seven years old)"
+  },
+  {
+    "japanese_advance": "新年",
+    "japanese_basic": "しんねん",
+    "english": "New Year's Day"
+  },
+  {
+    "japanese_advance": "成人式",
+    "japanese_basic": "せいじんしき",
+    "english": "Coming-of-Age Ceremony (Event celebrating when a person reaches 20 years old and is therefore considered an adult)"
+  },
+  {
+    "japanese_advance": "節分",
+    "japanese_basic": "せつぶん",
+    "english": "Traditional end of winter (Held the day before the traditional beginning of spring (around February 3). On the evening of this day, beans are thrown around the house to ward off evil)"
+  },
+  {
+    "japanese_advance": "ひなまつり",
+    "japanese_basic": "ひなまつり",
+    "english": "Doll Festival (Festival held on March 3 for celebrating the growth of young girls)"
+  },
+  {
+    "japanese_advance": "（お）赤飯",
+    "japanese_basic": "（お）せきはん",
+    "english": "festive red rice"
+  },
+  {
+    "japanese_advance": "布",
+    "japanese_basic": "ぬの",
+    "english": "fabric"
+  },
+  {
+    "japanese_advance": "年賀状",
+    "japanese_basic": "ねんがじょう",
+    "english": "new year's greeting card"
+  },
+  {
+    "japanese_advance": "はがき",
+    "japanese_basic": "はがき",
+    "english": "postcard"
+  },
+  {
+    "japanese_advance": "ふろしき",
+    "japanese_basic": "ふろしき",
+    "english": "cloth for wrapping things"
+  },
+  {
+    "japanese_advance": "ランドセル",
+    "japanese_basic": "ランドセル",
+    "english": "satchel, school backpack for elementary school"
+  },
+  {
+    "japanese_advance": "ウナギ",
+    "japanese_basic": "ウナギ",
+    "english": "eel"
+  },
+  {
+    "japanese_advance": "大晦日",
+    "japanese_basic": "おおみそか",
+    "english": "new year's eve"
+  },
+  {
+    "japanese_advance": "数",
+    "japanese_basic": "かず",
+    "english": "number"
+  },
+  {
+    "japanese_advance": "（お）金持ち",
+    "japanese_basic": "（お）かねもち",
+    "english": "rich person"
+  },
+  {
+    "japanese_advance": "スイカ",
+    "japanese_basic": "スイカ",
+    "english": "watermelon"
+  },
+  {
+    "japanese_advance": "ブルーベリー",
+    "japanese_basic": "ブルーベリー",
+    "english": "blueberry"
+  },
+  {
+    "japanese_advance": "ミカン",
+    "japanese_basic": "ミカン",
+    "english": "tangerine"
+  },
+  {
+    "japanese_advance": "豆",
+    "japanese_basic": "まめ",
+    "english": "bean"
+  },
+  {
+    "japanese_advance": "ユズ",
+    "japanese_basic": "ユズ",
+    "english": "yuzu (Chinese lemon)"
+  },
+  {
+    "japanese_advance": "冬至",
+    "japanese_basic": "とうじ",
+    "english": "winter solstice"
+  },
+  {
+    "japanese_advance": "年",
+    "japanese_basic": "とし",
+    "english": "age, year"
+  },
+  {
+    "japanese_advance": "土用の丑の日",
+    "japanese_basic": "どようのうしのひ",
+    "english": "Midsummer Day of the Ox"
+  },
+  {
+    "japanese_advance": "招き猫",
+    "japanese_basic": "まねきねこ",
+    "english": "Welcoming cat (Statue of a cat with its front paw beckoning customers that is used as a decoration for storefronts and other locations)"
+  },
+  {
+    "japanese_advance": "遊び",
+    "japanese_basic": "あそび",
+    "english": "game, play"
+  },
+  {
+    "japanese_advance": "お盆",
+    "japanese_basic": "おぼん",
+    "english": "obon festival"
+  },
+  {
+    "japanese_advance": "空手",
+    "japanese_basic": "からて",
+    "english": "karate"
+  },
+  {
+    "japanese_advance": "餃子",
+    "japanese_basic": "ぎょうざ",
+    "english": "dumpling, potstickers"
+  },
+  {
+    "japanese_advance": "ごちそう",
+    "japanese_basic": "ごちそう",
+    "english": "big meal, feast"
+  },
+  {
+    "japanese_advance": "シチュー",
+    "japanese_basic": "シチュー",
+    "english": "stew"
+  },
+  {
+    "japanese_advance": "将棋",
+    "japanese_basic": "しょうぎ",
+    "english": "shogi (Japanese chess)"
+  },
+  {
+    "japanese_advance": "先祖",
+    "japanese_basic": "せんぞ",
+    "english": "ancestor"
+  },
+  {
+    "japanese_advance": "チェス",
+    "japanese_basic": "チェス",
+    "english": "chess"
+  },
+  {
+    "japanese_advance": "テコンドー",
+    "japanese_basic": "テコンドー",
+    "english": "tae kwon do"
+  },
+  {
+    "japanese_advance": "焼き鳥",
+    "japanese_basic": "やきとり",
+    "english": "yakitori (skewered grilled chicken)"
+  },
+  {
+    "japanese_advance": "大勢",
+    "japanese_basic": "おおぜい",
+    "english": "crowd, in large numbers"
+  },
+  {
+    "japanese_advance": "カボチャ",
+    "japanese_basic": "カボチャ",
+    "english": "pumpkin"
+  },
+  {
+    "japanese_advance": "山車",
+    "japanese_basic": "だし",
+    "english": "parade float"
+  },
+  {
+    "japanese_advance": "～型（例：Ａ型）",
+    "japanese_basic": "～がた（れい：Ａがた）",
+    "english": "type ~ (example: type A)"
+  },
+  {
+    "japanese_advance": "～県（例：長崎県）",
+    "japanese_basic": "～けん（れい：ながさきけん）",
+    "english": "~ prefecture (example: Nagasaki prefecture)"
+  },
+  {
+    "japanese_advance": "祈る",
+    "japanese_basic": "いのる",
+    "english": "pray"
+  },
+  {
+    "japanese_advance": "祝う",
+    "japanese_basic": "いわう",
+    "english": "celebrate, mark an occasion of, congratulate on"
+  },
+  {
+    "japanese_advance": "包む",
+    "japanese_basic": "つつむ",
+    "english": "wrap up, roll up"
+  },
+  {
+    "japanese_advance": "お祝い・する",
+    "japanese_basic": "おいわい・する",
+    "english": "celebrate"
+  },
+  {
+    "japanese_advance": "成長・する",
+    "japanese_basic": "せいちょう・する",
+    "english": "grow, develop"
+  },
+  {
+    "japanese_advance": "感謝・する",
+    "japanese_basic": "かんしゃ・する",
+    "english": "thank, express appreciation"
+  },
+  {
+    "japanese_advance": "飾る",
+    "japanese_basic": "かざる",
+    "english": "decorate, put up a decoration"
+  },
+  {
+    "japanese_advance": "長生き・する",
+    "japanese_basic": "ながいき・する",
+    "english": "live a long life"
+  },
+  {
+    "japanese_advance": "夏バテ・する",
+    "japanese_basic": "なつバテ・する",
+    "english": "suffer from the summer heat"
+  },
+  {
+    "japanese_advance": "踊る",
+    "japanese_basic": "おどる",
+    "english": "dance"
+  },
+  {
+    "japanese_advance": "おもちゃ",
+    "japanese_basic": "おもちゃ",
+    "english": "toy"
+  },
+  {
+    "japanese_advance": "彼女",
+    "japanese_basic": "かのじょ",
+    "english": "she"
+  },
+  {
+    "japanese_advance": "彼",
+    "japanese_basic": "かれ",
+    "english": "he"
+  },
+  {
+    "japanese_advance": "Ａ：山田さんは英語が上手だね。Ｂ：彼（彼女）はイギリスに留学したことがあるから。",
+    "japanese_basic": "Ａ：やまださんはえいごがじょうずだね。Ｂ：かれ（かのじょ）はイギリスにりゅうがくしたことがあるから。",
+    "english": "A: Mr. (Ms.) Yamada's English is really good. B: That's because he (she) has studied in the U.K."
+  },
+  {
+    "japanese_advance": "みんな",
+    "japanese_basic": "みんな",
+    "english": "everyone"
+  },
+  {
+    "japanese_advance": "置物",
+    "japanese_basic": "おきもの",
+    "english": "ornament"
+  },
+  {
+    "japanese_advance": "火事",
+    "japanese_basic": "かじ",
+    "english": "fire"
+  },
+  {
+    "japanese_advance": "カメ",
+    "japanese_basic": "カメ",
+    "english": "turtle, tortoise"
+  },
+  {
+    "japanese_advance": "菊",
+    "japanese_basic": "きく",
+    "english": "chrysanthemum"
+  },
+  {
+    "japanese_advance": "くし",
+    "japanese_basic": "くし",
+    "english": "hair comb"
+  },
+  {
+    "japanese_advance": "５円玉",
+    "japanese_basic": "ごえんだま",
+    "english": "five yen coin"
+  },
+  {
+    "japanese_advance": "食器",
+    "japanese_basic": "しょっき",
+    "english": "dishes, tableware"
+  },
+  {
+    "japanese_advance": "シンボル",
+    "japanese_basic": "シンボル",
+    "english": "symbol"
+  },
+  {
+    "japanese_advance": "ストーブ",
+    "japanese_basic": "ストーブ",
+    "english": "stove, space heater"
+  },
+  {
+    "japanese_advance": "（お）葬式",
+    "japanese_basic": "（お）そうしき",
+    "english": "funeral ceremony"
+  },
+  {
+    "japanese_advance": "涙",
+    "japanese_basic": "なみだ",
+    "english": "tears"
+  },
+  {
+    "japanese_advance": "ハンカチ",
+    "japanese_basic": "ハンカチ",
+    "english": "handkerchief"
+  },
+  {
+    "japanese_advance": "（お）見舞",
+    "japanese_basic": "（お）みまい",
+    "english": "visit a sick person"
+  },
+  {
+    "japanese_advance": "ライター",
+    "japanese_basic": "ライター",
+    "english": "lighter"
+  },
+  {
+    "japanese_advance": "～祝い（例：結婚祝い）",
+    "japanese_basic": "～いわい（れい：けっこんいわい）",
+    "english": "in celebration of ~ (example: wedding present)"
+  },
+  {
+    "japanese_advance": "贈る",
+    "japanese_basic": "おくる",
+    "english": "give a gift"
+  },
+  {
+    "japanese_advance": "増える",
+    "japanese_basic": "ふえる",
+    "english": "increase, grow in number"
+  },
+  {
+    "japanese_advance": "発音・する",
+    "japanese_basic": "はつおん・する",
+    "english": "pronounce"
+  },
+  {
+    "japanese_advance": "連想・する",
+    "japanese_basic": "れんそう・する",
+    "english": "make an association of ideas"
+  },
+  {
+    "japanese_advance": "恥ずかしい",
+    "japanese_basic": "はずかしい",
+    "english": "embarrassing"
+  },
+  {
+    "japanese_advance": "嫌（な）",
+    "japanese_basic": "いや（な）",
+    "english": "disagreeable, unpleasant"
+  },
+  {
+    "japanese_advance": "鬼",
+    "japanese_basic": "おに",
+    "english": "demon, devil"
+  },
+  {
+    "japanese_advance": "ハロウィーン",
+    "japanese_basic": "ハロウィーン",
+    "english": "Halloween"
+  },
+  {
+    "japanese_advance": "お化け",
+    "japanese_basic": "おばけ",
+    "english": "ghost"
+  },
+  {
+    "japanese_advance": "いたずら・する",
+    "japanese_basic": "いたずら・する",
+    "english": "trick or treat, do mischief"
+  },
+  {
+    "japanese_advance": "気にする",
+    "japanese_basic": "きにする",
+    "english": "feel uneasy, be worried (about)"
+  }
+]

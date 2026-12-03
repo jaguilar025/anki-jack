@@ -1,0 +1,222 @@
+[
+  {
+    "japanese_advance": "宝くじ",
+    "japanese_basic": "たからくじ",
+    "english": "lottery"
+  },
+  {
+    "japanese_advance": "送別会",
+    "japanese_basic": "そうべつかい",
+    "english": "farewell party"
+  },
+  {
+    "japanese_advance": "歓迎会",
+    "japanese_basic": "かんげいかい",
+    "english": "welcome party"
+  },
+  {
+    "japanese_advance": "ピクニック",
+    "japanese_basic": "ピクニック",
+    "english": "picnic"
+  },
+  {
+    "japanese_advance": "お祝い",
+    "japanese_basic": "おいわい",
+    "english": "celebration"
+  },
+  {
+    "japanese_advance": "結婚式",
+    "japanese_basic": "けっこんしき",
+    "english": "wedding ceremony"
+  },
+  {
+    "japanese_advance": "お祭り",
+    "japanese_basic": "おまつり",
+    "english": "festival, feast"
+  },
+  {
+    "japanese_advance": "キャンプ",
+    "japanese_basic": "キャンプ",
+    "english": "camp"
+  },
+  {
+    "japanese_advance": "コンサート",
+    "japanese_basic": "コンサート",
+    "english": "concert"
+  },
+  {
+    "japanese_advance": "会場",
+    "japanese_basic": "かいじょう",
+    "english": "assembly hall, grounds"
+  },
+  {
+    "japanese_advance": "満員",
+    "japanese_basic": "まんいん",
+    "english": "full house, no vacancy"
+  },
+  {
+    "japanese_advance": "雰囲気",
+    "japanese_basic": "ふんいき",
+    "english": "atmosphere, mood"
+  },
+  {
+    "japanese_advance": "受付",
+    "japanese_basic": "うけつけ",
+    "english": "reception"
+  },
+  {
+    "japanese_advance": "床屋",
+    "japanese_basic": "とこや",
+    "english": "barber shop"
+  },
+  {
+    "japanese_advance": "郵便局",
+    "japanese_basic": "ゆうびんきょく",
+    "english": "post office"
+  },
+  {
+    "japanese_advance": "教会",
+    "japanese_basic": "きょうかい",
+    "english": "church"
+  },
+  {
+    "japanese_advance": "ひこうじょう",
+    "japanese_basic": "ひこうじょう",
+    "english": "airport"
+  },
+  {
+    "japanese_advance": "乾杯",
+    "japanese_basic": "かんぱい",
+    "english": "toast, to make a toast"
+  },
+  {
+    "japanese_advance": "当たる",
+    "japanese_basic": "あたる",
+    "english": "be hit, be successful, undertake"
+  },
+  {
+    "japanese_advance": "用意する",
+    "japanese_basic": "よういする",
+    "english": "preparation, to prepare"
+  },
+  {
+    "japanese_advance": "利用する",
+    "japanese_basic": "りようする",
+    "english": "use, to utilize"
+  },
+  {
+    "japanese_advance": "結婚",
+    "japanese_basic": "けっこん",
+    "english": "marriage, to marry"
+  },
+  {
+    "japanese_advance": "準備する",
+    "japanese_basic": "じゅんびする",
+    "english": "preparation, to prepare"
+  },
+  {
+    "japanese_advance": "挨拶",
+    "japanese_basic": "あいさつ",
+    "english": "greetings, to greet"
+  },
+  {
+    "japanese_advance": "おどろく",
+    "japanese_basic": "おどろく",
+    "english": "to be surprised"
+  },
+  {
+    "japanese_advance": "びっくりする",
+    "japanese_basic": "びっくりする",
+    "english": "to be surprised"
+  },
+  {
+    "japanese_advance": "しらせる",
+    "japanese_basic": "しらせる",
+    "english": "to inform"
+  },
+  {
+    "japanese_advance": "決まる",
+    "japanese_basic": "きまる",
+    "english": "to be settled, settled"
+  },
+  {
+    "japanese_advance": "行う",
+    "japanese_basic": "おこなう",
+    "english": "to perform, to do, conduct, carry out"
+  },
+  {
+    "japanese_advance": "楽しい",
+    "japanese_basic": "たのしい",
+    "english": "enjoyable, fun"
+  },
+  {
+    "japanese_advance": "うれしい",
+    "japanese_basic": "うれしい",
+    "english": "happy, pleasant"
+  },
+  {
+    "japanese_advance": "悲しい",
+    "japanese_basic": "かなしい",
+    "english": "sad, sorrowful"
+  },
+  {
+    "japanese_advance": "さびしい",
+    "japanese_basic": "さびしい",
+    "english": "lonely, lonesome"
+  },
+  {
+    "japanese_advance": "恥ずかしい",
+    "japanese_basic": "はずかしい",
+    "english": "shy, embarrassed"
+  },
+  {
+    "japanese_advance": "くるしい",
+    "japanese_basic": "くるしい",
+    "english": "painful, difficult"
+  },
+  {
+    "japanese_advance": "別々",
+    "japanese_basic": "べつべつ",
+    "english": "separately"
+  },
+  {
+    "japanese_advance": "必要な",
+    "japanese_basic": "ひつような",
+    "english": "necessary"
+  },
+  {
+    "japanese_advance": "無理な",
+    "japanese_basic": "むりな",
+    "english": "impossible"
+  },
+  {
+    "japanese_advance": "間に",
+    "japanese_basic": "あいだに",
+    "english": "while, during"
+  },
+  {
+    "japanese_advance": "それに",
+    "japanese_basic": "それに",
+    "english": "besides, moreover"
+  },
+  {
+    "japanese_advance": "そのうえ",
+    "japanese_basic": "そのうえ",
+    "english": "in addition, furthermore"
+  },
+  {
+    "japanese_advance": "ところで",
+    "japanese_basic": "ところで",
+    "english": "by the way, even if"
+  },
+  {
+    "japanese_advance": "とうとう",
+    "japanese_basic": "とうとう",
+    "english": "finally, at last"
+  },
+  {
+    "japanese_advance": "どんどん",
+    "japanese_basic": "どんどん",
+    "english": "rapidly, steadily"
+  }
+]

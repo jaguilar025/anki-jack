@@ -1,0 +1,142 @@
+[
+  {
+    "japanese_advance": "電気",
+    "japanese_basic": "でんき",
+    "english": "electricity, light"
+  },
+  {
+    "japanese_advance": "電気製品",
+    "japanese_basic": "でんきせいひん",
+    "english": "electronic goods"
+  },
+  {
+    "japanese_advance": "エアコン",
+    "japanese_basic": "エアコン",
+    "english": "air-conditioner"
+  },
+  {
+    "japanese_advance": "ストーブ",
+    "japanese_basic": "ストーブ",
+    "english": "stove, heater"
+  },
+  {
+    "japanese_advance": "冷蔵庫",
+    "japanese_basic": "れいぞうこ",
+    "english": "refrigerator"
+  },
+  {
+    "japanese_advance": "本棚",
+    "japanese_basic": "ほんだな",
+    "english": "bookshelf"
+  },
+  {
+    "japanese_advance": "作文",
+    "japanese_basic": "さくぶん",
+    "english": "essay, composition"
+  },
+  {
+    "japanese_advance": "紙",
+    "japanese_basic": "かみ",
+    "english": "paper"
+  },
+  {
+    "japanese_advance": "マンガ",
+    "japanese_basic": "マンガ",
+    "english": "manga"
+  },
+  {
+    "japanese_advance": "絵",
+    "japanese_basic": "え",
+    "english": "painting"
+  },
+  {
+    "japanese_advance": "最近",
+    "japanese_basic": "さいきん",
+    "english": "recently"
+  },
+  {
+    "japanese_advance": "最後",
+    "japanese_basic": "さいご",
+    "english": "last"
+  },
+  {
+    "japanese_advance": "だけ",
+    "japanese_basic": "だけ",
+    "english": "only"
+  },
+  {
+    "japanese_advance": "しか（～ない）",
+    "japanese_basic": "しか（～ない）",
+    "english": "only"
+  },
+  {
+    "japanese_advance": "半分",
+    "japanese_basic": "はんぶん",
+    "english": "half"
+  },
+  {
+    "japanese_advance": "上がる",
+    "japanese_basic": "あがる",
+    "english": "rise, go up"
+  },
+  {
+    "japanese_advance": "下がる",
+    "japanese_basic": "さがる",
+    "english": "fall, go down"
+  },
+  {
+    "japanese_advance": "渡す",
+    "japanese_basic": "わたす",
+    "english": "handover"
+  },
+  {
+    "japanese_advance": "見せる",
+    "japanese_basic": "みせる",
+    "english": "show"
+  },
+  {
+    "japanese_advance": "切る",
+    "japanese_basic": "きる",
+    "english": "cut"
+  },
+  {
+    "japanese_advance": "消す",
+    "japanese_basic": "けす",
+    "english": "erase, turn off"
+  },
+  {
+    "japanese_advance": "違う",
+    "japanese_basic": "ちがう",
+    "english": "differ, wrong"
+  },
+  {
+    "japanese_advance": "選ぶ",
+    "japanese_basic": "えらぶ",
+    "english": "choose"
+  },
+  {
+    "japanese_advance": "決める",
+    "japanese_basic": "きめる",
+    "english": "decide"
+  },
+  {
+    "japanese_advance": "忘れる",
+    "japanese_basic": "わすれる",
+    "english": "forget"
+  },
+  {
+    "japanese_advance": "踊る",
+    "japanese_basic": "おどる",
+    "english": "dance"
+  },
+  {
+    "japanese_advance": "弾く",
+    "japanese_basic": "ひく",
+    "english": "play instruments"
+  },
+  {
+    "japanese_advance": "卒業する",
+    "japanese_basic": "そつぎょうする",
+    "english": "graduate"
+  }
+]

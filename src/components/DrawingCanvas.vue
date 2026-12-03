@@ -8,6 +8,8 @@
  *    línea guía horizontal. Su proporción real se obtiene con getAspect() (expuesto).
  *    Por defecto es cuadrado con una cruz guía (un kanji).
  *  - strokeScale (Number): multiplica el grosor del trazo (1 = normal). Redibuja al cambiar.
+ *  - guide (String) + guideFont (String): kanji modelo semitransparente de fondo para calcar
+ *    (se dibuja en el lienzo con src/lib/guideGlyph.js, igual que en la evaluación).
  * Emits:
  *  - strokes-change(strokes): al terminar, deshacer o borrar un trazo.
  *    strokes: Array<Array<{ x, y, t }>> con x (respecto al ancho) e y (respecto al alto)
@@ -16,6 +18,7 @@
  * La guía va en un fondo aparte (CSS): no forma parte del dibujo.
  */
 import { onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from 'vue'
+import { drawGuide, loadGuideFont } from '@/lib/guideGlyph'
 import { Button } from '@/components/ui/button'
 import { RotateCcw, Undo2 } from '@lucide/vue'
 import { useI18n } from 'vue-i18n'
@@ -26,6 +29,8 @@ const props = defineProps({
   disabled: { type: Boolean, default: false },
   wide: { type: Boolean, default: false },
   strokeScale: { type: Number, default: 1 },
+  guide: { type: String, default: '' },
+  guideFont: { type: String, default: '' },
 })
 const emit = defineEmits(['strokes-change'])
 
@@ -76,6 +81,7 @@ function drawStroke(stroke) {
 function redraw() {
   if (!ctx) return
   ctx.clearRect(0, 0, width, height)
+  if (props.guide) drawGuide(ctx, { text: props.guide, font: props.guideFont, w: width, h: height })
   setStyle()
   strokes.value.forEach(drawStroke)
 }
@@ -135,9 +141,22 @@ function clear() {
 /** Ancho / alto actual del lienzo (el reconocedor necesita la proporción real) */
 const getAspect = () => (height ? width / height : 1)
 
-defineExpose({ clear, getAspect })
+defineExpose({ clear, getAspect, getStrokes: () => strokes.value })
 
 watch(() => props.strokeScale, redraw)
+
+// El modelo de fondo necesita su fuente cargada; al cambiar de kanji se empieza de cero
+watch(
+  () => [props.guide, props.guideFont],
+  async () => {
+    if (props.guide && props.guideFont) await loadGuideFont(props.guideFont)
+    const hadStrokes = strokes.value.length > 0
+    strokes.value = []
+    redraw()
+    if (hadStrokes) emit('strokes-change', strokes.value)
+  },
+  { immediate: true },
+)
 
 onMounted(() => {
   resizeObserver = new ResizeObserver(resize)

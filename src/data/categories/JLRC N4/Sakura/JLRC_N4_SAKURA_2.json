@@ -1,0 +1,227 @@
+[
+  {
+    "japanese_advance": "〜かた",
+    "japanese_basic": "〜かた",
+    "english": "~way of doing Verb"
+  },
+  {
+    "japanese_advance": "〜やすい",
+    "japanese_basic": "〜やすい",
+    "english": "~easy to do Verb"
+  },
+  {
+    "japanese_advance": "〜にくい",
+    "japanese_basic": "〜にくい",
+    "english": "~hard to do Verb"
+  },
+  {
+    "japanese_advance": "〜はじめる",
+    "japanese_basic": "〜はじめる",
+    "english": "~start to do Verb"
+  },
+  {
+    "japanese_advance": "〜おわる",
+    "japanese_basic": "〜おわる",
+    "english": "~finish doing Verb"
+  },
+  {
+    "japanese_advance": "〜つづける",
+    "japanese_basic": "〜つづける",
+    "english": "~continue doing Verb"
+  },
+  {
+    "japanese_advance": "〜だす",
+    "japanese_basic": "〜だす",
+    "english": "~suddenly Verb"
+  },
+  {
+    "japanese_advance": "〜すぎる・すぎる",
+    "japanese_basic": "〜すぎる・すぎる",
+    "english": "~excessively, to exceed"
+  },
+  {
+    "japanese_advance": "仕⽅",
+    "japanese_basic": "しかた",
+    "english": "way, method"
+  },
+  {
+    "japanese_advance": "書き⽅",
+    "japanese_basic": "かきかた",
+    "english": "how to write, writing style"
+  },
+  {
+    "japanese_advance": "読み⽅",
+    "japanese_basic": "よみかた",
+    "english": "how to read, reading style"
+  },
+  {
+    "japanese_advance": "連絡先",
+    "japanese_basic": "れんらくさき",
+    "english": "contact address"
+  },
+  {
+    "japanese_advance": "記者",
+    "japanese_basic": "きしゃ",
+    "english": "reporter"
+  },
+  {
+    "japanese_advance": "新聞記者",
+    "japanese_basic": "しんぶんきしゃ",
+    "english": "newspaper reporter"
+  },
+  {
+    "japanese_advance": "作家",
+    "japanese_basic": "さっか",
+    "english": "author, writer"
+  },
+  {
+    "japanese_advance": "写真家",
+    "japanese_basic": "しゃしんか",
+    "english": "photographer"
+  },
+  {
+    "japanese_advance": "ほんやくしゃ",
+    "japanese_basic": "ほんやくしゃ",
+    "english": "translator"
+  },
+  {
+    "japanese_advance": "ほんやくする",
+    "japanese_basic": "ほんやくする",
+    "english": "translation, to translate"
+  },
+  {
+    "japanese_advance": "つうやくしゃ",
+    "japanese_basic": "つうやくしゃ",
+    "english": "interpreter"
+  },
+  {
+    "japanese_advance": "つうやくする",
+    "japanese_basic": "つうやくする",
+    "english": "interpretation, to interpret"
+  },
+  {
+    "japanese_advance": "医師",
+    "japanese_basic": "いし",
+    "english": "doctor, physician"
+  },
+  {
+    "japanese_advance": "⻭医者",
+    "japanese_basic": "はいしゃ",
+    "english": "dentist"
+  },
+  {
+    "japanese_advance": "かんごし",
+    "japanese_basic": "かんごし",
+    "english": "nurse"
+  },
+  {
+    "japanese_advance": "かんごふ",
+    "japanese_basic": "かんごふ",
+    "english": "nurse"
+  },
+  {
+    "japanese_advance": "公務員",
+    "japanese_basic": "こうむいん",
+    "english": "government worker"
+  },
+  {
+    "japanese_advance": "けいかん",
+    "japanese_basic": "けいかん",
+    "english": "police (general)"
+  },
+  {
+    "japanese_advance": "けいさつ",
+    "japanese_basic": "けいさつ",
+    "english": "police (general)"
+  },
+  {
+    "japanese_advance": "(お)まわりさん",
+    "japanese_basic": "(お)まわりさん",
+    "english": "police (police box)"
+  },
+  {
+    "japanese_advance": "銀⾏員",
+    "japanese_basic": "ぎんこういん",
+    "english": "bank employee"
+  },
+  {
+    "japanese_advance": "秘書",
+    "japanese_basic": "ひしょ",
+    "english": "secretary"
+  },
+  {
+    "japanese_advance": "運転⼿",
+    "japanese_basic": "うんてんしゅ",
+    "english": "driver"
+  },
+  {
+    "japanese_advance": "運転者",
+    "japanese_basic": "うんてんしゃ",
+    "english": "driver"
+  },
+  {
+    "japanese_advance": "歌⼿",
+    "japanese_basic": "かしゅ",
+    "english": "singer"
+  },
+  {
+    "japanese_advance": "じょゆう",
+    "japanese_basic": "じょゆう",
+    "english": "actress"
+  },
+  {
+    "japanese_advance": "はいゆう",
+    "japanese_basic": "はいゆう",
+    "english": "actor"
+  },
+  {
+    "japanese_advance": "報告する",
+    "japanese_basic": "ほうこくする",
+    "english": "report, information, to report"
+  },
+  {
+    "japanese_advance": "発表する",
+    "japanese_basic": "はっぴょうする",
+    "english": "announcement, to announce"
+  },
+  {
+    "japanese_advance": "いんさつ（する）",
+    "japanese_basic": "いんさつ（する）",
+    "english": "printing, to print"
+  },
+  {
+    "japanese_advance": "連絡する",
+    "japanese_basic": "れんらく（する）",
+    "english": "getting in touch, to contact"
+  },
+  {
+    "japanese_advance": "やる",
+    "japanese_basic": "やる",
+    "english": "to do"
+  },
+  {
+    "japanese_advance": "動く",
+    "japanese_basic": "うごく",
+    "english": "to move"
+  },
+  {
+    "japanese_advance": "間違える",
+    "japanese_basic": "まちがえる",
+    "english": "be mistaken"
+  },
+  {
+    "japanese_advance": "運ぶ",
+    "japanese_basic": "はこぶ",
+    "english": "to carry"
+  },
+  {
+    "japanese_advance": "⼿伝う",
+    "japanese_basic": "てつだう",
+    "english": "to help"
+  },
+  {
+    "japanese_advance": "配る",
+    "japanese_basic": "くばる",
+    "english": "to distribute"
+  }
+]

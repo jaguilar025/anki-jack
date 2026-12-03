@@ -1,0 +1,167 @@
+[
+  {
+    "japanese_advance": "頭",
+    "japanese_basic": "あたま",
+    "english": "head"
+  },
+  {
+    "japanese_advance": "顔",
+    "japanese_basic": "かお",
+    "english": "face"
+  },
+  {
+    "japanese_advance": "髪の毛",
+    "japanese_basic": "かみのけ",
+    "english": "hair"
+  },
+  {
+    "japanese_advance": "目",
+    "japanese_basic": "め",
+    "english": "eyes"
+  },
+  {
+    "japanese_advance": "鼻",
+    "japanese_basic": "はな",
+    "english": "nose"
+  },
+  {
+    "japanese_advance": "耳",
+    "japanese_basic": "みみ",
+    "english": "ears"
+  },
+  {
+    "japanese_advance": "口",
+    "japanese_basic": "くち",
+    "english": "mouth"
+  },
+  {
+    "japanese_advance": "歯",
+    "japanese_basic": "は",
+    "english": "teeth"
+  },
+  {
+    "japanese_advance": "首",
+    "japanese_basic": "くび",
+    "english": "neck"
+  },
+  {
+    "japanese_advance": "手",
+    "japanese_basic": "て",
+    "english": "hands"
+  },
+  {
+    "japanese_advance": "指",
+    "japanese_basic": "ゆび",
+    "english": "finger"
+  },
+  {
+    "japanese_advance": "爪",
+    "japanese_basic": "つめ",
+    "english": "fingernails"
+  },
+  {
+    "japanese_advance": "体",
+    "japanese_basic": "からだ",
+    "english": "body"
+  },
+  {
+    "japanese_advance": "お腹",
+    "japanese_basic": "おなか",
+    "english": "stomach"
+  },
+  {
+    "japanese_advance": "足",
+    "japanese_basic": "あし",
+    "english": "feet, leg"
+  },
+  {
+    "japanese_advance": "背",
+    "japanese_basic": "せ",
+    "english": "height"
+  },
+  {
+    "japanese_advance": "病気",
+    "japanese_basic": "びょうき",
+    "english": "sickness / illness"
+  },
+  {
+    "japanese_advance": "熱",
+    "japanese_basic": "ねつ",
+    "english": "fever"
+  },
+  {
+    "japanese_advance": "風邪",
+    "japanese_basic": "かぜ",
+    "english": "cold / flu"
+  },
+  {
+    "japanese_advance": "風邪薬",
+    "japanese_basic": "かぜぐすり",
+    "english": "cold medicine"
+  },
+  {
+    "japanese_advance": "消しゴム",
+    "japanese_basic": "けしゴム",
+    "english": "eraser"
+  },
+  {
+    "japanese_advance": "辞書",
+    "japanese_basic": "じしょ",
+    "english": "dictionary"
+  },
+  {
+    "japanese_advance": "地図",
+    "japanese_basic": "ちず",
+    "english": "map"
+  },
+  {
+    "japanese_advance": "借りる",
+    "japanese_basic": "かりる",
+    "english": "borrow"
+  },
+  {
+    "japanese_advance": "貸す",
+    "japanese_basic": "かす",
+    "english": "lend"
+  },
+  {
+    "japanese_advance": "返す",
+    "japanese_basic": "かえす",
+    "english": "return"
+  },
+  {
+    "japanese_advance": "払う",
+    "japanese_basic": "はらう",
+    "english": "pay"
+  },
+  {
+    "japanese_advance": "誰か",
+    "japanese_basic": "だれか",
+    "english": "somebody"
+  },
+  {
+    "japanese_advance": "誰も",
+    "japanese_basic": "だれも",
+    "english": "nobody"
+  },
+  {
+    "japanese_advance": "何か",
+    "japanese_basic": "なにか",
+    "english": "something"
+  },
+  {
+    "japanese_advance": "何も",
+    "japanese_basic": "なにも",
+    "english": "nothing"
+  },
+  {
+    "japanese_advance": "痛い",
+    "japanese_basic": "いたい",
+    "english": "painful"
+  },
+  {
+    "japanese_advance": "だるい",
+    "japanese_basic": "だるい",
+    "english": "sluggish"
+  }
+]
