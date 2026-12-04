@@ -1,20 +1,27 @@
 {
-  "camera": "Camera",
+  "title": "Lens",
+  "subtitle": "Read signs, menus and documents with your camera",
+  "hubLabel": "Lens tools",
+  "camera": "Take photo",
   "gallery": "Gallery",
-  "open": "Open",
-  "hubDesc": "Tools to understand Japanese text from a photo.",
+  "cameraFor": "Take a photo for {tool}",
+  "galleryFor": "Choose from gallery for {tool}",
   "tools": {
     "furigana": {
       "title": "Furigana",
-      "description": "Take or choose a photo of Japanese text and see the same text with furigana over the kanji, ready to select and copy."
-    },
-    "kanji": {
-      "title": "Identify kanji",
-      "description": "Point at a kanji to see its details (N5 kanji)."
+      "task": "Read a sign or a menu",
+      "description": "Take a photo of some text and get furigana over every kanji. The text can be selected and copied."
     },
     "words": {
       "title": "Words",
-      "description": "Scan Japanese text and tap any word to hear it, see its furigana, translate it or copy it."
+      "task": "Understand a document word by word",
+      "description": "Tap any word in the photo to hear it, see its reading, translate it or copy it."
+    },
+    "kanji": {
+      "title": "Identify kanji",
+      "task": "Which kanji is this?",
+      "description": "Frame a single kanji and see its card: meaning, readings and vocabulary.",
+      "note": "Only recognises N5 kanji."
     }
   },
   "processing": "Reading the text…",

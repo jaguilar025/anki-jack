@@ -1,0 +1,86 @@
+{
+  "title": "单词",
+  "subtitle": "选择一个列表并练习",
+  "resume": {
+    "label": "继续 {list}",
+    "session": "你进行到第 {n} 个，共 {total} 个",
+    "best": "最佳 {best}/{total}",
+    "fresh": "你上次的列表"
+  },
+  "browser": {
+    "search": "搜索列表…",
+    "searchLabel": "搜索列表",
+    "clearSearch": "清除搜索",
+    "root": "章节",
+    "back": "返回 {name}",
+    "pathLabel": "当前章节",
+    "count": "{n} 个单词 | {n} 个单词",
+    "lists": "{n} 个列表 | {n} 个列表",
+    "best": "最佳 {best}/{total}",
+    "bestLabel": "你的最佳成绩：{best}/{total}",
+    "noResults": "没有匹配“{q}”的列表。",
+    "selected": "已选择",
+    "jlpt": "JLPT {level} 级",
+    "reviewDue": "{n} 个待复习",
+    "new": "未练习",
+    "stars": "{n}/3 星",
+    "chapterProgress": "已练习 {done}/{n}",
+    "playedLabel": "练习于 {when}"
+  },
+  "cta": {
+    "go": "学习",
+    "study": "学习 · {list}（{n}）",
+    "pick": "选择一个列表",
+    "pickHint": "点按列表开始",
+    "noShow": "请在设置的“卡片上显示”中开启一项",
+    "view": "查看列表"
+  },
+  "settings": {
+    "open": "设置",
+    "title": "练习设置",
+    "desc": "保存后，下次练习时仍然生效。",
+    "done": "完成",
+    "show": "卡片上显示",
+    "audio": "音频",
+    "kanji": "汉字",
+    "furigana": "注音",
+    "english": "译文",
+    "autoAudio": "每张卡片出现时自动播放音频",
+    "answer": "你用以下内容作答",
+    "answerJapanese": "日语",
+    "answerEnglish": "译文",
+    "input": "作答方式",
+    "inputChoice": "从 4 个选项中选择",
+    "inputType": "输入答案",
+    "timer": "每张卡片的时限",
+    "seconds": "{n} 秒",
+    "untimed": "不限时",
+    "round": "每轮卡片数",
+    "roundAll": "全部",
+    "conflict": "这正是你要作答的内容",
+    "langNote": "“{list}”中的译文：{lang}"
+  },
+  "chapter": {
+    "jlrc": "入门 · JLRC",
+    "jlrcN4": "N4 级 · JLRC",
+    "isiVocab": "词汇 · ISI 课程",
+    "isiKanji": "汉字 · ISI 课程",
+    "topics": "通用主题",
+    "sakura": "樱",
+    "ume": "梅"
+  },
+  "topic": {
+    "general": "通用词汇",
+    "family": "家人",
+    "locatives": "场所",
+    "demonstratives": "指示词和疑问词",
+    "adjectives": "形容词",
+    "verbs": "动词",
+    "lesson": "第 {n} 课"
+  },
+  "lang": {
+    "spanish": "西班牙语",
+    "english": "英语",
+    "translation": "译文"
+  }
+}

@@ -12,6 +12,25 @@ const OPENAI_TTS_STYLE = 'pirate-v1'
 const voiceVoxStatus = ref(false)
 const elevanLabsStatus = ref(false)
 
+// Audios sonando ahora mismo (de cualquier instancia de useAudio)
+const playing = new Set()
+
+/**
+ * Espera a que terminen los audios que están sonando (p. ej. el "¡Correcto!" antes de leer
+ * la siguiente tarjeta). `maxMs` evita esperar para siempre si un audio se queda colgado.
+ */
+export function waitForVoice(maxMs = 5000) {
+  if (!playing.size) return Promise.resolve()
+  const all = [...playing].map(
+    (a) => new Promise((resolve) => {
+      a.addEventListener('ended', resolve, { once: true })
+      a.addEventListener('pause', resolve, { once: true })
+      a.addEventListener('error', resolve, { once: true })
+    }),
+  )
+  return Promise.race([Promise.all(all), new Promise((r) => setTimeout(r, maxMs))])
+}
+
 // Decodifica base64 a Uint8Array (sustituye a Buffer.from(..., 'base64'))
 function base64ToBytes(b64) {
   const bin = atob(b64)
@@ -94,8 +113,11 @@ export function useAudio({ onAudio, cache = true } = {}) {
     currentAudio = audio
 
     audio.onplay = () => { isVoiceVoxSpeaking.value = true }
+    playing.add(audio)
+    audio.addEventListener('pause', () => playing.delete(audio))
 
     const cleanup = () => {
+      playing.delete(audio)
       isVoiceVoxSpeaking.value = false
       URL.revokeObjectURL(audioUrl)
       audioUrls.delete(audioUrl)

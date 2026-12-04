@@ -1,20 +1,27 @@
 {
-  "camera": "Cámara",
+  "title": "Lens",
+  "subtitle": "Lee carteles, menús y documentos con la cámara",
+  "hubLabel": "Herramientas de Lens",
+  "camera": "Hacer foto",
   "gallery": "Galería",
-  "open": "Abrir",
-  "hubDesc": "Herramientas para entender texto japonés a partir de una foto.",
+  "cameraFor": "Hacer foto para {tool}",
+  "galleryFor": "Elegir de la galería para {tool}",
   "tools": {
     "furigana": {
       "title": "Furigana",
-      "description": "Toma o elige una foto de un texto en japonés y verás el mismo texto con furigana sobre los kanji, listo para seleccionar y copiar."
-    },
-    "kanji": {
-      "title": "Identificar kanji",
-      "description": "Apunta a un kanji y muestra su ficha (kanji de N5)."
+      "task": "Lee un cartel o un menú",
+      "description": "Haz una foto de un texto y verás furigana sobre cada kanji. El texto se puede seleccionar y copiar."
     },
     "words": {
       "title": "Palabras",
-      "description": "Escanea un texto en japonés y toca cualquier palabra para escucharla, ver su furigana, traducirla o copiarla."
+      "task": "Entiende un documento palabra a palabra",
+      "description": "Toca cualquier palabra de la foto para escucharla, ver su lectura, traducirla o copiarla."
+    },
+    "kanji": {
+      "title": "Identificar kanji",
+      "task": "¿Qué kanji es este?",
+      "description": "Enfoca un solo kanji y ve su ficha: significado, lecturas y vocabulario.",
+      "note": "Solo reconoce kanji de nivel N5."
     }
   },
   "processing": "Leyendo el texto…",

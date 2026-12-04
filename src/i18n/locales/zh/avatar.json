@@ -1,0 +1,176 @@
+{
+  "nav": {
+    "back": "返回首页",
+    "history": "历史记录",
+    "motions": "动作",
+    "settings": "设置",
+    "video": "背景视频",
+    "dock": "对话控制",
+    "historyShort": "历史",
+    "motionsShort": "动作",
+    "settingsShort": "设置",
+    "videoShort": "视频"
+  },
+  "view": {
+    "downloading": "正在下载头像…",
+    "unmute": "取消静音",
+    "mute": "静音",
+    "volume": "音量",
+    "duck": "角色说话时降低视频音量",
+    "quality": "画质：{quality}",
+    "qualityNote": "YouTube 会根据尺寸和网络状况自动调整。",
+    "start": "开始",
+    "talkingWith": "正在与 {name} 对话"
+  },
+  "log": {
+    "title": "历史记录",
+    "empty": "还没有消息"
+  },
+  "input": {
+    "generating": "正在生成回复…",
+    "listening": "正在聆听…",
+    "placeholder": "输入消息…",
+    "micStop": "停止听写",
+    "micStart": "语音输入（日语）",
+    "send": "发送",
+    "stop": "停止",
+    "micDenied": "请允许访问麦克风以使用听写功能",
+    "micError": "麦克风错误：{error}",
+    "micStarting": "正在启动麦克风…",
+    "micTimeout": "麦克风没有响应。请检查浏览器的麦克风权限，或关闭其他正在使用麦克风的应用。",
+    "micBusy": "无法使用麦克风（未找到设备，或其他应用正在使用）。",
+    "micService": "系统听写已关闭。在 iPhone 上请前往：设置 → 通用 → 键盘 → 启用听写。",
+    "micNetwork": "听写需要网络连接。",
+    "micLanguage": "你的设备不支持日语听写。",
+    "micEndedEarly": "听写已结束，但没有听到任何内容。如果角色语音或视频正在播放，请等它结束后再试一次。"
+  },
+  "motions": {
+    "title": "动作",
+    "gestures": "手势",
+    "emotions": "表情",
+    "animations": "动画（.vrma）",
+    "removeAnimation": "删除动画",
+    "none": "还没有动画。官方 VRoid 合集包含 7 个免费动画（3.3 MB）。",
+    "add": "添加 .vrma 或 .zip",
+    "pack": "VRoid 合集（Booth）",
+    "noModelMotions": "该模型没有自带的动画或表情。",
+    "added": "动画已添加",
+    "addedMany": "已添加 {count} 个动画",
+    "addFailed": "无法添加动画",
+    "modelMotions": "模型动画",
+    "modelExpressions": "模型表情"
+  },
+  "gesture": {
+    "nod": "点头",
+    "shake": "摇头",
+    "tilt": "歪头",
+    "leanBack": "吃惊",
+    "droop": "低头",
+    "lookAround": "环顾四周",
+    "bow": "鞠躬"
+  },
+  "emotion": {
+    "happy": "开心",
+    "sad": "难过",
+    "angry": "生气",
+    "surprised": "惊讶",
+    "relaxed": "放松",
+    "think": "思考"
+  },
+  "ambience": {
+    "day": "白天",
+    "sunset": "黄昏",
+    "night": "夜晚",
+    "studio": "工作室",
+    "neon": "霓虹",
+    "sakura": "樱花",
+    "title": "氛围",
+    "vrmFormat": "VRM（3D）· 灯光",
+    "live2dFormat": "Live2D · 颜色滤镜",
+    "fine": "精细调整",
+    "custom": "· 自定义",
+    "intensity": "强度",
+    "direction": "方向（← →）",
+    "height": "高度",
+    "keyLight": "主光",
+    "skyGround": "天空与地面光",
+    "skyGroundShort": "天空 / 地面",
+    "rim": "轮廓光",
+    "live2dNote": "Live2D 是 2D 模型，没有灯光，因此改为调整模型颜色。",
+    "brightness": "亮度",
+    "saturation": "饱和度",
+    "tint": "色调",
+    "reset": "重置"
+  },
+  "background": {
+    "aurora": "极光",
+    "sakura": "樱花",
+    "sunset": "黄昏",
+    "mint": "薄荷",
+    "night": "夜晚",
+    "studio": "工作室",
+    "green": "绿幕",
+    "bridge": "桥",
+    "room": "房间",
+    "sakuraPark": "樱花公园"
+  },
+  "stage": {
+    "loading": "正在加载头像…",
+    "vrmError": "无法加载 {url}",
+    "vrmHint": "请将模型放置在 {path}",
+    "live2dError": "无法加载 Live2D 模型（它是否为包含 .model3.json 文件的 .zip？）"
+  },
+  "errors": {
+    "vrmInvalid": "该文件不包含 VRM 模型",
+    "avatarMissing": "头像文件已不再保存",
+    "alreadyDownloading": "正在下载中",
+    "badAvatarFile": "请使用 .vrm（3D）或 .zip（Live2D）文件",
+    "noVrma": "未找到 .vrma 文件"
+  },
+  "settings": {
+    "title": "设置",
+    "description": "自定义头像和场景。",
+    "avatar": "头像",
+    "downloading": "下载中",
+    "own": "自定义 · {size}",
+    "removeAvatar": "删除头像",
+    "upload": "上传自己的",
+    "moreModels": "获取更多模型：",
+    "hint": {
+      "vroidHub": "免费的社区模型",
+      "vroidStudio": "创建你自己的头像（免费）",
+      "boothMixed": "免费和付费模型",
+      "nizima": "Live2D 官方商店",
+      "samples": "Live2D Inc. 提供的免费示例"
+    },
+    "link": {
+      "samples": "示例模型"
+    },
+    "avatarAdded": "已添加头像“{name}”",
+    "avatarSaveFailed": "无法保存头像",
+    "imageFailed": "无法使用该图片（是否太大？）",
+    "badYoutube": "这个链接看起来不是 YouTube 视频",
+    "background": "背景",
+    "color": "颜色",
+    "useVideo": "使用此视频",
+    "youtubeBg": "YouTube 视频作为背景",
+    "youtubeNote": "循环播放；声音请使用菜单中的视频按钮控制。",
+    "removeVideo": "移除视频",
+    "use": "使用",
+    "useImage": "使用此图片",
+    "yourImage": "你的图片",
+    "imagePrompt": "使用自己的图片作为背景",
+    "change": "更换",
+    "uploadImage": "上传",
+    "removeImage": "移除图片",
+    "included": "内置"
+  },
+  "commands": {
+    "needsFormat": "此指令需要 {format} 格式的头像",
+    "failed": "无法播放该动画"
+  },
+  "subtitle": {
+    "collapse": "收起",
+    "expand": "展开"
+  }
+}

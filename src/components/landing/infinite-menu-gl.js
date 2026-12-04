@@ -102,11 +102,15 @@ void main() {
     float borderRadius = 0.5 - borderWidth; // Inner radius of the border
 
     // Check if fragment is in the border region
+    // Salida premultiplicada (el canvas es transparente y deja ver el cielo de fondo)
     if (dist > borderRadius && dist <= 0.5) {
-        outColor = vec4(1.0, 1.0, 1.0, vAlpha); // White border with same alpha
+        outColor = vec4(vec3(vAlpha), vAlpha); // Borde blanco
     } else if (dist <= borderRadius) {
-        outColor = texture(uTex, st);
-        outColor.a *= vAlpha;
+        // Los retratos son dibujos de línea blanca sobre negro: se muestran tal cual, sobre el
+        // fondo negro de la portada (pendiente: retratos pensados para el mundo de la app).
+        vec4 tex = texture(uTex, st);
+        vec3 rgb = mix(vec3(0.0), tex.rgb, tex.a);
+        outColor = vec4(rgb * vAlpha, vAlpha);
     } else {
         discard; // Discard fragments outside the disc
     }
@@ -592,6 +596,27 @@ export class InfiniteGridMenu {
     this.#updateProjectionMatrix(gl);
   }
 
+  /**
+   * Gira la esfera (con el mismo imán del soltar) hasta dejar delante el personaje `itemIndex`.
+   * Para el teclado y para abrir la portada con la compañera actual ya delante.
+   */
+  focusItem(itemIndex) {
+    const n = this.items.length;
+    if (!n || !this.instancePositions) return;
+    let best = null;
+    let bestDot = -Infinity;
+    for (let i = 0; i < this.instancePositions.length; ++i) {
+      if (i % n !== itemIndex) continue;
+      const w = vec3.normalize(vec3.create(), this.#getVertexWorldPosition(i));
+      const d = vec3.dot(w, this.control.snapDirection);
+      if (d > bestDot) {
+        bestDot = d;
+        best = i;
+      }
+    }
+    this.focusVertexIndex = best;
+  }
+
   destroy() {
     this.destroyed = true;
     cancelAnimationFrame(this.rafId);
@@ -611,7 +636,7 @@ export class InfiniteGridMenu {
   }
 
   #init(onInit) {
-    this.gl = this.canvas.getContext('webgl2', { antialias: true, alpha: false });
+    this.gl = this.canvas.getContext('webgl2', { antialias: true, alpha: true, premultipliedAlpha: true });
     const gl = this.gl;
     if (!gl) {
       throw new Error('No WebGL 2 context!');
@@ -858,8 +883,15 @@ export class InfiniteGridMenu {
       }
     }
 
+    // Arrastrar cancela un giro pedido con focusItem()
+    if (this.control.isPointerDown) this.focusVertexIndex = null;
+
     if (!this.control.isPointerDown) {
-      const nearestVertexIndex = this.#findNearestVertexIndex();
+      let nearestVertexIndex = this.#findNearestVertexIndex();
+      if (this.focusVertexIndex != null) {
+        if (nearestVertexIndex === this.focusVertexIndex) this.focusVertexIndex = null;
+        else nearestVertexIndex = this.focusVertexIndex;
+      }
       const itemIndex = nearestVertexIndex % Math.max(1, this.items.length);
       this.onActiveItemChange(itemIndex);
 

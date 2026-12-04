@@ -9,5 +9,71 @@
   "explain": "Explicar «{grammar}»",
   "focus": "Practicar «{grammar}»",
   "focused": "En foco: «{grammar}»",
-  "wholeLesson": "Toda la lección"
+  "wholeLesson": "Toda la lección",
+  "intro": "Practica una lección hablando con {name}.",
+  "startWith": "Hablar con {name}",
+  "subtitleLabel": "Lo último que dijo {name}",
+  "level": "Preintermedio",
+  "lessons": {
+    "1": {
+      "title": "Un nuevo paso",
+      "goal": "Presentarte con cortesía a alguien que acabas de conocer y hacer consultas causando buena impresión."
+    },
+    "2": {
+      "title": "De compras",
+      "goal": "Hablar con amigos de productos o del menú en tiendas y restaurantes, y comprar conversando con el personal."
+    },
+    "3": {
+      "title": "Mis metas",
+      "goal": "Hablar de tus metas y planes, y escuchar a otras personas para orientar tu futuro."
+    },
+    "4": {
+      "title": "En mi ciudad",
+      "goal": "Compartir información de la ciudad donde vives para disfrutar de la vida en Japón, y actuar a partir de ella."
+    },
+    "5": {
+      "title": "Un día difícil",
+      "goal": "Ante un imprevisto, explicar lo que pasa y resolverlo si es algo sencillo."
+    },
+    "6": {
+      "title": "¡Vamos de viaje!",
+      "goal": "Buscar información y pedir consejo para preparar un viaje antes de salir."
+    },
+    "7": {
+      "title": "A casa de los Nishikawa",
+      "goal": "Disfrutar de una visita a una casa japonesa, teniendo en cuenta la situación y la relación con la familia."
+    },
+    "8": {
+      "title": "Gracias",
+      "goal": "Expresar gratitud por cosas que te alegró que hicieran por ti."
+    },
+    "9": {
+      "title": "En el trabajo",
+      "goal": "Conversar pensando en los demás para trabajar a gusto en grupo."
+    },
+    "10": {
+      "title": "De viaje",
+      "goal": "Contar un problema o la situación durante un viaje, y describir de forma sencilla paisajes y edificios que viste."
+    },
+    "11": {
+      "title": "En la comunidad",
+      "goal": "Hablar con tus vecinos japoneses de tu vida reciente o de lo que te preocupa, y participar en actividades del barrio."
+    },
+    "12": {
+      "title": "Mi forma de cuidarme",
+      "goal": "Intercambiar con otros formas de mantenerse sano y qué hacer cuando uno no se encuentra bien."
+    },
+    "13": {
+      "title": "Lo que sienten padres e hijos",
+      "goal": "Opinar sobre algo que te llamó la atención en la tele o en la calle, y contar tus experiencias al respecto."
+    },
+    "14": {
+      "title": "Fiestas y eventos",
+      "goal": "Explicar las fiestas y costumbres de tu país para que la gente a tu alrededor lo conozca mejor."
+    },
+    "15": {
+      "title": "Noticias que me interesan",
+      "goal": "Compartir y comentar con otros lo que investigaste y pensaste sobre noticias o temas del día a día."
+    }
+  }
 }

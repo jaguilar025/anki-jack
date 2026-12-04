@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T00:00:00Z",
+  "title": "Design System: Repite",
+  "extensions": {
+    "colorMeta": {
+      "sky": { "role": "neutral", "displayName": "Daylight Azure", "canonical": "#4aa8ff", "tonalRamp": ["#06223f", "#0b3a6b", "#135a9f", "#1f7ad4", "#4aa8ff", "#8ccbff", "#c4e3ff", "#eef7ff"] },
+      "sky-top": { "role": "neutral", "displayName": "Sky Zenith", "canonical": "#3d9cf5" },
+      "sky-mid": { "role": "neutral", "displayName": "Sky Middle", "canonical": "#8ccbff" },
+      "sky-low": { "role": "neutral", "displayName": "Sky Haze", "canonical": "#dcefff" },
+      "sky-ground": { "role": "neutral", "displayName": "Sky Ground", "canonical": "#f3faff" },
+      "navy": { "role": "neutral", "displayName": "Navy Ink", "canonical": "#16234a", "tonalRamp": ["#0b1430", "#16234a", "#2a3a68", "#47577d", "#6e7da0", "#a9bce6", "#d4def3", "#eaf2ff"] },
+      "primary": { "role": "primary", "displayName": "Action Blue", "canonical": "#1459c0", "tonalRamp": ["#071f45", "#0c3374", "#1146a0", "#1459c0", "#3d7fdc", "#6fbcff", "#b5dbff", "#e2f0ff"] },
+      "ribbon-blue": { "role": "primary", "displayName": "Ribbon Blue", "canonical": "linear-gradient(180deg, #1f72d6 0%, #1866cc 50%, #1259bd 100%)" },
+      "gold": { "role": "secondary", "displayName": "Reward Gold", "canonical": "#ffc83d", "tonalRamp": ["#3d2400", "#6b3f00", "#9a5e00", "#d68a00", "#ffad1f", "#ffc83d", "#ffe07a", "#fff4cc"] },
+      "gold-ink": { "role": "secondary", "displayName": "Gold Ink", "canonical": "#6b3f00" },
+      "due": { "role": "secondary", "displayName": "Due Red", "canonical": "#ff5d5d", "tonalRamp": ["#4a0a0c", "#7a1418", "#b0242a", "#d93a3f", "#ff5d5d", "#ff8f8f", "#ffc4c4", "#ffecec"] },
+      "destructive": { "role": "tertiary", "displayName": "Answer Red", "canonical": "#d93a3f" },
+      "success": { "role": "tertiary", "displayName": "Answer Green", "canonical": "#178a5f", "tonalRamp": ["#04271a", "#0a4730", "#11694a", "#178a5f", "#3cc8a0", "#5fe0b0", "#b5f0db", "#e8fbf3"] },
+      "area-talk": { "role": "tertiary", "displayName": "Talk Rose", "canonical": "linear-gradient(to bottom, #d84a80, #ad235a)" },
+      "area-kanji": { "role": "tertiary", "displayName": "Kanji Jade", "canonical": "linear-gradient(to bottom, #1f9168, #11694a)" },
+      "area-words": { "role": "tertiary", "displayName": "Words Violet", "canonical": "linear-gradient(to bottom, #7d61e6, #5639c4)" },
+      "area-lens": { "role": "tertiary", "displayName": "Lens Blue", "canonical": "linear-gradient(to bottom, #2a7fe0, #1259bd)" },
+      "background": { "role": "neutral", "displayName": "Morning Mist", "canonical": "#eef7ff" },
+      "card": { "role": "neutral", "displayName": "Panel White", "canonical": "rgb(255 255 255 / 0.9)" },
+      "secondary": { "role": "neutral", "displayName": "Pale Sky Fill", "canonical": "#e2f0ff" },
+      "muted": { "role": "neutral", "displayName": "Mist", "canonical": "#e9f3ff" },
+      "muted-foreground": { "role": "neutral", "displayName": "Slate Text", "canonical": "#47577d" },
+      "accent": { "role": "neutral", "displayName": "Hover Mist", "canonical": "#dbecff" },
+      "border": { "role": "neutral", "displayName": "Rim Blue", "canonical": "#c9def5" },
+      "input": { "role": "neutral", "displayName": "Field Blue", "canonical": "#bcd5f0" },
+      "night-sky-top": { "role": "neutral", "displayName": "Night Zenith", "canonical": "#070d24" },
+      "night-background": { "role": "neutral", "displayName": "Night Ground", "canonical": "#0e1838" },
+      "night-card": { "role": "neutral", "displayName": "Night Panel", "canonical": "rgb(20 31 70 / 0.88)" },
+      "night-primary": { "role": "primary", "displayName": "Night Action Blue", "canonical": "#6fbcff" },
+      "night-foreground": { "role": "neutral", "displayName": "Night Ink", "canonical": "#eaf2ff" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Study result title only, in Action Blue." },
+      "headline": { "displayName": "Headline", "purpose": "Japanese area name in area root headers." },
+      "title": { "displayName": "Title", "purpose": "Sub-screen titles, companion bubble line, ribbon labels." },
+      "body": { "displayName": "Body", "purpose": "Translations under Japanese lines, descriptions." },
+      "label": { "displayName": "Label", "purpose": "Nav tab labels, gem captions, name tag, counters (tabular figures)." },
+      "study-glyph": { "displayName": "Study Glyph", "purpose": "Kanji and vocabulary being studied (Mincho serif)." },
+      "calligraphy": { "displayName": "Calligraphy", "purpose": "Gyosho practice only." }
+    },
+    "shadows": [
+      { "name": "panel-float", "value": "inset 0 0 0 1.5px var(--panel-rim), var(--panel-shadow)", "purpose": "Every panel; day shadow 0 10px 28px -8px rgb(22 35 74 / 0.28), night 0 12px 30px -8px rgb(0 0 0 / 0.55). Paired with backdrop-filter: saturate(1.4) blur(10px)." },
+      { "name": "ribbon-bevel", "value": "inset 0 -4px 0 rgb(8 40 110 / 0.35), inset 0 2px 0 rgb(255 255 255 / 0.4), 0 8px 18px -6px rgb(22 103 209 / 0.6)", "purpose": "Primary blue ribbon at rest." },
+      { "name": "ribbon-bevel-pressed", "value": "inset 0 -1px 0 rgb(8 40 110 / 0.35), inset 0 2px 0 rgb(255 255 255 / 0.4), 0 4px 10px -6px rgb(22 103 209 / 0.6)", "purpose": "Primary ribbon on press, with translateY(2px)." },
+      { "name": "gold-bevel", "value": "inset 0 -4px 0 rgb(150 80 0 / 0.28), inset 0 2px 0 rgb(255 255 255 / 0.65), 0 8px 18px -6px rgb(180 100 0 / 0.55)", "purpose": "Reward ribbon only." },
+      { "name": "gem-bevel", "value": "inset 0 -3px 0 rgb(0 0 0 / 0.14), inset 0 2px 0 rgb(255 255 255 / 0.5), 0 8px 16px -6px rgb(22 35 74 / 0.45)", "purpose": "Home area gems, with a 3px white ring." },
+      { "name": "card-bevel", "value": "inset 0 -3px 0 rgb(22 35 74 / 0.1), 0 4px 12px -6px rgb(22 35 74 / 0.35)", "purpose": "Idle study choice cards." }
+    ],
+    "motion": [
+      { "name": "press", "value": "120ms cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Ribbon press: transform and bevel shrink." },
+      { "name": "ease-out-expo", "value": "0.4s to 0.45s, expo-out", "purpose": "Choice card state changes and feedback reveal." },
+      { "name": "fade", "value": "300ms cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Landing carousel panel transitions." },
+      { "name": "exp-fill", "value": "700ms ease-out", "purpose": "EXP bar width." },
+      { "name": "reduced-motion", "value": "durations 0.01ms", "purpose": "All animation and transition collapse under prefers-reduced-motion." }
+    ],
+    "breakpoints": [
+      { "name": "choice-two-col", "value": "360px" },
+      { "name": "sm", "value": "640px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Ribbon",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single main action on a screen (続きから, Next, Retry, Start).",
+      "html": "<button class=\"ds-ribbon\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M6 4l14 8-14 8z\"/></svg><span lang=\"ja\">続きから</span></button>",
+      "css": ".ds-ribbon { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3.25rem; padding: 0 1.5rem; border: none; border-radius: 999px; font-family: 'M PLUS Rounded 1c', system-ui, sans-serif; font-size: 1rem; font-weight: 800; letter-spacing: 0.01em; color: #fff; text-shadow: 0 1px 0 rgb(8 40 110 / 0.35); background: linear-gradient(180deg, #1f72d6 0%, #1866cc 50%, #1259bd 100%); box-shadow: inset 0 -4px 0 rgb(8 40 110 / 0.35), inset 0 2px 0 rgb(255 255 255 / 0.4), 0 8px 18px -6px rgb(22 103 209 / 0.6); cursor: pointer; transition: transform 120ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 120ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-ribbon:active { transform: translateY(2px); box-shadow: inset 0 -1px 0 rgb(8 40 110 / 0.35), inset 0 2px 0 rgb(255 255 255 / 0.4), 0 4px 10px -6px rgb(22 103 209 / 0.6); } .ds-ribbon:focus-visible { outline: 2px solid #4aa8ff; outline-offset: 2px; }"
+    },
+    {
+      "name": "Reward Ribbon",
+      "kind": "button",
+      "refersTo": "button-reward",
+      "description": "Gold ribbon for earned states only (live streak).",
+      "html": "<span class=\"ds-ribbon-gold\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4 1-7 1-10z\"/></svg><span>7</span><span lang=\"ja\">日</span></span>",
+      "css": ".ds-ribbon-gold { display: inline-flex; align-items: center; gap: 0.25rem; height: 3rem; padding: 0 0.75rem; border-radius: 1.375rem; font-family: 'M PLUS Rounded 1c', system-ui, sans-serif; font-weight: 800; font-variant-numeric: tabular-nums; color: #6b3f00; background: linear-gradient(180deg, #ffe07a 0%, #ffc83d 55%, #ffad1f 100%); box-shadow: inset 0 -4px 0 rgb(150 80 0 / 0.28), inset 0 2px 0 rgb(255 255 255 / 0.65), 0 8px 18px -6px rgb(180 100 0 / 0.55); }"
+    },
+    {
+      "name": "Panel Button",
+      "kind": "button",
+      "refersTo": "button-panel",
+      "description": "Secondary action beside or under a ribbon.",
+      "html": "<button class=\"ds-panel-btn\">Home</button>",
+      "css": ".ds-panel-btn { display: flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; width: 100%; border: none; border-radius: 1.375rem; font-family: 'M PLUS Rounded 1c', system-ui, sans-serif; font-weight: 800; color: #1459c0; background: rgb(255 255 255 / 0.9); box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / 0.95), 0 10px 28px -8px rgb(22 35 74 / 0.28); cursor: pointer; } .ds-panel-btn:active { transform: translateY(1px); } .ds-panel-btn:focus-visible { outline: 2px solid #4aa8ff; outline-offset: 2px; }"
+    },
+    {
+      "name": "Companion Bubble",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "The companion's line in Japanese with its meaning beneath; the signature voice.",
+      "html": "<figure class=\"ds-bubble\"><figcaption class=\"ds-bubble-name\">ずんだもん</figcaption><p lang=\"ja\" class=\"ds-bubble-ja\">おはよう！ いっしょに始めよう</p><p class=\"ds-bubble-sub\">Pick your first list and let's start.</p><span class=\"ds-bubble-tail\"></span></figure>",
+      "css": ".ds-bubble { position: relative; margin: 16px 0 0; padding: 12px 16px; border-radius: 1.375rem; background: rgb(255 255 255 / 0.9); box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / 0.95), 0 10px 28px -8px rgb(22 35 74 / 0.28); color: #16234a; font-family: 'M PLUS Rounded 1c', system-ui, sans-serif; } .ds-bubble-name { position: absolute; top: -12px; left: 16px; padding: 2px 10px; border-radius: 999px; background: #1459c0; color: #fff; font-size: 0.6875rem; font-weight: 800; } .ds-bubble-ja { margin: 0; font-size: 1.0625rem; line-height: 1.375; font-weight: 800; } .ds-bubble-sub { margin: 2px 0 0; font-size: 0.8125rem; line-height: 1.375; color: #47577d; } .ds-bubble-tail { position: absolute; left: 50%; bottom: -8px; width: 16px; height: 16px; transform: translateX(-50%) rotate(45deg); background: rgb(255 255 255 / 0.9); box-shadow: inset -1.5px -1.5px 0 rgb(255 255 255 / 0.95); }"
+    },
+    {
+      "name": "Area Gem",
+      "kind": "custom",
+      "refersTo": "area-button",
+      "description": "Round area button from the home ring, with caption chip and due dot.",
+      "html": "<a class=\"ds-gem-wrap\" href=\"#\"><span class=\"ds-gem\"><span lang=\"ja\">単語</span><span class=\"ds-due\"></span></span><span class=\"ds-gem-cap\">Words</span></a>",
+      "css": ".ds-gem-wrap { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; text-decoration: none; color: #16234a; font-family: 'M PLUS Rounded 1c', system-ui, sans-serif; } .ds-gem { position: relative; display: grid; place-items: center; width: 3.75rem; height: 3.75rem; border-radius: 999px; color: #fff; font-size: 1.0625rem; font-weight: 800; text-shadow: 0 1px 0 rgb(0 0 0 / 0.18); background: linear-gradient(to bottom, #7d61e6, #5639c4); box-shadow: inset 0 -3px 0 rgb(0 0 0 / 0.14), inset 0 2px 0 rgb(255 255 255 / 0.5), 0 8px 16px -6px rgb(22 35 74 / 0.45), 0 0 0 3px rgb(255 255 255 / 0.9); transition: transform 150ms; } .ds-gem-wrap:active .ds-gem { transform: translateY(2px); } .ds-gem-wrap:focus-visible { outline: none; } .ds-gem-wrap:focus-visible .ds-gem { box-shadow: 0 0 0 3px #4aa8ff; } .ds-gem-cap { padding: 2px 8px; border-radius: 999px; background: rgb(255 255 255 / 0.9); font-size: 0.6875rem; font-weight: 700; box-shadow: 0 1px 2px rgb(22 35 74 / 0.15); } .ds-due { position: absolute; top: 2px; right: 2px; width: 10px; height: 10px; border-radius: 999px; background: #ff5d5d; box-shadow: 0 0 0 2px rgb(255 255 255 / 0.95); }"
+    },
+    {
+      "name": "Bottom Nav",
+      "kind": "nav",
+      "refersTo": "bottom-nav",
+      "description": "Fixed five-slot bar with raised centre Lens camera.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-tab ds-tab-active\" href=\"#\"><span class=\"ds-tab-ic\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\"><path d=\"M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z\"/></svg></span>Home</a><a class=\"ds-tab\" href=\"#\"><span class=\"ds-tab-ic\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\"><path d=\"M21 12a8 8 0 0 1-12 7l-5 1 1-4a8 8 0 1 1 16-4z\"/></svg></span>Talk</a><a class=\"ds-tab\" href=\"#\"><span class=\"ds-cam\"><svg width=\"28\" height=\"28\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\"><path d=\"M4 8h3l2-3h6l2 3h3v11H4z\"/><circle cx=\"12\" cy=\"13\" r=\"3.5\"/></svg></span>Lens</a><a class=\"ds-tab\" href=\"#\"><span class=\"ds-tab-ic\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\"><path d=\"M18 3l3 3-9 9-3 1 1-3z\"/><path d=\"M7 17c-2 0-3 2-4 4 3 0 5-1 5-3\"/></svg></span>Kanji</a><a class=\"ds-tab\" href=\"#\"><span class=\"ds-tab-ic\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\"><path d=\"M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2zM22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z\"/></svg><span class=\"ds-due\"></span></span>Words</a></nav>",
+      "css": ".ds-nav { display: grid; grid-template-columns: repeat(5, 1fr); max-width: 28rem; height: 4.25rem; padding: 0 4px; border-radius: 1.375rem; background: rgb(255 255 255 / 0.9); box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / 0.95), 0 10px 28px -8px rgb(22 35 74 / 0.28); font-family: 'M PLUS Rounded 1c', system-ui, sans-serif; } .ds-tab { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border-radius: 1rem; font-size: 0.6875rem; font-weight: 700; color: #47577d; text-decoration: none; transition: color 150ms; } .ds-tab:hover { color: #16234a; } .ds-tab:focus-visible { outline: 2px solid #4aa8ff; } .ds-tab-ic { position: relative; display: grid; place-items: center; width: 3rem; height: 2rem; border-radius: 999px; transition: background 150ms; } .ds-tab-active { color: #1459c0; } .ds-tab-active .ds-tab-ic { background: rgb(20 89 192 / 0.12); } .ds-cam { display: grid; place-items: center; width: 3.75rem; height: 3.75rem; margin-top: -1.75rem; border-radius: 999px; color: #fff; background: linear-gradient(180deg, #1f72d6 0%, #1866cc 50%, #1259bd 100%); box-shadow: 0 0 0 4px rgb(255 255 255 / 0.9), inset 0 -4px 0 rgb(8 40 110 / 0.35), inset 0 2px 0 rgb(255 255 255 / 0.4), 0 8px 18px -6px rgb(22 103 209 / 0.6); } .ds-due { position: absolute; top: -2px; right: 6px; width: 10px; height: 10px; border-radius: 999px; background: #ff5d5d; box-shadow: 0 0 0 2px rgb(255 255 255 / 0.95); }"
+    },
+    {
+      "name": "Study Choice Card",
+      "kind": "card",
+      "refersTo": "choice-idle",
+      "description": "Answer option; idle, right and wrong states.",
+      "html": "<div class=\"ds-choices\"><button class=\"ds-choice\">to eat</button><button class=\"ds-choice ds-choice-right\">to drink<span class=\"ds-badge\">&#10003;</span></button></div>",
+      "css": ".ds-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } .ds-choice { position: relative; min-height: 4.25rem; padding: 8px 12px; border: none; border-radius: 1.125rem; font-family: 'M PLUS Rounded 1c', system-ui, sans-serif; font-size: 0.9375rem; font-weight: 800; color: #16234a; background: #fff; box-shadow: inset 0 -3px 0 rgb(22 35 74 / 0.1), 0 4px 12px -6px rgb(22 35 74 / 0.35); cursor: pointer; transition: background-color 200ms, transform 120ms; } .ds-choice:hover { background: #f4f8fd; } .ds-choice:active { transform: translateY(2px); box-shadow: inset 0 -1px 0 rgb(22 35 74 / 0.1); } .ds-choice:focus-visible { outline: 2px solid #1459c0; outline-offset: 3px; } .ds-choice-right { color: #fff; background: #178a5f; box-shadow: inset 0 -3px 0 rgb(0 80 50 / 0.3), 0 6px 16px -6px rgb(20 140 100 / 0.6); } .ds-choice-right:hover { background: #178a5f; } .ds-badge { position: absolute; top: -8px; right: -6px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 999px; background: #fff; color: #1f9a6f; font-weight: 900; box-shadow: 0 4px 6px rgb(0 0 0 / 0.1); }"
+    },
+    {
+      "name": "Reward Chip",
+      "kind": "chip",
+      "refersTo": "reward-chip",
+      "description": "+EXP on study results.",
+      "html": "<span class=\"ds-reward\">+40 EXP</span>",
+      "css": ".ds-reward { display: inline-flex; align-items: center; gap: 4px; min-height: 2.25rem; padding: 0 0.875rem; border-radius: 999px; background: #ffc83d; color: #6b3f00; font-family: 'M PLUS Rounded 1c', system-ui, sans-serif; font-size: 1rem; font-weight: 800; box-shadow: inset 0 -2px 0 rgb(150 80 0 / 0.25); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Daylight Home Screen",
+    "overview": "Repite is built like the home screen of a gacha game played under a clear daytime sky. The companion stands full-bleed in the middle. The interface floats around her as a HUD made of white, translucent panels. Every screen with the bottom bar shares the same sky gradient ground, so moving between areas feels like moving around one place, not between separate pages.\n\nThe density is phone-first and one-handed. Large round touch targets, a bevelled blue ribbon for the one primary action, and a fixed five-slot bar with a raised centre camera. Ink is deep navy, never black. Colour has jobs. Blue means act, gold means reward, red means something is due, and each of the four areas has its own gem colour. The night theme is the same world under a navy night sky, not a separate palette idea.\n\nJapanese is first-class. UI chrome uses a rounded gothic. Study glyphs (kanji, vocabulary) use a Mincho serif. The calligraphy practice uses a real gyosho brush face.",
+    "keyCharacteristics": [
+      "Sky gradient ground on every navigated screen, fixed while content scrolls.",
+      "White translucent panels with a thin white inner rim and a soft navy-tinted drop shadow.",
+      "Tactile bevels. Ribbons, area gems and choice cards have a shaded bottom edge that flattens on press.",
+      "Strict colour jobs: blue acts, gold rewards, red marks what is due.",
+      "The companion's speech bubble is the signature voice on home, study results and errors."
+    ],
+    "rules": [
+      { "name": "The Colour Has One Job Rule", "body": "Blue means act, gold means reward, red means due. A primary action is never gold. A reward is never blue. Red never decorates.", "section": "colors" },
+      { "name": "The Gold Is Earned Rule", "body": "Gold appears only after the learner has earned something: EXP, a level, a live streak. A streak of zero shows as a plain panel with a grey flame.", "section": "colors" },
+      { "name": "The Navy Not Black Rule", "body": "Text and icons are navy in day and pale blue-white in night. Pure black is not part of the world.", "section": "colors" },
+      { "name": "The Two Scripts Rule", "body": "Interface text uses the rounded gothic. Anything the learner studies (a kanji, a word, a reading) uses the serif. Calligraphy practice alone uses Kouzan Gyosho.", "section": "typography" },
+      { "name": "The Japanese First Rule", "body": "Where a Japanese line and its meaning appear together, the Japanese line comes first and heavier (800). The meaning sits under it, smaller and muted.", "section": "typography" },
+      { "name": "The Heavy Voice Rule", "body": "Interface weight lives at 700 to 800. Regular 400 is for reading text only. Labels stay sentence case with no added tracking.", "section": "typography" },
+      { "name": "The Press Flattens Rule", "body": "Anything pressable has a shaded bottom edge. On press it moves down 1 to 2px and the bevel thins, like a physical button.", "section": "elevation" },
+      { "name": "The Tinted Shadow Rule", "body": "Shadows are tinted navy or tinted by the element's own hue. They are never neutral grey.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do put every screen that has the bottom bar on the sky gradient ground, and build its content from panels.",
+      "Do give each screen exactly one primary blue ribbon. Secondary actions are panel buttons.",
+      "Do keep gold for things earned: EXP, level-up, a live streak.",
+      "Do mark pending work with the 10px due dot, ringed in white, and nothing louder.",
+      "Do lead with Japanese at 800 weight and put the UI-language meaning beneath it in muted text.",
+      "Do set studied glyphs in Noto Serif JP and calligraphy in Kouzan Gyosho.",
+      "Do give every pressable surface a bottom bevel that flattens on press, and keep touch targets at 44px or more.",
+      "Do honour reduced motion. All animation and transition durations collapse when the user asks for it."
+    ],
+    "donts": [
+      "Don't use gold for a primary action, a nav state or decoration.",
+      "Don't use red for anything except the due dot, wrong answers and destructive actions.",
+      "Don't use pure black text or neutral grey shadows. Ink is navy and shadows are tinted.",
+      "Don't add hard offset shadows or visible outline borders to panels.",
+      "Don't set study material in the rounded gothic, or chrome in the serif.",
+      "Don't add uppercase, letter-spaced eyebrow labels above headings."
+    ]
+  }
+}

@@ -46,8 +46,8 @@ export function useDataActions() {
     }
   }
 
+  /** Borra progreso y listas propias. Sin preguntar: la confirmación la pone quien lo llama (AppMenu) */
   function clearAllData() {
-    if (!confirm(t('dashboard.data.confirmClear'))) return
     progressStore.clearProgress()
     categoriesStore.clearCustomCategories()
     toast.success(t('dashboard.data.cleared'), { description: t('dashboard.data.clearedDesc') })

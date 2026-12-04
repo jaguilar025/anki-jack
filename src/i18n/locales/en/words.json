@@ -1,0 +1,86 @@
+{
+  "title": "Words",
+  "subtitle": "Pick a list and practise",
+  "resume": {
+    "label": "Continue {list}",
+    "session": "You're on {n} of {total}",
+    "best": "Best {best}/{total}",
+    "fresh": "Your last list"
+  },
+  "browser": {
+    "search": "Search for a list…",
+    "searchLabel": "Search for a list",
+    "clearSearch": "Clear search",
+    "root": "Chapters",
+    "back": "Back to {name}",
+    "pathLabel": "Current chapter",
+    "count": "{n} word | {n} words",
+    "lists": "{n} list | {n} lists",
+    "best": "Best {best}/{total}",
+    "bestLabel": "Your best result: {best} of {total}",
+    "noResults": "No list matches “{q}”.",
+    "selected": "Selected",
+    "jlpt": "JLPT level {level}",
+    "reviewDue": "{n} to review",
+    "new": "Not played",
+    "stars": "{n} of 3 stars",
+    "chapterProgress": "{done} of {n} played",
+    "playedLabel": "Played {when}"
+  },
+  "cta": {
+    "go": "Study",
+    "study": "Study · {list} ({n})",
+    "pick": "Pick a list",
+    "pickHint": "Tap a list to start",
+    "noShow": "Turn something on under “On the card” in Settings",
+    "view": "View list"
+  },
+  "settings": {
+    "open": "Settings",
+    "title": "Practice settings",
+    "desc": "Saved for next time.",
+    "done": "Done",
+    "show": "On the card",
+    "audio": "Audio",
+    "kanji": "Kanji",
+    "furigana": "Furigana",
+    "english": "Translation",
+    "autoAudio": "Play the audio when each card appears",
+    "answer": "You answer in",
+    "answerJapanese": "Japanese",
+    "answerEnglish": "Translation",
+    "input": "How you answer",
+    "inputChoice": "Pick from 4",
+    "inputType": "Type it",
+    "timer": "Time per card",
+    "seconds": "{n} s",
+    "untimed": "No limit",
+    "round": "Cards per round",
+    "roundAll": "All",
+    "conflict": "That is what you answer",
+    "langNote": "Translation in “{list}”: {lang}"
+  },
+  "chapter": {
+    "jlrc": "First steps · JLRC",
+    "jlrcN4": "Level N4 · JLRC",
+    "isiVocab": "Vocabulary · ISI course",
+    "isiKanji": "Kanji · ISI course",
+    "topics": "General topics",
+    "sakura": "Sakura",
+    "ume": "Ume"
+  },
+  "topic": {
+    "general": "General vocabulary",
+    "family": "Family",
+    "locatives": "Places",
+    "demonstratives": "Demonstratives and question words",
+    "adjectives": "Adjectives",
+    "verbs": "Verbs",
+    "lesson": "Lesson {n}"
+  },
+  "lang": {
+    "spanish": "Spanish",
+    "english": "English",
+    "translation": "Translation"
+  }
+}

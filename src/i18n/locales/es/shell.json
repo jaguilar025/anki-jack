@@ -1,0 +1,11 @@
+{
+  "navLabel": "Navegación principal",
+  "due": "{n} palabras por repasar",
+  "tabs": {
+    "home": "Inicio",
+    "talk": "Conversar",
+    "lens": "Cámara",
+    "kanji": "Kanji",
+    "words": "Palabras"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "label": "Recorrido de bienvenida",
+  "stepOf": "Paso {n} de {total}",
+  "next": "Siguiente",
+  "skip": "Saltar",
+  "done": "¡Vamos!",
+  "steps": {
+    "profile": "Esta es mi ficha: mi nombre, mi voz (CV) y tu nivel. Tócala para cambiar mi cuerpo o mi voz.",
+    "resume": "Retoma tu última lista con un toque, justo donde la dejaste.",
+    "areas": "Aquí abajo están conversación, Cámara (furigana de carteles y menús), kanji y palabras.",
+    "companion": "Tócame cuando quieras y reaccionaré. Para hablar conmigo, entra en 会話."
+  }
+}

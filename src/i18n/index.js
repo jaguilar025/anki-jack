@@ -1,8 +1,8 @@
-// Internacionalización de la interfaz (vue-i18n): español, inglés y japonés.
+// Internacionalización de la interfaz (vue-i18n): español, inglés, japonés y chino (simplificado).
 //
 // Textos: src/i18n/locales/<idioma>/<área>.json. Cada archivo es un "namespace" y su nombre es
 // el prefijo de las claves: locales/es/study.json → t('study.card.skip').
-// Los tres idiomas deben tener las mismas claves (español es el de respaldo).
+// Todos los idiomas deben tener las mismas claves (español es el de respaldo).
 //
 // Uso:
 //   - en plantillas: {{ $t('common.back') }}
@@ -19,7 +19,11 @@ export const SUPPORTED_LOCALES = [
   { code: 'es', label: 'Español' },
   { code: 'en', label: 'English' },
   { code: 'ja', label: '日本語' },
+  { code: 'zh', label: '中文' },
 ]
+
+/** Valor de <html lang> para cada idioma (el chino es simplificado: elige glifos chinos) */
+export const htmlLang = (code) => (code === 'zh' ? 'zh-Hans' : code)
 const STORAGE_KEY = 'app-locale'
 
 // Carga todos los JSON: { es: { common: {...}, study: {...} }, en: {...}, ja: {...} }
@@ -50,7 +54,7 @@ export const i18n = createI18n({
 export function setLocale(code) {
   i18n.global.locale.value = code
   localStorage.setItem(STORAGE_KEY, code)
-  document.documentElement.lang = code
+  document.documentElement.lang = htmlLang(code)
 }
 
-document.documentElement.lang = i18n.global.locale.value
+document.documentElement.lang = htmlLang(i18n.global.locale.value)

@@ -1,0 +1,19 @@
+{
+  "bubble": {
+    "done": "今天：{cards} 张卡片，+{xp} EXP。干得漂亮！",
+    "keepStreak": "已连续 {n} 天。今天学一学，保持你的连续记录吧。",
+    "resume": "从上次停下的地方继续吧。",
+    "first": "选择你的第一个列表，开始学习吧。",
+    "avatarError": "我没能加载我的模型。请检查网络连接后重试。"
+  },
+  "levelLabel": "等级 {level}：{into} / {needed} EXP",
+  "streakLabel": "连续学习：{n} 天",
+  "pickFirstList": "选择你的第一个列表",
+  "best": "最佳 {best}/{total}",
+  "avatarDownloading": "正在下载你的伙伴…{pct}%",
+  "tapCompanion": "点按 {name}",
+  "openProfile": "{name} 的资料（CV {cv}）",
+  "starter": "基础词汇 · N5",
+  "review": "复习 {n} 个错题单词",
+  "retryAvatar": "重试"
+}

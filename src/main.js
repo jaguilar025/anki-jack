@@ -1,3 +1,13 @@
+// Fuentes servidas desde la app (sin CDN): funcionan sin conexión y dentro de Capacitor.
+// Cada archivo trae subconjuntos con unicode-range: el navegador solo descarga lo que usa.
+import '@fontsource/m-plus-rounded-1c/400.css'
+import '@fontsource/m-plus-rounded-1c/500.css'
+import '@fontsource/m-plus-rounded-1c/700.css'
+import '@fontsource/m-plus-rounded-1c/800.css'
+import '@fontsource/noto-serif/400.css'
+import '@fontsource/noto-serif/600.css'
+import '@fontsource/noto-serif-jp/400.css'
+import '@fontsource/noto-serif-jp/600.css'
 import './assets/main.css'
 
 import { createApp } from 'vue'

@@ -45,12 +45,15 @@ defineExpose({ messagesEnd, scrollToBottom })
           <MessageBubble :character="character" :message="message" />
         </motion.div>
 
-        <div v-if="isLoading" class="flex justify-start">
+        <div v-if="isLoading" class="flex justify-start" role="status" :aria-label="t('avatar.input.generating')">
           <div class="bg-secondary text-secondary-foreground rounded-lg p-3 max-w-[80%]">
-            <div class="flex space-x-2">
-              <div class="w-2 h-2 rounded-full bg-primary animate-bounce" :style="{ animationDelay: '0ms' }"></div>
-              <div class="w-2 h-2 rounded-full bg-primary animate-bounce" :style="{ animationDelay: '300ms' }"></div>
-              <div class="w-2 h-2 rounded-full bg-primary animate-bounce" :style="{ animationDelay: '600ms' }"></div>
+            <div class="flex space-x-2" aria-hidden="true">
+              <div
+                v-for="delay in [0, 200, 400]"
+                :key="delay"
+                class="typing-dot size-2 rounded-full bg-primary"
+                :style="{ animationDelay: `${delay}ms` }"
+              />
             </div>
           </div>
         </div>
@@ -69,3 +72,21 @@ defineExpose({ messagesEnd, scrollToBottom })
     </div>
   </div>
 </template>
+
+<style scoped>
+/* Indicador de "escribiendo": un pulso suave con salida exponencial (sin rebote) */
+.typing-dot {
+  animation: typing-dot 1.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+@keyframes typing-dot {
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  30% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+</style>

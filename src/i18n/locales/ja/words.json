@@ -1,0 +1,86 @@
+{
+  "title": "単語",
+  "subtitle": "リストを選んで練習しよう",
+  "resume": {
+    "label": "{list} の続き",
+    "session": "{total}問中 {n}問目",
+    "best": "ベスト {best}/{total}",
+    "fresh": "前回のリスト"
+  },
+  "browser": {
+    "search": "リストを検索…",
+    "searchLabel": "リストを検索",
+    "clearSearch": "検索をクリア",
+    "root": "チャプター",
+    "back": "{name} に戻る",
+    "pathLabel": "現在のチャプター",
+    "count": "{n}語",
+    "lists": "{n}リスト",
+    "best": "ベスト {best}/{total}",
+    "bestLabel": "ベスト記録: {total}問中 {best}問正解",
+    "noResults": "「{q}」に一致するリストはありません。",
+    "selected": "選択中",
+    "jlpt": "JLPT {level}",
+    "reviewDue": "復習 {n}",
+    "new": "未プレイ",
+    "stars": "星 {n} / 3",
+    "chapterProgress": "{n}中 {done} プレイ済み",
+    "playedLabel": "{when}にプレイ"
+  },
+  "cta": {
+    "go": "学習する",
+    "study": "学習する · {list}({n})",
+    "pick": "リストを選んでね",
+    "pickHint": "リストをタップして開始",
+    "noShow": "設定の「カードに表示」で一つ以上オンにしてね",
+    "view": "一覧を見る"
+  },
+  "settings": {
+    "open": "設定",
+    "title": "練習の設定",
+    "desc": "次回も同じ設定で始まります。",
+    "done": "完了",
+    "show": "カードに表示",
+    "audio": "音声",
+    "kanji": "漢字",
+    "furigana": "ふりがな",
+    "english": "訳",
+    "autoAudio": "カードが出たら音声を自動再生",
+    "answer": "答える言語",
+    "answerJapanese": "日本語",
+    "answerEnglish": "訳",
+    "input": "答え方",
+    "inputChoice": "4択",
+    "inputType": "入力",
+    "timer": "1枚あたりの時間",
+    "seconds": "{n}秒",
+    "untimed": "なし",
+    "round": "1回の枚数",
+    "roundAll": "全部",
+    "conflict": "答えと同じ",
+    "langNote": "「{list}」の訳: {lang}"
+  },
+  "chapter": {
+    "jlrc": "はじめの一歩 · JLRC",
+    "jlrcN4": "N4レベル · JLRC",
+    "isiVocab": "語彙 · ISIコース",
+    "isiKanji": "漢字 · ISIコース",
+    "topics": "いろいろなテーマ",
+    "sakura": "さくら",
+    "ume": "うめ"
+  },
+  "topic": {
+    "general": "基本の語彙",
+    "family": "家族",
+    "locatives": "場所",
+    "demonstratives": "こそあど・疑問詞",
+    "adjectives": "形容詞",
+    "verbs": "動詞",
+    "lesson": "第{n}課"
+  },
+  "lang": {
+    "spanish": "スペイン語",
+    "english": "英語",
+    "translation": "訳"
+  }
+}

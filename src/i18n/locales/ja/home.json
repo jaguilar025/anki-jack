@@ -1,0 +1,19 @@
+{
+  "bubble": {
+    "done": "今日は{cards}枚、+{xp} EXP。よくがんばったね！",
+    "keepStreak": "{n}日連続。今日も勉強して記録をつなげよう。",
+    "resume": "前回の続きから始めよう。",
+    "first": "最初のリストを選んで始めよう。",
+    "avatarError": "モデルを読み込めませんでした。接続を確認してもう一度。"
+  },
+  "levelLabel": "レベル{level}：{into}／{needed} EXP",
+  "streakLabel": "連続{n}日",
+  "pickFirstList": "最初のリストを選ぶ",
+  "best": "ベスト {best}/{total}",
+  "avatarDownloading": "パートナーをダウンロード中… {pct}%",
+  "tapCompanion": "{name}をタップ",
+  "openProfile": "{name}のプロフィール（CV {cv}）",
+  "starter": "基本の単語・N5",
+  "review": "まちがえた単語を復習（{n}語）",
+  "retryAvatar": "もう一度"
+}

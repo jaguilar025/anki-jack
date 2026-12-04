@@ -36,7 +36,7 @@ export const AMBIENCES = [
     labelKey: 'avatar.ambience.night',
     swatch: 'linear-gradient(160deg, #3a4a7a, #101020)',
     vrm: {
-      key: { color: '#9fb4ff', intensity: 1.2, azimuth: 40, elevation: 55 },
+      key: { color: '#9fb4ff', intensity: 5, azimuth: 40, elevation: 55 },
       sky: '#3a4a7a', ground: '#101020', hemi: 0.7,
       rim: { color: '#7aa2ff', intensity: 1.4 },
     },
@@ -78,3 +78,6 @@ export const AMBIENCES = [
 ]
 
 export const DEFAULT_AMBIENCE = AMBIENCES[0]
+
+/** Ambiente que acompaña a cada tema de la app: claro → día, oscuro → noche */
+export const ambienceForTheme = (dark) => (dark ? 'night' : 'day')

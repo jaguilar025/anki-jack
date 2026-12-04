@@ -1,15 +1,33 @@
 {
   "loading": "Loading…",
   "review": "Review {n}",
-  "reviewDone": "Review {n} complete",
-  "gameOver": "Game over",
-  "grade": "Grade: {grade} / 10",
-  "noFailed": "You have no missed words left!",
+  "progressLabel": "Card {n} of {total}",
   "reviewFailed": "Review missed ({n})",
-  "restartAll": "Restart all",
-  "backHome": "Back to home",
+  "again": "Play again",
+  "backHome": "Back to Home",
+  "noFailed": "You have no missed words left!",
+  "timer": {
+    "label": "Time left: {s} seconds",
+    "pause": "Pause",
+    "resume": "Resume",
+    "paused": "Paused",
+    "pausedHint": "The clock is stopped. Carry on whenever you're ready."
+  },
+  "session": {
+    "title": "You have an unfinished session",
+    "detail": "You were on card {n} of {total}, with {correct} right.",
+    "resume": "Resume",
+    "restart": "Start over"
+  },
+  "choice": {
+    "label": "Pick the answer",
+    "correct": "Correct!",
+    "wrong": "The answer was “{answer}”",
+    "timeout": "Time's up. It was “{answer}”",
+    "option": "Option {n}"
+  },
   "card": {
-    "skip": "Skip →",
+    "skip": "Skip",
     "playAudio": "Play audio (Ctrl)",
     "furigana": "Furigana",
     "placeholder": "Type your answer...",
@@ -17,10 +35,37 @@
     "showAnswer": "Show answer",
     "next": "Next"
   },
+  "result": {
+    "clear": "List complete",
+    "reviewClear": "Review {n} complete",
+    "score": "{correct} of {total} right",
+    "stars": "{n} of 3 stars",
+    "exp": "+{n} EXP",
+    "expLabel": "You earned {n} experience points",
+    "levelUp": "Level up! You're now level {n}",
+    "streak": "{n}-day streak",
+    "streakToday": "Today's streak is safe",
+    "reviewNoExp": "Reviews don't earn EXP, but they still help you learn.",
+    "bubble": {
+      "perfect": "Perfect! You didn't miss a single one.",
+      "great": "Great job! You've almost mastered it.",
+      "good": "You're on the right track. Review the misses to earn more stars.",
+      "low": "No worries, that's how learning works. Let's review the misses together."
+    },
+    "perfect": "Not a single miss",
+    "retry": "Not this time: try another round",
+    "listen": "Listen to your companion"
+  },
   "table": {
     "audio": "Audio",
+    "kanji": "Kanji",
+    "kana": "Kana",
     "translation": "Translation",
-    "listen": "Listen to {word}"
+    "listen": "Listen to {word}",
+    "count": "{n} word | {n} words",
+    "study": "Study this list",
+    "japanese": "Japanese",
+    "columns": "Columns"
   },
   "conversation": {
     "title": "会話練習 (Conversation Practice)",
@@ -32,8 +77,5 @@
     "speak": "Listen to message",
     "hideTranslation": "Hide translation",
     "showTranslation": "Show translation"
-  },
-  "score": {
-    "points": "Points: {score}"
   }
 }

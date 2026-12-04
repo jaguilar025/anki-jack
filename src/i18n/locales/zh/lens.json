@@ -1,0 +1,50 @@
+{
+  "title": "Lens",
+  "subtitle": "用摄像头阅读标识、菜单和文档",
+  "hubLabel": "Lens 工具",
+  "camera": "拍照",
+  "gallery": "相册",
+  "cameraFor": "为“{tool}”拍照",
+  "galleryFor": "从相册为“{tool}”选择图片",
+  "tools": {
+    "furigana": {
+      "title": "注音",
+      "task": "阅读标识或菜单",
+      "description": "拍下一段文字，即可在每个汉字上方看到假名注音。文字可以选中和复制。"
+    },
+    "words": {
+      "title": "单词",
+      "task": "逐词理解文档",
+      "description": "点按照片中的任意单词，即可听发音、查看读音、翻译或复制。"
+    },
+    "kanji": {
+      "title": "识别汉字",
+      "task": "这是哪个汉字？",
+      "description": "框住一个汉字，查看它的卡片：含义、读音和词汇。",
+      "note": "仅支持识别 N5 汉字。"
+    }
+  },
+  "processing": "正在读取文字…",
+  "furigana": "注音",
+  "clean": "纯文本",
+  "copyAll": "全部复制",
+  "copied": "已复制！",
+  "zoomIn": "放大",
+  "zoomOut": "缩小",
+  "errors": {
+    "vision": "文字识别服务拒绝了该请求。",
+    "config": "服务器未配置文字识别功能。",
+    "noText": "照片中没有找到文字。",
+    "generic": "无法处理该照片。"
+  },
+  "words": {
+    "ready": "完成。请点按文本中的一个单词。",
+    "hint": "点按一个单词",
+    "listen": "播放",
+    "translate": "翻译",
+    "translating": "翻译中…",
+    "copy": "复制",
+    "dictionary": "词典形式",
+    "translateError": "无法翻译该单词。"
+  }
+}

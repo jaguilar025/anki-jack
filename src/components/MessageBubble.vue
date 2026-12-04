@@ -48,7 +48,7 @@ async function handleSpeak() {
     >
       <div class="flex flex-col gap-2">
         <div class="flex items-start gap-2">
-          <p class="japanese-text text-sm md:text-base">
+          <p lang="ja" class="japanese-text text-sm md:text-base">
             {{ message.japanese }}
           </p>
 
@@ -57,11 +57,11 @@ async function handleSpeak() {
             type="button"
             variant="ghost"
             size="icon"
-            class="h-6 w-6 rounded-full"
+            class="-my-2.5 -mr-2.5 size-11 shrink-0 rounded-full"
             :aria-label="t('study.chat.speak')"
             @click="handleSpeak"
           >
-            <Volume2 :class="['h-3 w-3', isSpeaking ? 'text-primary animate-pulse' : '']" />
+            <Volume2 :class="['size-4', isSpeaking ? 'text-primary animate-pulse' : '']" />
           </Button>
         </div>
 
@@ -77,7 +77,7 @@ async function handleSpeak() {
           type="button"
           variant="ghost"
           size="sm"
-          class="text-xs self-start -mt-1 h-6 px-2"
+          class="-mb-2 -ml-2 min-h-11 self-start px-2 text-xs"
           @click="showTranslation = !showTranslation"
         >
           {{ showTranslation ? t('study.chat.hideTranslation') : t('study.chat.showTranslation') }}

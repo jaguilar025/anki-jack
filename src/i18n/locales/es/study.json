@@ -1,15 +1,33 @@
 {
   "loading": "Cargando…",
   "review": "Repaso {n}",
-  "reviewDone": "Repaso {n} terminado",
-  "gameOver": "Juego terminado",
-  "grade": "Calificación: {grade} / 10",
-  "noFailed": "¡Ya no te quedan palabras falladas!",
+  "progressLabel": "Tarjeta {n} de {total}",
   "reviewFailed": "Repasar fallidas ({n})",
-  "restartAll": "Reiniciar todo",
-  "backHome": "Volver al inicio",
+  "again": "Otra vez",
+  "backHome": "Volver a Inicio",
+  "noFailed": "¡Ya no te quedan palabras falladas!",
+  "timer": {
+    "label": "Tiempo restante: {s} segundos",
+    "pause": "Pausar",
+    "resume": "Seguir",
+    "paused": "En pausa",
+    "pausedHint": "El tiempo está parado. Sigue cuando quieras."
+  },
+  "session": {
+    "title": "Tienes una sesión a medias",
+    "detail": "Ibas por la tarjeta {n} de {total}, con {correct} aciertos.",
+    "resume": "Reanudar",
+    "restart": "Empezar de nuevo"
+  },
+  "choice": {
+    "label": "Elige la respuesta",
+    "correct": "¡Correcto!",
+    "wrong": "La respuesta era «{answer}»",
+    "timeout": "Se acabó el tiempo. Era «{answer}»",
+    "option": "Opción {n}"
+  },
   "card": {
-    "skip": "Saltar →",
+    "skip": "Saltar",
     "playAudio": "Reproducir audio (Ctrl)",
     "furigana": "Furigana",
     "placeholder": "Escribe tu respuesta...",
@@ -17,10 +35,37 @@
     "showAnswer": "Ver respuesta",
     "next": "Siguiente"
   },
+  "result": {
+    "clear": "Lista completada",
+    "reviewClear": "Repaso {n} terminado",
+    "score": "{correct} de {total} correctas",
+    "stars": "{n} de 3 estrellas",
+    "exp": "+{n} EXP",
+    "expLabel": "Has ganado {n} puntos de experiencia",
+    "levelUp": "¡Subes a nivel {n}!",
+    "streak": "Racha de {n} días",
+    "streakToday": "Racha de hoy asegurada",
+    "reviewNoExp": "Los repasos no suman EXP, pero cuentan para aprender.",
+    "bubble": {
+      "perfect": "¡Perfecto! No has fallado ni una.",
+      "great": "¡Muy bien! Te falta muy poco para dominarla.",
+      "good": "Vas por buen camino. Repasa las fallidas y sube de estrellas.",
+      "low": "Tranquilo, así se aprende. Repasemos juntos las que fallaste."
+    },
+    "perfect": "Sin un solo fallo",
+    "retry": "Esta vez no salió: prueba otra ronda",
+    "listen": "Escuchar a tu compañera"
+  },
   "table": {
     "audio": "Audio",
+    "kanji": "Kanji",
+    "kana": "Kana",
     "translation": "Traducción",
-    "listen": "Escuchar {word}"
+    "listen": "Escuchar {word}",
+    "count": "{n} palabra | {n} palabras",
+    "study": "Estudiar esta lista",
+    "japanese": "Japonés",
+    "columns": "Columnas"
   },
   "conversation": {
     "title": "会話練習 (Práctica de conversación)",
@@ -32,8 +77,5 @@
     "speak": "Escuchar mensaje",
     "hideTranslation": "Ocultar traducción",
     "showTranslation": "Mostrar traducción"
-  },
-  "score": {
-    "points": "Puntos: {score}"
   }
 }

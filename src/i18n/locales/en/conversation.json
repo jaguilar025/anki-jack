@@ -9,5 +9,71 @@
   "explain": "Explain “{grammar}”",
   "focus": "Practice “{grammar}”",
   "focused": "Focus: “{grammar}”",
-  "wholeLesson": "Whole lesson"
+  "wholeLesson": "Whole lesson",
+  "intro": "Practice a lesson by talking with {name}.",
+  "startWith": "Talk with {name}",
+  "subtitleLabel": "What {name} said last",
+  "level": "Pre-intermediate",
+  "lessons": {
+    "1": {
+      "title": "A new step",
+      "goal": "Introduce yourself politely to someone you've just met and make inquiries that leave a good impression."
+    },
+    "2": {
+      "title": "Fun shopping",
+      "goal": "Talk with friends about products or the menu in shops and restaurants, and shop while chatting with staff."
+    },
+    "3": {
+      "title": "My goals",
+      "goal": "Talk about your goals and plans, and listen to others to help decide your future path."
+    },
+    "4": {
+      "title": "In my town",
+      "goal": "Share information about your town to enjoy life in Japan, and act on it."
+    },
+    "5": {
+      "title": "A rough day",
+      "goal": "When something unexpected happens, explain the situation and deal with it if it's simple."
+    },
+    "6": {
+      "title": "Let's travel",
+      "goal": "Gather information and ask for advice to get ready before a trip."
+    },
+    "7": {
+      "title": "To the Nishikawas' home",
+      "goal": "Enjoy a visit to a Japanese home, keeping the situation and your relationship with the family in mind."
+    },
+    "8": {
+      "title": "Thank you",
+      "goal": "Express gratitude for things people did for you that made you happy."
+    },
+    "9": {
+      "title": "At my part-time job",
+      "goal": "Talk with consideration for others so everyone can work comfortably as a group."
+    },
+    "10": {
+      "title": "On a trip",
+      "goal": "Tell others about a problem or your situation while traveling, and briefly describe sights and buildings you saw."
+    },
+    "11": {
+      "title": "In the community",
+      "goal": "Talk with local Japanese people about your recent life or current worries, and take part in community activities."
+    },
+    "12": {
+      "title": "How I stay healthy",
+      "goal": "Exchange tips with others on staying healthy and what to do when you feel unwell."
+    },
+    "13": {
+      "title": "Parents' and children's feelings",
+      "goal": "Give your opinion on something you noticed on TV or in town, and share related experiences."
+    },
+    "14": {
+      "title": "Events and festivals",
+      "goal": "Explain your country's festivals and customs so the people around you can get to know it better."
+    },
+    "15": {
+      "title": "News on my mind",
+      "goal": "Share and discuss with others what you looked into and thought about news or everyday topics."
+    }
+  }
 }

@@ -2,15 +2,17 @@
   "open": "Abrir menú",
   "title": "Menú",
   "sections": {
+    "companion": "Compañera",
     "preferences": "Preferencias",
     "data": "Datos",
-    "navigation": "Navegación"
+    "danger": "Zona de peligro",
+    "about": "Información"
   },
   "theme": "Tema",
   "themeDark": "Oscuro",
   "themeLight": "Claro",
   "language": "Idioma",
-  "home": "Volver a la pantalla de inicio",
+  "home": "Inicio",
   "about": "Acerca de",
   "aboutTitle": "Acerca de",
   "aboutDesc": "App personal para estudiar japonés: vocabulario, kanji y conversación con avatar.",
@@ -27,5 +29,33 @@
     "cubism": "Motor de modelos Live2D",
     "oss": "Y otras librerías de código abierto (licencias MIT y similares)",
     "gyosho": "Modelos de escritura 行書 para la práctica de caligrafía"
+  },
+  "companion": {
+    "change": "Cambiar voz",
+    "current": "Voz actual: {name}",
+    "pickTitle": "Elige la voz de tu compañera",
+    "hint": "Desliza para elegir una voz · toca para escucharla",
+    "prev": "Voz anterior",
+    "next": "Voz siguiente",
+    "listen": "Escuchar a {name}",
+    "startWith": "Con la voz de {name}"
+  },
+  "danger": {
+    "clear": "Eliminar datos",
+    "clearDesc": "Borra tu progreso y tus listas personalizadas.",
+    "confirmTitle": "¿Eliminar todos tus datos?",
+    "confirmDesc": "Se borrarán tu progreso, tu racha y tus listas personalizadas. Esta acción no se puede deshacer.",
+    "confirm": "Sí, eliminar todo"
+  },
+  "copyright": "Copyright © Todos los derechos reservados · ELNEA 2026",
+  "profile": {
+    "title": "Tu compañera",
+    "desc": "Su cuerpo y su voz se eligen por separado: el modelo es ella; la voz (CV) le da su forma de hablar y su personalidad.",
+    "open": "Ficha de tu compañera",
+    "body": "Cuerpo",
+    "name": "Ponle nombre",
+    "changeBody": "Cambiar cuerpo",
+    "voice": "Voz y personalidad",
+    "changeVoice": "Cambiar voz (CV)"
   }
 }

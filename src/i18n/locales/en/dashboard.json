@@ -1,48 +1,4 @@
 {
-  "practice": {
-    "title": "Practice mode",
-    "show": "Show:",
-    "answer": "Answer:",
-    "timer": "Timer (seconds)",
-    "autoAudio": "Auto audio",
-    "consult": "Browse",
-    "study": "Study",
-    "items": {
-      "audio": "Audio",
-      "kanji": "Kanji",
-      "furigana": "Furigana",
-      "english": "English",
-      "japanese": "Japanese"
-    }
-  },
-  "modes": {
-    "chat": {
-      "title": "Conversation",
-      "description": "Chat with an AI assistant"
-    },
-    "capture": {
-      "title": "Kanji Lens",
-      "description": "Capture kanji"
-    },
-    "draw": {
-      "title": "Kanji Lens",
-      "description": "Draw kanji"
-    },
-    "write": {
-      "title": "Write text",
-      "description": "Recognize handwritten phrases"
-    },
-    "gyosho": {
-      "title": "行書 calligraphy",
-      "description": "Semi-cursive writing by component"
-    }
-  },
-  "copyright": "Copyright © All rights reserved · ELNEA 2026",
-  "category": {
-    "search": "Search...",
-    "back": "Back",
-    "root": "Categories"
-  },
   "data": {
     "export": "Export progress",
     "import": "Import progress",

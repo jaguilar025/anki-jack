@@ -1,5 +1,5 @@
 <script setup>
-// "Acerca de": descripción de la app y créditos/licencias de terceros (src/data/credits.js).
+// "Acerca de": descripción de la app, créditos/licencias de terceros (src/data/credits.js) y copyright.
 import { ExternalLink } from '@lucide/vue'
 import { useI18n } from 'vue-i18n'
 import {
@@ -44,6 +44,8 @@ const { t } = useI18n()
           <li class="px-3 py-2 text-xs text-muted-foreground">{{ t('menu.uses.oss') }}</li>
         </ul>
       </section>
+
+      <p class="text-center text-xs text-muted-foreground">{{ t('menu.copyright') }}</p>
     </DialogContent>
   </Dialog>
 </template>

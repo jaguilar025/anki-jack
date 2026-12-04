@@ -1,0 +1,81 @@
+{
+  "loading": "加载中…",
+  "review": "复习 {n}",
+  "progressLabel": "第 {n} 张，共 {total} 张",
+  "reviewFailed": "复习错题（{n}）",
+  "again": "再玩一次",
+  "backHome": "返回首页",
+  "noFailed": "没有剩余的错题了！",
+  "timer": {
+    "label": "剩余时间：{s} 秒",
+    "pause": "暂停",
+    "resume": "继续",
+    "paused": "已暂停",
+    "pausedHint": "计时已停止。准备好了就继续吧。"
+  },
+  "session": {
+    "title": "你有一个未完成的练习",
+    "detail": "你进行到第 {n} 张（共 {total} 张），答对了 {correct} 张。",
+    "resume": "继续",
+    "restart": "重新开始"
+  },
+  "choice": {
+    "label": "选择答案",
+    "correct": "答对了！",
+    "wrong": "正确答案是“{answer}”",
+    "timeout": "时间到。答案是“{answer}”",
+    "option": "选项 {n}"
+  },
+  "card": {
+    "skip": "跳过",
+    "playAudio": "播放音频（Ctrl）",
+    "furigana": "注音",
+    "placeholder": "输入你的答案…",
+    "check": "检查",
+    "showAnswer": "显示答案",
+    "next": "下一张"
+  },
+  "result": {
+    "clear": "列表完成",
+    "reviewClear": "复习 {n} 完成",
+    "score": "答对 {correct}/{total}",
+    "stars": "{n}/3 星",
+    "exp": "+{n} EXP",
+    "expLabel": "你获得了 {n} 点经验值",
+    "levelUp": "升级！你现在是 {n} 级",
+    "streak": "连续 {n} 天",
+    "streakToday": "今天的连续记录已保住",
+    "reviewNoExp": "复习不会获得 EXP，但依然有助于学习。",
+    "bubble": {
+      "perfect": "完美！一个都没有错。",
+      "great": "干得好！你快要完全掌握了。",
+      "good": "你走在正确的道路上。复习错题可以获得更多星星。",
+      "low": "没关系，这就是学习的过程。我们一起复习错题吧。"
+    },
+    "perfect": "一个错误都没有",
+    "retry": "这次没成功：再来一轮吧",
+    "listen": "听伙伴说话"
+  },
+  "table": {
+    "audio": "音频",
+    "kanji": "汉字",
+    "kana": "假名",
+    "translation": "译文",
+    "listen": "收听 {word}",
+    "count": "{n} 个单词 | {n} 个单词",
+    "study": "学习此列表",
+    "japanese": "日语",
+    "columns": "列"
+  },
+  "conversation": {
+    "title": "会話練習（对话练习）",
+    "start": "开始对话"
+  },
+  "chat": {
+    "placeholder": "输入消息…",
+    "send": "发送",
+    "speak": "收听消息",
+    "hideTranslation": "隐藏译文",
+    "showTranslation": "显示译文"
+  }
+}

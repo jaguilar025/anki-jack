@@ -17,29 +17,33 @@
     "clear": "Clear"
   },
   "lens": {
-    "unsupportedTitle": "App not supported on desktop",
-    "unsupportedText": "This app requires a mobile camera to work properly. Please open it on a mobile device.",
-    "backHome": "Back to home",
-    "capturedAlt": "Captured kanji",
-    "processing": "Processing image...",
+    "primingSub": "To identify the kanji I need your camera. It's only used on this screen, and the photo is only sent to read the kanji.",
+    "allow": "Turn on camera",
+    "useGallery": "Choose a photo",
+    "starting": "Opening the camera…",
+    "frameHint": "Fit a single kanji inside the frame",
+    "shutter": "Take photo",
+    "capturedAlt": "Photo of the kanji",
+    "processing": "Looking up the kanji…",
+    "tryWords": "Use Lens · Words",
+    "backToLens": "Back to Lens",
     "errors": {
-      "cameraDenied": "Camera access is denied. Enable permissions in your settings.",
-      "videoPlay": "Could not play the camera video",
-      "cameraAccess": "Could not access the camera. Make sure permissions are enabled.",
-      "process": "Error processing the image",
-      "captureNotReady": "Could not capture the image. The camera is not ready.",
-      "canvasContext": "Could not get the canvas context.",
-      "cameraNotReady": "The camera is not ready to capture the image."
+      "denied": "The camera is blocked for this site. Allow it in your browser settings (the lock next to the address) and press “Try again”, or choose a photo from your gallery.",
+      "notFound": "No camera was found on this device. Choose a photo from your gallery.",
+      "busy": "Another app is using the camera. Close it and try again, or choose a photo from your gallery.",
+      "unsupported": "This browser can't open the camera here. Choose a photo from your gallery.",
+      "cameraAccess": "Couldn't open the camera. Try again or choose a photo from your gallery.",
+      "cameraNotReady": "The camera isn't ready yet. Wait a moment and take the photo again.",
+      "noKanji": "I couldn't find a kanji in the photo. Move closer and frame just one.",
+      "notN5": "That kanji isn't one of the N5 kanji. Try Lens · Words to read it in context.",
+      "process": "Couldn't identify the kanji. Check your connection and try again.",
+      "photo": "Couldn't open that photo. Try another one or take a new one."
     }
   },
   "info": {
-    "newCapture": "New capture",
+    "newCapture": "Another photo",
     "strokeOrderAlt": "Stroke order of {kanji}",
-    "strokes": "Strokes: {count}",
-    "meaning": "Meaning:",
-    "onyomi": "Onyomi:",
-    "kunyomi": "Kunyomi:",
-    "vocabulary": "Vocabulary:"
+    "strokes": "Strokes: {count}"
   },
   "details": {
     "on": "On",

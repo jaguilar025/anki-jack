@@ -1,5 +1,5 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;500;600;700&family=Noto+Serif+JP:wght@400;500;600;700&display=swap');
+/* Fuentes: se cargan en src/main.js desde @fontsource (UI: M PLUS Rounded 1c; estudio: Noto Serif JP) */
 
 @import "tailwindcss";
 
@@ -17,8 +17,14 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  --font-sans: 'M PLUS Rounded 1c', 'Hiragino Maru Gothic ProN', 'BIZ UDPGothic', system-ui, sans-serif;
   --font-serif: 'Noto Serif', 'Noto Serif JP', ui-serif, Georgia, serif;
-  --font-heading: var(--font-serif);
+  --font-heading: var(--font-sans);
+  --color-sky: var(--sky);
+  --color-navy: var(--navy);
+  --color-gold: var(--gold);
+  --color-gold-ink: var(--gold-ink);
+  --color-due: var(--due);
   --color-neon-cyan: var(--neon-cyan);
   --color-neon-purple: var(--neon-purple);
   --color-sidebar-ring: var(--sidebar-ring);
@@ -62,134 +68,134 @@
 }
 
 :root {
-  --radius: 0.625rem;
+  /* Mundo: ホーム画面 de juego gacha bajo cielo de día. Tinta azul marino, oro solo para
+     recompensas (EXP, racha) y rojo solo para avisos pendientes. */
+  --radius: 1rem;
+  --sky: #4aa8ff;
+  --navy: #16234a;
+  --gold: #ffc83d;
+  --gold-ink: #6b3f00;
+  --due: #ff5d5d;
+  --sky-top: #3d9cf5;
+  --sky-mid: #8ccbff;
+  --sky-low: #dcefff;
+  --sky-ground: #f3faff;
+  --panel: rgb(255 255 255 / 0.9);
+  --panel-rim: rgb(255 255 255 / 0.95);
+  --panel-shadow: 0 10px 28px -8px rgb(22 35 74 / 0.28);
   --neon-cyan: hsl(180 100% 50%);
   --neon-purple: hsl(280 100% 65%);
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  --background: #eef7ff;
+  --foreground: #16234a;
+  --card: #ffffff;
+  --card-foreground: #16234a;
+  --popover: #ffffff;
+  --popover-foreground: #16234a;
+  --primary: #1459c0;
+  --primary-foreground: #ffffff;
+  --secondary: #e2f0ff;
+  --secondary-foreground: #16234a;
+  --muted: #e9f3ff;
+  --muted-foreground: #47577d;
+  --accent: #dbecff;
+  --accent-foreground: #16234a;
+  --destructive: #d93a3f;
+  --border: #c9def5;
+  --input: #bcd5f0;
+  --ring: #4aa8ff;
+  --chart-1: #4aa8ff;
+  --chart-2: #ffc83d;
+  --chart-3: #3cc8a0;
+  --chart-4: #ff7aa8;
+  --chart-5: #8b7cff;
+  --sidebar: #f6fbff;
+  --sidebar-foreground: #16234a;
+  --sidebar-primary: #1459c0;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e2f0ff;
+  --sidebar-accent-foreground: #16234a;
+  --sidebar-border: #c9def5;
+  --sidebar-ring: #4aa8ff;
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  /* El mismo mundo bajo cielo nocturno */
+  --sky: #5fb3ff;
+  --navy: #0b1430;
+  --gold: #ffcf57;
+  --gold-ink: #5a3500;
+  --due: #ff6b6b;
+  --sky-top: #070d24;
+  --sky-mid: #142560;
+  --sky-low: #1d3578;
+  --sky-ground: #22397d;
+  --panel: rgb(20 31 70 / 0.88);
+  --panel-rim: rgb(255 255 255 / 0.14);
+  --panel-shadow: 0 12px 30px -8px rgb(0 0 0 / 0.55);
+  --background: #0e1838;
+  --foreground: #eaf2ff;
+  --card: #16224a;
+  --card-foreground: #eaf2ff;
+  --popover: #16224a;
+  --popover-foreground: #eaf2ff;
+  --primary: #6fbcff;
+  --primary-foreground: #0b1430;
+  --secondary: #1f2e5e;
+  --secondary-foreground: #eaf2ff;
+  --muted: #1b2954;
+  --muted-foreground: #a9bce6;
+  --accent: #24376f;
+  --accent-foreground: #eaf2ff;
+  --destructive: #ff6b6b;
+  --border: rgb(255 255 255 / 0.13);
+  --input: rgb(255 255 255 / 0.18);
+  --ring: #6fbcff;
+  --sidebar: #121d42;
+  --sidebar-foreground: #eaf2ff;
+  --sidebar-primary: #6fbcff;
+  --sidebar-primary-foreground: #0b1430;
+  --sidebar-accent: #1f2e5e;
+  --sidebar-accent-foreground: #eaf2ff;
+  --sidebar-border: rgb(255 255 255 / 0.13);
+  --sidebar-ring: #6fbcff;
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
   }
-  body {
-    @apply bg-background text-foreground font-serif;
+  html {
+    -webkit-tap-highlight-color: transparent;
   }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  /* Interfaz en chino: fuentes chinas del sistema para que los caracteres compartidos tengan
+     su forma china (la gótica redondeada es japonesa). Lo marcado lang="ja" sigue en japonés. */
+  html:lang(zh-Hans) body {
+    font-family: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', 'Noto Sans CJK SC', 'Microsoft YaHei', 'M PLUS Rounded 1c', system-ui, sans-serif;
+  }
+  html:lang(zh-Hans) [lang='ja']:not(.japanese-text) {
+    font-family: var(--font-sans);
+  }
+  /* Glifos de estudio (kanji, vocabulario) en 明朝; la interfaz va en gótica redondeada */
   .japanese-text {
     @apply font-serif;
   }
-}
-
-/* ===== Utilidades heredadas de anki-jack (app/globals.css) ===== */
-@utility glow-effect {
-  box-shadow:
-    0 0 10px var(--color-purple-500),
-    0 0 20px var(--color-purple-400),
-    0 0 30px var(--color-purple-300);
-}
-
-@utility glow-text {
-  text-shadow:
-    0 0 5px var(--color-purple-500),
-    0 0 10px var(--color-purple-400),
-    0 0 15px var(--color-purple-300);
-}
-
-@utility glow-cyan {
-  text-shadow:
-    0 0 5px var(--color-cyan-500),
-    0 0 10px var(--color-cyan-400),
-    0 0 15px var(--color-cyan-300);
-}
-
-@utility typewriter {
-  overflow: hidden;
-  border-right: 3px solid var(--color-purple-500);
-  white-space: nowrap;
-  animation:
-    typing 3.5s steps(40, end),
-    blink-caret 0.75s step-end infinite;
-}
-
-@keyframes typing {
-  from { width: 0; }
-  to { width: 100%; }
-}
-
-@keyframes blink-caret {
-  from, to { border-color: transparent; }
-  50% { border-color: var(--color-purple-500); }
-}
-
-@utility card-hover-effect {
-  transition: all 0.3s ease;
-  &:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(139, 92, 246, 0.3);
+  ::selection {
+    background: color-mix(in oklab, var(--sky) 35%, transparent);
+    color: inherit;
+  }
+  input,
+  textarea {
+    caret-color: var(--primary);
+  }
+  :focus-visible {
+    outline-color: var(--ring);
+  }
+  * {
+    scrollbar-color: color-mix(in oklab, var(--foreground) 25%, transparent) transparent;
+    scrollbar-width: thin;
   }
 }
 
@@ -226,4 +232,124 @@
 [data-nav]:focus-visible {
   outline: 2px solid var(--primary);
   outline-offset: 3px;
+}
+
+/* ===== Mundo ホーム画面 ===== */
+
+/* Cielo de fondo de las pantallas con barra de navegación */
+@utility bg-sky-world {
+  background:
+    radial-gradient(120% 60% at 50% 105%, var(--sky-ground) 0%, transparent 60%),
+    linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 38%, var(--sky-low) 72%, var(--sky-ground) 100%);
+  background-attachment: fixed;
+
+  /* De noche: el mismo cielo con estrellas tenues, solo en la mitad alta y sin animación
+     (capas de gradiente; cada estrella es un punto que se repite en un mosaico de tamaño
+     distinto para que no se note el patrón). La luna solo sale en ホーム (ver MainView). */
+  &:where(.dark *) {
+    background:
+      radial-gradient(120% 60% at 50% 105%, var(--sky-ground) 0%, transparent 60%),
+      radial-gradient(1.3px 1.3px at 12% 22%, rgb(255 255 255 / 0.8), transparent) 0 0 / 230px 46vh repeat-x,
+      radial-gradient(1px 1px at 68% 58%, rgb(255 255 255 / 0.6), transparent) 0 0 / 230px 46vh repeat-x,
+      radial-gradient(1.1px 1.1px at 40% 12%, rgb(255 255 255 / 0.7), transparent) 0 0 / 310px 52vh repeat-x,
+      radial-gradient(1px 1px at 88% 74%, rgb(220 235 255 / 0.5), transparent) 0 0 / 310px 52vh repeat-x,
+      radial-gradient(1.4px 1.4px at 22% 64%, rgb(255 255 255 / 0.55), transparent) 0 0 / 170px 40vh repeat-x,
+      radial-gradient(0.9px 0.9px at 76% 30%, rgb(255 255 255 / 0.5), transparent) 0 0 / 170px 40vh repeat-x,
+      linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 38%, var(--sky-low) 72%, var(--sky-ground) 100%);
+    background-attachment: fixed;
+  }
+}
+
+/* Panel blanco con borde interior (la pieza básica del UI) */
+@utility panel {
+  background: var(--panel);
+  border-radius: 1.375rem;
+  box-shadow:
+    inset 0 0 0 1.5px var(--panel-rim),
+    var(--panel-shadow);
+  backdrop-filter: saturate(1.4) blur(10px);
+  -webkit-backdrop-filter: saturate(1.4) blur(10px);
+}
+
+/* Botón-cinta con bisel (acción principal, azul): el borde inferior sombreado se aplana al pulsar.
+   El oro queda reservado para recompensas (EXP, racha): ver ribbon-gold. */
+@utility ribbon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 3.25rem;
+  padding-inline: 1.5rem;
+  border-radius: 999px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  color: #ffffff;
+  text-shadow: 0 1px 0 rgb(8 40 110 / 0.35);
+  background: linear-gradient(180deg, #1f72d6 0%, #1866cc 50%, #1259bd 100%);
+  box-shadow:
+    inset 0 -4px 0 rgb(8 40 110 / 0.35),
+    inset 0 2px 0 rgb(255 255 255 / 0.4),
+    0 8px 18px -6px rgb(22 103 209 / 0.6);
+  transition:
+    transform 120ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 120ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 120ms;
+  &:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow:
+      inset 0 -1px 0 rgb(8 40 110 / 0.35),
+      inset 0 2px 0 rgb(255 255 255 / 0.4),
+      0 4px 10px -6px rgb(22 103 209 / 0.6);
+  }
+  &:disabled {
+    filter: grayscale(0.85);
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}
+
+/* Alias histórico: el azul ya es el color de la cinta */
+@utility ribbon-sky {
+  color: #ffffff;
+}
+
+/* Cinta dorada: solo para recompensas (reclamar EXP, racha) */
+@utility ribbon-gold {
+  color: var(--gold-ink);
+  text-shadow: none;
+  background: linear-gradient(180deg, #ffe07a 0%, var(--gold) 55%, #ffad1f 100%);
+  box-shadow:
+    inset 0 -4px 0 rgb(150 80 0 / 0.28),
+    inset 0 2px 0 rgb(255 255 255 / 0.65),
+    0 8px 18px -6px rgb(180 100 0 / 0.55);
+}
+
+/* Punto rojo de "pendiente" */
+@utility due-dot {
+  position: absolute;
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 999px;
+  background: var(--due);
+  box-shadow: 0 0 0 2px var(--panel-rim);
+}
+
+/* Espacio para la barra inferior + safe area */
+@utility pb-nav {
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+@utility pt-safe {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

@@ -1,0 +1,87 @@
+{
+  "draw": {
+    "title": "绘制汉字",
+    "hint": "请按正确的笔顺书写，这样能提高识别率。",
+    "candidates": "候选",
+    "view": "查看 {kanji}",
+    "empty": "开始绘制后，相似的汉字会显示在这里。",
+    "missing": "不在词典中。",
+    "viewInJisho": "在 Jisho 上查看",
+    "errors": {
+      "recognize": "无法识别该绘图。请检查网络连接后重试。",
+      "info": "无法加载汉字信息"
+    }
+  },
+  "canvas": {
+    "undo": "撤销笔画",
+    "clear": "清空"
+  },
+  "lens": {
+    "primingSub": "识别汉字需要使用你的摄像头。它只用于此页面，照片仅用来读取汉字。",
+    "allow": "开启摄像头",
+    "useGallery": "选择照片",
+    "starting": "正在打开摄像头…",
+    "frameHint": "请将一个汉字放入取景框",
+    "shutter": "拍照",
+    "capturedAlt": "汉字照片",
+    "processing": "正在查询汉字…",
+    "tryWords": "使用 Lens · 单词",
+    "backToLens": "返回 Lens",
+    "errors": {
+      "denied": "此网站已被禁止使用摄像头。请在浏览器设置中允许（地址栏旁的锁形图标），然后点击“重试”，或从相册中选择照片。",
+      "notFound": "此设备上没有找到摄像头。请从相册中选择照片。",
+      "busy": "其他应用正在使用摄像头。请关闭它后重试，或从相册中选择照片。",
+      "unsupported": "此浏览器无法在这里打开摄像头。请从相册中选择照片。",
+      "cameraAccess": "无法打开摄像头。请重试，或从相册中选择照片。",
+      "cameraNotReady": "摄像头还没有准备好。请稍等片刻后再拍照。",
+      "noKanji": "照片中没有找到汉字。请靠近一些，只框住一个字。",
+      "notN5": "这个汉字不属于 N5 汉字。请试试 Lens · 单词，在语境中阅读它。",
+      "process": "无法识别汉字。请检查网络连接后重试。",
+      "photo": "无法打开该照片。请换一张或重新拍摄。"
+    }
+  },
+  "info": {
+    "newCapture": "再拍一张",
+    "strokeOrderAlt": "{kanji} 的笔顺",
+    "strokes": "笔画数：{count}"
+  },
+  "details": {
+    "on": "音读",
+    "kun": "训读",
+    "names": "人名用字",
+    "strokes": "笔画",
+    "jlpt": "JLPT",
+    "grade": "学年",
+    "frequency": "使用频率",
+    "frequencyValue": "第 {rank} 位（共 2,500）",
+    "gradePrimary": "小学 {grade} 年级",
+    "gradeSecondary": "中学（常用汉字）",
+    "gradeNames": "人名用汉字",
+    "vocabulary": "词汇",
+    "copy": "复制汉字",
+    "copied": "已复制！"
+  },
+  "order": {
+    "missing": "该汉字没有笔顺数据",
+    "repeat": "重播 · {count} 笔"
+  },
+  "text": {
+    "title": "手写文本",
+    "hint": "请从左到右用日语书写，然后点击“识别”。",
+    "recognize": "识别",
+    "recognizing": "识别中…",
+    "result": "识别出的文本",
+    "alternatives": "不对？其他选项：",
+    "copy": "复制文本",
+    "copied": "已复制！",
+    "translate": "翻译",
+    "translating": "翻译中…",
+    "noResult": "没有识别到文字。请尝试写得更清楚一些。",
+    "recognizeError": "无法识别该绘图。请检查网络连接后重试。",
+    "translateError": "无法翻译该文本。",
+    "stroke": "笔画",
+    "thin": "细",
+    "medium": "中",
+    "thick": "粗"
+  }
+}

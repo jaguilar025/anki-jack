@@ -27,7 +27,7 @@ app.post('/', async (c) => {
           ],
         },
       ],
-      maxOutputTokens: 10,
+      maxOutputTokens: 16, // mínimo que acepta la API de OpenAI
     })
 
     console.log('extractedKanji', extractedKanji)

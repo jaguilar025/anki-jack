@@ -54,6 +54,17 @@ const zoneStyle = ({ box: [x, y, w, h] }) => ({
 })
 
 const POPOVER_WIDTH = 260
+const POPOVER_HEIGHT = 220 // alto aproximado del recuadro con traducción
+
+/** Espacio que falta bajo la foto para que el recuadro no quede cortado en fotos bajas */
+const extraSpace = computed(() => {
+  const z = selectedZone.value
+  if (!z) return 0
+  const [, y, , h] = z.box.map((v) => v * scale.value)
+  const imgHeight = props.data.height * scale.value
+  if (y + h + POPOVER_HEIGHT < imgHeight || y >= POPOVER_HEIGHT) return 0
+  return Math.max(0, y + h + 10 + POPOVER_HEIGHT - imgHeight)
+})
 /** Recuadro de acciones bajo la palabra (sobre ella si no cabe abajo), dentro de la foto */
 const popoverStyle = computed(() => {
   const z = selectedZone.value
@@ -61,7 +72,8 @@ const popoverStyle = computed(() => {
   const [x, y, w, h] = z.box.map((v) => v * scale.value)
   const half = Math.min(POPOVER_WIDTH, width.value) / 2
   const center = Math.min(Math.max(x + w / 2, half), width.value - half)
-  const below = y + h + 220 < (props.data.height * scale.value || Infinity)
+  // Abajo si cabe o si arriba tampoco hay sitio (abajo la foto crece con espacio extra; ver extraSpace)
+  const below = y + h + POPOVER_HEIGHT < (props.data.height * scale.value || Infinity) || y < POPOVER_HEIGHT
   return {
     left: `${center}px`,
     width: `${Math.min(POPOVER_WIDTH, width.value)}px`,
@@ -72,7 +84,7 @@ const popoverStyle = computed(() => {
 </script>
 
 <template>
-  <div class="relative w-full" @click.self="emit('select', null)">
+  <div class="relative w-full" :style="{ paddingBottom: `${extraSpace}px` }" @click.self="emit('select', null)">
     <img
       ref="img"
       :src="src"
@@ -91,8 +103,8 @@ const popoverStyle = computed(() => {
       class="absolute rounded-md transition-colors"
       :class="
         selectedZone === z
-          ? 'bg-yellow-300/35 ring-2 ring-yellow-400'
-          : 'hover:bg-yellow-300/15 active:bg-yellow-300/25'
+          ? 'bg-[#4aa8ff]/30 ring-2 ring-[#1459c0]'
+          : 'hover:bg-[#4aa8ff]/15 active:bg-[#4aa8ff]/25'
       "
       :style="zoneStyle(z)"
       @click.stop="emit('select', { li: z.li, wi: z.wi })"
@@ -101,7 +113,7 @@ const popoverStyle = computed(() => {
     <!-- Acciones de la palabra -->
     <div
       v-if="selectedZone"
-      class="absolute z-10 -translate-x-1/2 rounded-2xl border bg-popover p-3 text-popover-foreground shadow-xl"
+      class="panel absolute z-10 -translate-x-1/2 p-3 text-foreground"
       :style="popoverStyle"
       @click.stop
     >

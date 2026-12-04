@@ -1,0 +1,86 @@
+{
+  "title": "Palabras",
+  "subtitle": "Elige una lista y practica",
+  "resume": {
+    "label": "Seguir con {list}",
+    "session": "Vas por la {n} de {total}",
+    "best": "Mejor {best}/{total}",
+    "fresh": "Tu última lista"
+  },
+  "browser": {
+    "search": "Buscar una lista…",
+    "searchLabel": "Buscar una lista",
+    "clearSearch": "Borrar la búsqueda",
+    "root": "Capítulos",
+    "back": "Volver a {name}",
+    "pathLabel": "Capítulo actual",
+    "count": "{n} palabra | {n} palabras",
+    "lists": "{n} lista | {n} listas",
+    "best": "Mejor {best}/{total}",
+    "bestLabel": "Tu mejor resultado: {best} de {total}",
+    "noResults": "Ninguna lista coincide con «{q}».",
+    "selected": "Elegida",
+    "jlpt": "Nivel JLPT {level}",
+    "reviewDue": "{n} por repasar",
+    "new": "Sin jugar",
+    "stars": "{n} de 3 estrellas",
+    "chapterProgress": "{done} de {n} jugadas",
+    "playedLabel": "Jugada {when}"
+  },
+  "cta": {
+    "go": "Estudiar",
+    "study": "Estudiar · {list} ({n})",
+    "pick": "Elige una lista",
+    "pickHint": "Toca una lista para empezar",
+    "noShow": "Activa algo en «Qué ves» de Ajustes",
+    "view": "Ver lista"
+  },
+  "settings": {
+    "open": "Ajustes",
+    "title": "Ajustes de práctica",
+    "desc": "Se guardan para la próxima vez.",
+    "done": "Listo",
+    "show": "Qué ves en la tarjeta",
+    "audio": "Audio",
+    "kanji": "Kanji",
+    "furigana": "Furigana",
+    "english": "Traducción",
+    "autoAudio": "Reproducir el audio al mostrar cada tarjeta",
+    "answer": "Respondes en",
+    "answerJapanese": "Japonés",
+    "answerEnglish": "Traducción",
+    "input": "Cómo respondes",
+    "inputChoice": "Elegir entre 4",
+    "inputType": "Escribir",
+    "timer": "Tiempo por tarjeta",
+    "seconds": "{n} s",
+    "untimed": "Sin límite",
+    "round": "Tarjetas por ronda",
+    "roundAll": "Toda",
+    "conflict": "Es lo que respondes",
+    "langNote": "Traducción de «{list}»: {lang}"
+  },
+  "chapter": {
+    "jlrc": "Primeros pasos · JLRC",
+    "jlrcN4": "Nivel N4 · JLRC",
+    "isiVocab": "Vocabulario · curso ISI",
+    "isiKanji": "Kanji · curso ISI",
+    "topics": "Temas generales",
+    "sakura": "Sakura",
+    "ume": "Ume"
+  },
+  "topic": {
+    "general": "Vocabulario general",
+    "family": "Familia",
+    "locatives": "Lugares",
+    "demonstratives": "Demostrativos e interrogativos",
+    "adjectives": "Adjetivos",
+    "verbs": "Verbos",
+    "lesson": "Lección {n}"
+  },
+  "lang": {
+    "spanish": "Español",
+    "english": "Inglés",
+    "translation": "Traducción"
+  }
+}

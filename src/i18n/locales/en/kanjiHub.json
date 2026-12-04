@@ -1,0 +1,21 @@
+{
+  "title": "Kanji",
+  "subtitle": "Draw, handwrite and practise calligraphy",
+  "bubble": "Pick how you want to write today.",
+  "toolsLabel": "Kanji tools",
+  "tools": {
+    "draw": {
+      "name": "Draw a kanji",
+      "description": "Draw a kanji with your finger and I'll tell you which one it is: meaning, readings and stroke order.",
+      "cta": "Start drawing"
+    },
+    "text": {
+      "name": "Handwrite text",
+      "description": "Handwrite a sentence and turn it into text you can copy or translate."
+    },
+    "gyosho": {
+      "name": "Semi-cursive",
+      "description": "Trace kanji in {gyosho}, component by component, and get a score."
+    }
+  }
+}

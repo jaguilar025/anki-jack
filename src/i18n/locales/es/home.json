@@ -1,0 +1,19 @@
+{
+  "bubble": {
+    "done": "Hoy llevas {cards} tarjetas y +{xp} EXP. ¡Buen trabajo!",
+    "keepStreak": "Llevas {n} días seguidos. Estudia hoy para no perder la racha.",
+    "resume": "Sigue donde lo dejaste.",
+    "first": "Elige tu primera lista y empezamos.",
+    "avatarError": "No pude cargar mi modelo. Revisa tu conexión y reintenta."
+  },
+  "levelLabel": "Nivel {level}: {into} de {needed} EXP",
+  "streakLabel": "Racha: {n} días seguidos",
+  "pickFirstList": "Elige tu primera lista",
+  "best": "Mejor {best}/{total}",
+  "avatarDownloading": "Descargando a tu compañera… {pct}%",
+  "tapCompanion": "Tocar a {name}",
+  "openProfile": "Ficha de {name} (CV {cv})",
+  "starter": "Vocabulario básico · N5",
+  "review": "Repasar {n} palabras falladas",
+  "retryAvatar": "Reintentar"
+}

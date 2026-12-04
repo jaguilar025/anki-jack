@@ -101,7 +101,7 @@ function stop() {
       rows="1"
       :placeholder="placeholder"
       :disabled="loading"
-      class="flex-1 resize-none bg-transparent py-2.5 text-[15px] leading-6 outline-none placeholder:text-muted-foreground disabled:opacity-60"
+      class="min-h-11 flex-1 resize-none bg-transparent py-2.5 text-[15px] leading-6 outline-none placeholder:text-muted-foreground disabled:opacity-60"
       @keydown="onKeydown"
     />
 
@@ -109,9 +109,10 @@ function stop() {
       v-if="mic.isSupported"
       type="button"
       :title="mic.isListening.value ? t('avatar.input.micStop') : t('avatar.input.micStart')"
+      :aria-label="mic.isListening.value ? t('avatar.input.micStop') : t('avatar.input.micStart')"
       :disabled="loading || speaking"
       :class="[
-        'flex size-10 shrink-0 items-center justify-center rounded-full transition-colors disabled:opacity-40 sm:size-11',
+        'flex size-11 shrink-0 items-center justify-center rounded-full transition-colors disabled:opacity-40',
         mic.isListening.value
           ? 'bg-rose-500 text-white animate-[mic-pulse_1.5s_ease-out_infinite]'
           : 'bg-foreground/10 hover:bg-foreground/20',
@@ -124,8 +125,9 @@ function stop() {
     <button
       type="button"
       :title="t('avatar.input.send')"
+      :aria-label="t('avatar.input.send')"
       :disabled="!canSend"
-      class="flex size-10 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-md transition hover:brightness-110 disabled:opacity-40 disabled:shadow-none sm:size-11"
+      class="flex size-11 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-md transition hover:brightness-110 disabled:opacity-40 disabled:shadow-none"
       @click="send"
     >
       <Loader2 v-if="loading" class="size-5 animate-spin" />
@@ -136,7 +138,8 @@ function stop() {
       v-if="showStop"
       type="button"
       :title="t('avatar.input.stop')"
-      class="flex size-10 shrink-0 items-center justify-center rounded-full bg-foreground/10 transition-colors hover:bg-foreground/20 sm:size-11"
+      :aria-label="t('avatar.input.stop')"
+      class="flex size-11 shrink-0 items-center justify-center rounded-full bg-foreground/10 transition-colors hover:bg-foreground/20"
       @click="stop"
     >
       <Square class="size-4 fill-current" />
