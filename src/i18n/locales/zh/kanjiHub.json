@@ -1,0 +1,21 @@
+{
+  "title": "汉字",
+  "subtitle": "绘制、手写并练习书法",
+  "bubble": "选择你今天想怎么写。",
+  "toolsLabel": "汉字工具",
+  "tools": {
+    "draw": {
+      "name": "绘制汉字",
+      "description": "用手指画一个汉字，我会告诉你它是哪个字：含义、读音和笔顺。",
+      "cta": "开始绘制"
+    },
+    "text": {
+      "name": "手写文本",
+      "description": "手写一句话，把它转换成可以复制或翻译的文字。"
+    },
+    "gyosho": {
+      "name": "半草书",
+      "description": "按部件描摹{gyosho}汉字，并获得评分。"
+    }
+  }
+}

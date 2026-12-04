@@ -1,10 +1,15 @@
 {
   "nav": {
-    "back": "戻る",
+    "back": "ホームに戻る",
     "history": "履歴",
     "motions": "モーション",
     "settings": "設定",
-    "video": "背景動画"
+    "video": "背景動画",
+    "dock": "会話のコントロール",
+    "historyShort": "履歴",
+    "motionsShort": "モーション",
+    "settingsShort": "設定",
+    "videoShort": "動画"
   },
   "view": {
     "downloading": "アバターをダウンロード中…",
@@ -14,7 +19,8 @@
     "duck": "アバターが話すときは動画の音量を下げる",
     "quality": "画質: {quality}",
     "qualityNote": "サイズや回線状況に応じてYouTubeが自動で調整します。",
-    "start": "開始"
+    "start": "開始",
+    "talkingWith": "{name}と会話中"
   },
   "log": {
     "title": "履歴",

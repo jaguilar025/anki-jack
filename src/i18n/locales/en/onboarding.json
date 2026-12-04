@@ -1,0 +1,13 @@
+{
+  "label": "Welcome tour",
+  "stepOf": "Step {n} of {total}",
+  "next": "Next",
+  "skip": "Skip",
+  "done": "Let's go!",
+  "steps": {
+    "profile": "This is my profile: my name, my voice (CV) and your level. Tap it to change my body or my voice.",
+    "resume": "Pick up your last list with one tap, right where you left it.",
+    "areas": "Down here: conversation, Lens (furigana for signs and menus), kanji and words.",
+    "companion": "Tap me whenever you like and I will react. To talk with me, open 会話."
+  }
+}

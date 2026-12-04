@@ -459,8 +459,9 @@ onBeforeUnmount(() => {
       v-if="status !== 'ready'"
       class="absolute inset-0 flex items-center justify-center pointer-events-none"
     >
-      <p v-if="status === 'loading'" class="text-sm text-muted-foreground">
-        {{ $t('avatar.stage.loading') }} {{ progress ? `${progress}%` : '' }}
+      <!-- El porcentaje solo mientras descarga; al 100 % falta preparar el modelo y no aporta -->
+      <p v-if="status === 'loading'" class="panel px-4 py-2 text-sm font-bold text-muted-foreground" role="status">
+        {{ $t('avatar.stage.loading') }}<span v-if="progress > 0 && progress < 100" class="tabular-nums"> {{ progress }}%</span>
       </p>
       <div v-else class="text-center text-sm text-muted-foreground px-6">
         <p>{{ $t('avatar.stage.vrmError', { url: errorMessage }) }}</p>

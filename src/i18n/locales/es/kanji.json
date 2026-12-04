@@ -17,29 +17,33 @@
     "clear": "Limpiar"
   },
   "lens": {
-    "unsupportedTitle": "Aplicación no soportada en PC",
-    "unsupportedText": "Esta aplicación requiere una cámara móvil para funcionar correctamente. Por favor, accede desde un dispositivo móvil.",
-    "backHome": "Volver al inicio",
-    "capturedAlt": "Kanji capturado",
-    "processing": "Procesando imagen...",
+    "primingSub": "Para identificar el kanji necesito tu cámara. Solo se usa en esta pantalla y la foto solo se envía para leer el kanji.",
+    "allow": "Activar la cámara",
+    "useGallery": "Elegir una foto",
+    "starting": "Abriendo la cámara…",
+    "frameHint": "Encaja un solo kanji en el recuadro",
+    "shutter": "Hacer foto",
+    "capturedAlt": "Foto del kanji",
+    "processing": "Buscando el kanji…",
+    "tryWords": "Usar Lens · Palabras",
+    "backToLens": "Volver a Lens",
     "errors": {
-      "cameraDenied": "El acceso a la cámara está denegado. Habilita los permisos en la configuración.",
-      "videoPlay": "No se pudo reproducir el video de la cámara",
-      "cameraAccess": "No se pudo acceder a la cámara. Asegúrate de que los permisos estén habilitados.",
-      "process": "Error procesando la imagen",
-      "captureNotReady": "No se pudo capturar la imagen. La cámara no está lista.",
-      "canvasContext": "No se pudo obtener el contexto del lienzo.",
-      "cameraNotReady": "La cámara no está lista para capturar la imagen."
+      "denied": "La cámara está bloqueada para esta web. Actívala en los ajustes del navegador (el candado junto a la dirección) y pulsa «Intentar de nuevo», o elige una foto de la galería.",
+      "notFound": "No se encontró ninguna cámara en este dispositivo. Elige una foto de la galería.",
+      "busy": "Otra app está usando la cámara. Ciérrala e inténtalo de nuevo, o elige una foto de la galería.",
+      "unsupported": "Este navegador no permite abrir la cámara aquí. Elige una foto de la galería.",
+      "cameraAccess": "No se pudo abrir la cámara. Inténtalo de nuevo o elige una foto de la galería.",
+      "cameraNotReady": "La cámara aún no está lista. Espera un momento y vuelve a hacer la foto.",
+      "noKanji": "No encontré ningún kanji en la foto. Acércate y enfoca uno solo.",
+      "notN5": "Ese kanji no está entre los de N5. Prueba Lens · Palabras para leerlo en contexto.",
+      "process": "No se pudo identificar el kanji. Revisa tu conexión e inténtalo de nuevo.",
+      "photo": "No se pudo abrir esa foto. Prueba con otra o haz una nueva."
     }
   },
   "info": {
-    "newCapture": "Nueva captura",
+    "newCapture": "Otra foto",
     "strokeOrderAlt": "Orden de trazos de {kanji}",
-    "strokes": "Trazos: {count}",
-    "meaning": "Significado:",
-    "onyomi": "Onyomi:",
-    "kunyomi": "Kunyomi:",
-    "vocabulary": "Vocabulario:"
+    "strokes": "Trazos: {count}"
   },
   "details": {
     "on": "On",

@@ -55,17 +55,17 @@ const delay = (i) => `${i * (STROKE_TIME + GAP)}s`
 
 <template>
   <div class="flex flex-col items-center gap-2">
-    <div class="relative aspect-square w-40 rounded-lg border bg-white text-black">
+    <div class="relative aspect-square w-44 rounded-2xl bg-[#fffdf8] text-[#16234a] ring-1 ring-[#e3d9c6]">
       <div v-if="status === 'loading'" class="absolute inset-0 flex items-center justify-center">
-        <Loader2 class="size-6 animate-spin text-gray-400" />
+        <Loader2 class="size-6 animate-spin text-[#47577d]" />
       </div>
-      <p v-else-if="status === 'missing'" class="absolute inset-0 flex items-center justify-center p-3 text-center text-xs text-gray-500">
+      <p v-else-if="status === 'missing'" class="absolute inset-0 flex items-center justify-center p-3 text-center text-xs text-[#47577d]">
         {{ t('kanji.order.missing') }}
       </p>
 
       <svg v-else :key="run" viewBox="0 0 109 109" class="size-full">
         <!-- Guía: el kanji completo en gris claro -->
-        <path v-for="(s, i) in strokes" :key="`g${i}`" :d="s.d" class="fill-none stroke-gray-200" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        <path v-for="(s, i) in strokes" :key="`g${i}`" :d="s.d" class="fill-none stroke-[#dfe7f2]" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
         <!-- Trazos animados uno tras otro (pathLength=1 permite animar sin medir la ruta) -->
         <path
           v-for="(s, i) in strokes"
@@ -78,14 +78,15 @@ const delay = (i) => `${i * (STROKE_TIME + GAP)}s`
           stroke-linejoin="round"
           :style="{ animationDuration: `${STROKE_TIME}s`, animationDelay: delay(i) }"
         />
-        <!-- Números de trazo -->
+        <!-- Números de trazo: 8 unidades del viewBox (109) en una caja de 176 px ≈ 13 px en pantalla -->
         <text
           v-for="(s, i) in strokes"
           v-show="s.label"
           :key="`n${i}`"
           :x="s.label?.x"
           :y="s.label?.y"
-          class="stroke-num fill-red-500 text-[8px]"
+          font-size="8"
+          class="stroke-num fill-[#1459c0] font-bold"
           :style="{ animationDelay: delay(i) }"
         >
           {{ i + 1 }}
@@ -96,10 +97,10 @@ const delay = (i) => `${i * (STROKE_TIME + GAP)}s`
     <button
       v-if="status === 'ready'"
       type="button"
-      class="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground"
+      class="inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 text-xs font-bold text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
       @click="run++"
     >
-      <RotateCcw class="size-3" /> {{ t('kanji.order.repeat', { count: strokes.length }) }}
+      <RotateCcw class="size-3.5" /> {{ t('kanji.order.repeat', { count: strokes.length }) }}
     </button>
   </div>
 </template>

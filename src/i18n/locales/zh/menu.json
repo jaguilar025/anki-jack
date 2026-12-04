@@ -1,0 +1,61 @@
+{
+  "open": "打开菜单",
+  "title": "菜单",
+  "sections": {
+    "companion": "伙伴",
+    "preferences": "偏好设置",
+    "data": "数据",
+    "danger": "危险操作",
+    "about": "信息"
+  },
+  "theme": "主题",
+  "themeDark": "深色",
+  "themeLight": "浅色",
+  "language": "语言",
+  "home": "首页",
+  "about": "关于",
+  "aboutTitle": "关于",
+  "aboutDesc": "一款个人日语学习应用：词汇、汉字，以及与头像的对话练习。",
+  "creditsTitle": "致谢与许可证",
+  "creditsNote": "应用中使用的第三方数据、模型和代码，以及它们的许可证。",
+  "license": "许可证",
+  "uses": {
+    "kanjidic": "汉字含义和读音",
+    "kanjivg": "汉字笔顺",
+    "airi": "3D 头像基础（改编的代码和待机动画）",
+    "wlipsync": "口型同步",
+    "vroid": "3D 头像示例",
+    "hiyori": "Live2D 头像示例",
+    "cubism": "Live2D 模型运行时",
+    "oss": "以及其他开源库（MIT 及类似许可证）",
+    "gyosho": "用于书法练习的行書书写模型"
+  },
+  "companion": {
+    "change": "更换声音",
+    "current": "当前声音：{name}",
+    "pickTitle": "选择伙伴的声音",
+    "hint": "滑动选择声音 · 点按即可试听",
+    "prev": "上一个声音",
+    "next": "下一个声音",
+    "listen": "试听 {name}",
+    "startWith": "使用 {name} 的声音"
+  },
+  "danger": {
+    "clear": "删除数据",
+    "clearDesc": "清除你的进度和自定义列表。",
+    "confirmTitle": "删除所有数据？",
+    "confirmDesc": "你的进度、连续记录和自定义列表都将被清除。此操作无法撤销。",
+    "confirm": "是的，全部删除"
+  },
+  "copyright": "版权所有 © ELNEA 2026 · 保留所有权利",
+  "profile": {
+    "title": "你的伙伴",
+    "desc": "她的外形和声音分别选择：模型就是她本人；声音（CV）决定她的说话方式和性格。",
+    "open": "伙伴资料",
+    "body": "外形",
+    "name": "给她起个名字",
+    "changeBody": "更换外形",
+    "voice": "声音与性格",
+    "changeVoice": "更换声音（CV）"
+  }
+}

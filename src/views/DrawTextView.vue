@@ -2,12 +2,12 @@
 // Escribe texto a mano: lienzo ancho para frases en japonés. Al pulsar "Reconocer" se envían los
 // trazos al reconocedor (Google, sin IA) y se muestra el texto detectado, con alternativas, botón
 // de copiar y traducción opcional (IA sin razonamiento, /api/translate).
-import { computed, ref } from 'vue'
+import { computed, nextTick, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useLocalStorage } from '@vueuse/core'
-import { ArrowLeft, Check, Copy, Languages, Loader2, ScanText, Type } from '@lucide/vue'
+import { Check, Copy, Languages, Loader2, ScanText } from '@lucide/vue'
 import { Button } from '@/components/ui/button'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import AppHeader from '@/components/shell/AppHeader.vue'
 import DrawingCanvas from '@/components/DrawingCanvas.vue'
 import { recognizeText } from '@/lib/handwriting'
 import { useCopy } from '@/composables/useCopy'
@@ -17,6 +17,7 @@ const { copied, copy } = useCopy()
 
 // Proporción del lienzo: cambia con la pantalla (4:3 en móvil, 2:1 en grande), se lee al reconocer
 const canvas = ref(null)
+const result = ref(null)
 
 // Grosor del trazo (solo en esta vista); se recuerda entre sesiones
 const STROKE_SIZES = { thin: 0.6, medium: 1, thick: 1.5 }
@@ -54,6 +55,11 @@ async function recognize() {
     candidates.value = await recognizeText(strokes.value, { aspect: canvas.value?.getAspect() ?? 2 })
     selected.value = candidates.value[0] ?? ''
     if (!selected.value) error.value = 'kanji.text.noResult'
+    else {
+      // El resultado aparece debajo del lienzo: se desplaza hasta él
+      await nextTick()
+      result.value?.scrollIntoView({ behavior: 'smooth', block: 'nearest' })
+    }
   } catch (err) {
     console.error('Error al reconocer el texto:', err)
     error.value = 'kanji.text.recognizeError'
@@ -76,7 +82,7 @@ async function translate() {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       // Interfaz en japonés → traducción al inglés
-      body: JSON.stringify({ text: selected.value, to: locale.value === 'es' ? 'es' : 'en' }),
+      body: JSON.stringify({ text: selected.value, to: ['es', 'zh'].includes(locale.value) ? locale.value : 'en' }),
     })
     if (!res.ok) throw new Error(`Error ${res.status}`)
     translation.value = (await res.json()).translation
@@ -90,40 +96,29 @@ async function translate() {
 </script>
 
 <template>
-  <!-- En móvil sin márgenes ni marco de tarjeta: el lienzo usa casi todo el ancho -->
-  <div class="min-h-screen bg-black flex flex-col items-center pb-10 sm:p-2">
-    <div class="w-full mb-2 sm:mb-4">
-      <RouterLink to="/main">
-        <Button variant="ghost" size="sm" class="text-white hover:bg-white/20">
-          <ArrowLeft class="mr-2 h-4 w-4" />
-          {{ t('common.home') }}
-        </Button>
-      </RouterLink>
-    </div>
+  <div class="bg-sky-world flex min-h-dvh flex-col pb-[max(1rem,env(safe-area-inset-bottom))]">
+    <AppHeader :title="t('kanji.text.title')" back="/kanji" />
 
-    <Card class="w-full max-w-3xl max-sm:gap-3 max-sm:rounded-none max-sm:border-x-0 max-sm:py-4">
-      <CardHeader class="text-center pb-2 max-sm:px-3">
-        <CardTitle class="flex items-center justify-center gap-2 text-lg">
-          <Type class="h-5 w-5" />
-          {{ t('kanji.text.title') }}
-        </CardTitle>
-        <p class="text-xs text-muted-foreground">{{ t('kanji.text.hint') }}</p>
-      </CardHeader>
-
-      <CardContent class="flex flex-col items-center gap-4 px-1.5 sm:px-6">
+    <!-- Mismo esquema que 書く: la pista arriba y el panel del lienzo apoyado abajo, con "Reconocer"
+         al final, al alcance del pulgar. En móvil el panel casi toca los bordes: el lienzo usa casi
+         todo el ancho -->
+    <main class="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-3 px-2 sm:px-3">
+      <p class="panel px-4 py-3 text-[0.8125rem] leading-snug text-pretty">{{ t('kanji.text.hint') }}</p>
+      <section class="panel mt-auto flex flex-col items-center gap-4 p-2.5 sm:p-4">
         <DrawingCanvas ref="canvas" wide :stroke-scale="strokeScale" :disabled="recognizing" @strokes-change="onStrokes" />
 
         <!-- Grosor del trazo + Reconocer (debajo del lienzo; en móvil el botón ocupa todo el ancho) -->
         <div class="flex w-full max-w-[720px] flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <div class="flex items-center gap-1.5 text-xs">
+          <div role="group" :aria-label="t('kanji.text.stroke')" class="flex items-center gap-1.5 text-xs font-bold">
             <span class="mr-1 text-muted-foreground">{{ t('kanji.text.stroke') }}</span>
             <button
               v-for="(scale, size) in STROKE_SIZES"
               :key="size"
               type="button"
+              :aria-pressed="strokeSize === size"
               :class="[
-                'flex items-center gap-1.5 rounded-full border px-2.5 py-1 transition',
-                strokeSize === size ? 'border-primary bg-primary/10' : 'hover:bg-muted',
+                'flex min-h-11 items-center gap-1.5 rounded-full px-3 ring-1 transition outline-none focus-visible:ring-3 focus-visible:ring-ring',
+                strokeSize === size ? 'bg-primary/12 text-primary ring-2 ring-primary' : 'ring-border hover:bg-accent',
               ]"
               @click="strokeSize = size"
             >
@@ -131,59 +126,60 @@ async function translate() {
               {{ t(`kanji.text.${size}`) }}
             </button>
           </div>
-          <Button class="w-full sm:w-auto" :disabled="recognizing || !strokes.length" @click="recognize">
-            <Loader2 v-if="recognizing" class="mr-2 h-4 w-4 animate-spin" />
-            <ScanText v-else class="mr-2 h-4 w-4" />
+          <button type="button" class="ribbon ribbon-sky w-full sm:w-auto" :disabled="recognizing || !strokes.length" @click="recognize">
+            <Loader2 v-if="recognizing" class="size-5 animate-spin" />
+            <ScanText v-else class="size-5" :stroke-width="2.25" />
             {{ recognizing ? t('kanji.text.recognizing') : t('kanji.text.recognize') }}
-          </Button>
+          </button>
         </div>
 
-        <!-- Resultado -->
-        <div v-if="selected" class="w-full max-w-[720px] space-y-3 rounded-xl border bg-card p-4">
-          <p class="text-xs text-muted-foreground">{{ t('kanji.text.result') }}</p>
-          <div class="flex items-center gap-2">
-            <p class="japanese-text min-w-0 flex-1 break-words text-3xl">{{ selected }}</p>
+        <p v-if="error" role="alert" class="text-sm font-bold text-destructive">{{ t(error) }}</p>
+      </section>
+
+      <!-- Resultado -->
+      <section v-if="selected" ref="result" aria-live="polite" class="panel scroll-mb-4 space-y-3 p-4">
+        <h2 class="text-sm font-extrabold text-muted-foreground">{{ t('kanji.text.result') }}</h2>
+        <div class="flex items-center gap-2">
+          <p lang="ja" class="japanese-text min-w-0 flex-1 text-3xl break-words">{{ selected }}</p>
+          <button
+            type="button"
+            :title="copied ? t('kanji.text.copied') : t('kanji.text.copy')"
+            class="flex size-11 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
+            @click="copy(selected)"
+          >
+            <Check v-if="copied" class="size-5 text-primary" />
+            <Copy v-else class="size-5" />
+            <span class="sr-only">{{ copied ? t('kanji.text.copied') : t('kanji.text.copy') }}</span>
+          </button>
+        </div>
+
+        <!-- Alternativas del reconocedor -->
+        <div v-if="alternatives.length" class="space-y-1.5">
+          <p class="text-xs font-bold text-muted-foreground">{{ t('kanji.text.alternatives') }}</p>
+          <div class="flex flex-wrap gap-1.5">
             <button
+              v-for="alt in alternatives"
+              :key="alt"
               type="button"
-              :title="copied ? t('kanji.text.copied') : t('kanji.text.copy')"
-              class="flex size-9 shrink-0 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-              @click="copy(selected)"
+              lang="ja"
+              class="japanese-text min-h-11 rounded-full px-4 text-base ring-1 ring-border transition hover:bg-accent hover:ring-primary"
+              @click="choose(alt)"
             >
-              <Check v-if="copied" class="size-5 text-green-500" />
-              <Copy v-else class="size-5" />
-              <span class="sr-only">{{ copied ? t('kanji.text.copied') : t('kanji.text.copy') }}</span>
+              {{ alt }}
             </button>
           </div>
-
-          <!-- Alternativas del reconocedor -->
-          <div v-if="alternatives.length" class="space-y-1.5">
-            <p class="text-xs text-muted-foreground">{{ t('kanji.text.alternatives') }}</p>
-            <div class="flex flex-wrap gap-1.5">
-              <button
-                v-for="alt in alternatives"
-                :key="alt"
-                type="button"
-                class="japanese-text rounded-full border px-3 py-1 text-sm transition hover:border-primary hover:bg-primary/10"
-                @click="choose(alt)"
-              >
-                {{ alt }}
-              </button>
-            </div>
-          </div>
-
-          <!-- Traducción (a pedido) -->
-          <div class="border-t pt-3">
-            <p v-if="translation" class="text-base">{{ translation }}</p>
-            <Button v-else variant="outline" size="sm" :disabled="translating" @click="translate">
-              <Loader2 v-if="translating" class="mr-2 h-4 w-4 animate-spin" />
-              <Languages v-else class="mr-2 h-4 w-4" />
-              {{ translating ? t('kanji.text.translating') : t('kanji.text.translate') }}
-            </Button>
-          </div>
         </div>
 
-        <p v-if="error" class="text-sm text-red-600">{{ t(error) }}</p>
-      </CardContent>
-    </Card>
+        <!-- Traducción (a pedido) -->
+        <div class="border-t border-border pt-3">
+          <p v-if="translation" class="text-base">{{ translation }}</p>
+          <Button v-else variant="outline" class="rounded-full" :disabled="translating" @click="translate">
+            <Loader2 v-if="translating" class="size-4 animate-spin" />
+            <Languages v-else class="size-4" />
+            {{ translating ? t('kanji.text.translating') : t('kanji.text.translate') }}
+          </Button>
+        </div>
+      </section>
+    </main>
   </div>
 </template>

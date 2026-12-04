@@ -1,6 +1,6 @@
 {
   "title": "Semi-cursive writing",
-  "intro": "Practice 行書 by component: learn how each part is simplified and apply it to several kanji. Trace the model and press “Validate”.",
+  "intro": "Practice {gyosho} by component: learn how each part is simplified and apply it to several kanji. Trace the model and press “Validate”.",
   "units": "Units",
   "unit": "Unit {n}",
   "prev": "Previous",
@@ -8,7 +8,7 @@
   "validate": "Validate",
   "validating": "Validating…",
   "showGuide": "Background model",
-  "strokeNote": "Stroke order in 楷書 (regular style) for reference: 行書 almost always follows it, joining strokes.",
+  "strokeNote": "Stroke order in {kaisho} (regular style) for reference: {gyosho} almost always follows it, joining strokes.",
   "recognized": "Recognized!",
   "notRecognized": "Another kanji was recognized:",
   "trace": "Tracing",

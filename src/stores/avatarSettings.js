@@ -1,19 +1,22 @@
-import { computed, reactive, ref } from 'vue'
+import { computed, reactive, ref, watch } from 'vue'
 import { defineStore } from 'pinia'
 import { useLocalStorage } from '@vueuse/core'
 import * as library from '@/lib/avatarLibrary'
-import { AMBIENCES, DEFAULT_AMBIENCE } from '@/data/ambiences'
+import { AMBIENCES, DEFAULT_AMBIENCE, ambienceForTheme } from '@/data/ambiences'
+import { useTheme } from '@/composables/useTheme'
 import { i18n } from '@/i18n'
 
 /**
  * Avatares incluidos. `url`: archivo local (sin descarga). `remoteUrl`: se descarga al elegirlo
  * (vía /api/avatar-download; agrega el host a su lista si añades otro) y queda guardado.
  * Live2D siempre es un .zip con el .model3.json, texturas, etc.
+ * `nickname`: nombre corto de la compañera en la interfaz (si no, `name`); el usuario puede cambiarlo.
  */
 export const AVATAR_PRESETS = [
   {
     id: 'vrm-sample-a',
     name: 'AvatarSample A',
+    nickname: 'サンプルA',
     format: 'vrm',
     url: '/avatars/avatar.vrm',
     preview: '/avatars/previews/vrm-sample-a.png',
@@ -21,6 +24,7 @@ export const AVATAR_PRESETS = [
   {
     id: 'vrm-sample-b',
     name: 'AvatarSample B',
+    nickname: 'サンプルB',
     format: 'vrm',
     remoteUrl: 'https://dist.ayaka.moe/vrm-models/VRoid-Hub/AvatarSample-B/AvatarSample_B.vrm',
     size: 28_333_772,
@@ -47,6 +51,7 @@ export const AVATAR_PRESETS = [
   {
     id: 'live2d-hiyori',
     name: 'Hiyori',
+    nickname: 'ひより',
     format: 'live2d',
     remoteUrl: 'https://dist.ayaka.moe/live2d-models/hiyori_free_zh.zip',
     size: 2_942_769,
@@ -55,6 +60,7 @@ export const AVATAR_PRESETS = [
   {
     id: 'live2d-hiyori-pro',
     name: 'Hiyori Pro',
+    nickname: 'ひより',
     format: 'live2d',
     remoteUrl: 'https://dist.ayaka.moe/live2d-models/hiyori_pro_zh.zip',
     size: 4_482_221,
@@ -173,11 +179,14 @@ export const useAvatarSettingsStore = defineStore('avatarSettings', () => {
   // --- Ambiente (iluminación VRM / filtro de color Live2D) ---
 
   /** Id del ambiente elegido, o 'custom' si se movió algún ajuste fino */
-  const ambienceId = useLocalStorage('avatar-ambience', DEFAULT_AMBIENCE.id)
-  const vrmLighting = useLocalStorage('avatar-vrm-lighting', structuredClone(DEFAULT_AMBIENCE.vrm), {
+  // Por defecto, el del tema actual (oscuro → noche)
+  const { isDark } = useTheme()
+  const initialAmbience = AMBIENCES.find((a) => a.id === ambienceForTheme(isDark.value)) ?? DEFAULT_AMBIENCE
+  const ambienceId = useLocalStorage('avatar-ambience', initialAmbience.id)
+  const vrmLighting = useLocalStorage('avatar-vrm-lighting', structuredClone(initialAmbience.vrm), {
     mergeDefaults: true,
   })
-  const live2dLook = useLocalStorage('avatar-live2d-look', structuredClone(DEFAULT_AMBIENCE.live2d), {
+  const live2dLook = useLocalStorage('avatar-live2d-look', structuredClone(initialAmbience.live2d), {
     mergeDefaults: true,
   })
 
@@ -188,6 +197,9 @@ export const useAvatarSettingsStore = defineStore('avatarSettings', () => {
     vrmLighting.value = structuredClone(ambience.vrm)
     live2dLook.value = structuredClone(ambience.live2d)
   }
+
+  // Al cambiar de tema, el ambiente lo sigue (se puede ajustar a mano después)
+  watch(isDark, (dark) => applyAmbience(ambienceForTheme(dark)))
 
   /** Vuelve a los valores del ambiente elegido (o al de Día si era personalizado) */
   function resetAmbience() {
@@ -201,7 +213,9 @@ export const useAvatarSettingsStore = defineStore('avatarSettings', () => {
 
   /** Subidos por el usuario: { id, name, format, size } (el archivo va en avatarLibrary) */
   const customAvatars = useLocalStorage('avatar-custom', [])
-  const selectedAvatarId = useLocalStorage('avatar-selected', AVATAR_PRESETS[0].id)
+  /** Por defecto, AvatarSample B (VRM; se descarga la primera vez) */
+  const DEFAULT_AVATAR_ID = 'vrm-sample-b'
+  const selectedAvatarId = useLocalStorage('avatar-selected', DEFAULT_AVATAR_ID)
   /** Ids ya guardados localmente (descargados o subidos) */
   const stored = ref(new Set())
   /** Descargas en curso: id → progreso 0..1 (-1 = tamaño desconocido) */
@@ -212,7 +226,9 @@ export const useAvatarSettingsStore = defineStore('avatarSettings', () => {
     ...customAvatars.value.map((a) => ({ ...a, custom: true })),
   ])
   const selectedAvatar = computed(
-    () => avatars.value.find((a) => a.id === selectedAvatarId.value) ?? AVATAR_PRESETS[0],
+    () =>
+      avatars.value.find((a) => a.id === selectedAvatarId.value) ??
+      AVATAR_PRESETS.find((a) => a.id === DEFAULT_AVATAR_ID),
   )
 
   library.listIds().then((ids) => (stored.value = new Set(ids)))
@@ -261,7 +277,7 @@ export const useAvatarSettingsStore = defineStore('avatarSettings', () => {
     const next = new Set(stored.value)
     next.delete(id)
     stored.value = next
-    if (selectedAvatarId.value === id) selectedAvatarId.value = AVATAR_PRESETS[0].id
+    if (selectedAvatarId.value === id) selectedAvatarId.value = DEFAULT_AVATAR_ID
   }
 
   // --- Animaciones .vrma (VRM) subidas por el usuario ---

@@ -3,9 +3,8 @@
 // Los candidatos aparecen tras cada trazo; al elegir uno su ficha se muestra debajo, en la misma
 // vista, para poder probar otro candidato sin perder el dibujo.
 import { nextTick, ref } from 'vue'
-import { Button } from '@/components/ui/button'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
-import { ArrowLeft, ExternalLink, Loader2, PenTool } from '@lucide/vue'
+import { ExternalLink, Loader2 } from '@lucide/vue'
+import AppHeader from '@/components/shell/AppHeader.vue'
 import DrawingCanvas from '@/components/DrawingCanvas.vue'
 import KanjiDetails from '@/components/kanji/KanjiDetails.vue'
 import { recognizeKanji } from '@/lib/handwriting'
@@ -76,43 +75,32 @@ async function selectKanji(kanji) {
 </script>
 
 <template>
-  <div class="min-h-screen bg-black flex flex-col items-center p-2 pb-10">
-    <div class="w-full mb-4">
-      <RouterLink to="/main">
-        <Button variant="ghost" size="sm" class="text-white hover:bg-white/20">
-          <ArrowLeft class="mr-2 h-4 w-4" />
-          {{ t('common.home') }}
-        </Button>
-      </RouterLink>
-    </div>
+  <div class="bg-sky-world flex min-h-dvh flex-col pb-[max(1rem,env(safe-area-inset-bottom))]">
+    <AppHeader :title="t('kanji.draw.title')" back="/kanji" />
 
-    <Card class="w-full max-w-xl">
-      <CardHeader class="text-center pb-2">
-        <CardTitle class="flex items-center justify-center gap-2 text-lg">
-          <PenTool class="h-5 w-5" />
-          {{ t('kanji.draw.title') }}
-        </CardTitle>
-        <p class="text-xs text-muted-foreground">{{ t('kanji.draw.hint') }}</p>
-      </CardHeader>
-
-      <CardContent class="flex flex-col items-center gap-4">
+    <!-- Mismo esquema que 手書き: la pista arriba y el panel del lienzo apoyado abajo, con la acción
+         (aquí, los candidatos) al final, al alcance del pulgar -->
+    <main class="mx-auto flex w-full max-w-xl flex-1 flex-col gap-3 px-3">
+      <p class="panel px-4 py-3 text-[0.8125rem] leading-snug text-pretty">{{ t('kanji.draw.hint') }}</p>
+      <section class="panel mt-auto flex flex-col items-center gap-4 p-3 sm:p-4">
         <DrawingCanvas ref="canvas" @strokes-change="onStrokes" />
 
         <!-- Candidatos -->
         <div class="w-full max-w-[420px] space-y-2">
-          <div class="flex min-h-5 items-center gap-2 text-xs text-muted-foreground">
-            <span>{{ t('kanji.draw.candidates') }}</span>
-            <Loader2 v-if="recognizing" class="size-3 animate-spin" />
-          </div>
+          <h2 class="flex min-h-5 items-center gap-2 text-sm font-extrabold">
+            {{ t('kanji.draw.candidates') }}
+            <Loader2 v-if="recognizing" class="size-4 animate-spin text-primary" />
+          </h2>
           <div class="flex min-h-14 flex-wrap gap-2">
             <button
               v-for="kanji in candidates"
               :key="kanji"
               type="button"
+              lang="ja"
               :disabled="Boolean(loadingInfo)"
               :class="[
-                'japanese-text flex size-14 items-center justify-center rounded-lg border text-3xl transition hover:border-primary hover:bg-primary/10 disabled:opacity-50',
-                (kanjiResult?.kanji === kanji || missing === kanji) && 'border-primary bg-primary/15',
+                'japanese-text flex size-14 items-center justify-center rounded-2xl bg-white text-3xl text-[#16234a] ring-1 ring-border transition hover:ring-2 hover:ring-primary focus-visible:ring-3 focus-visible:ring-ring outline-none disabled:opacity-50 dark:bg-[#eef5ff]',
+                (kanjiResult?.kanji === kanji || missing === kanji) && 'ring-3 ring-primary',
               ]"
               :title="t('kanji.draw.view', { kanji })"
               @click="selectKanji(kanji)"
@@ -125,23 +113,23 @@ async function selectKanji(kanji) {
             </p>
           </div>
 
-          <p v-if="missing" class="rounded-lg bg-muted p-3 text-sm">
-            <span class="japanese-text text-lg">{{ missing }}</span> {{ t('kanji.draw.missing') }}
+          <p v-if="missing" class="rounded-2xl bg-secondary p-3 text-sm">
+            <span lang="ja" class="japanese-text text-lg">{{ missing }}</span> {{ t('kanji.draw.missing') }}
             <a
               :href="`https://jisho.org/search/${encodeURIComponent(missing)}%20%23kanji`"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center gap-1 underline"
+              class="inline-flex min-h-11 items-center gap-1 font-bold text-primary underline underline-offset-4"
             >
-              {{ t('kanji.draw.viewInJisho') }} <ExternalLink class="size-3" />
+              {{ t('kanji.draw.viewInJisho') }} <ExternalLink class="size-3.5" />
             </a>
           </p>
-          <p v-if="error" class="text-sm text-red-600">{{ t(error) }}</p>
+          <p v-if="error" role="alert" class="text-sm font-bold text-destructive">{{ t(error) }}</p>
         </div>
+      </section>
 
-        <!-- Ficha del kanji elegido -->
-        <KanjiDetails v-if="kanjiResult" ref="details" :data="kanjiResult" class="w-full max-w-[420px]" />
-      </CardContent>
-    </Card>
+      <!-- Ficha del kanji elegido -->
+      <KanjiDetails v-if="kanjiResult" ref="details" :data="kanjiResult" />
+    </main>
   </div>
 </template>

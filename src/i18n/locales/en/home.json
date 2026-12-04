@@ -1,0 +1,19 @@
+{
+  "bubble": {
+    "done": "Today: {cards} cards and +{xp} EXP. Great job!",
+    "keepStreak": "{n} days in a row. Study today to keep your streak.",
+    "resume": "Pick up where you left off.",
+    "first": "Choose your first list and let's start.",
+    "avatarError": "I couldn't load my model. Check your connection and try again."
+  },
+  "levelLabel": "Level {level}: {into} of {needed} EXP",
+  "streakLabel": "Streak: {n} days in a row",
+  "pickFirstList": "Choose your first list",
+  "best": "Best {best}/{total}",
+  "avatarDownloading": "Downloading your companion… {pct}%",
+  "tapCompanion": "Tap {name}",
+  "openProfile": "{name}'s profile (CV {cv})",
+  "starter": "Basic vocabulary · N5",
+  "review": "Review {n} missed words",
+  "retryAvatar": "Try again"
+}

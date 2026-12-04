@@ -1,0 +1,11 @@
+{
+  "navLabel": "Main navigation",
+  "due": "{n} words to review",
+  "tabs": {
+    "home": "Home",
+    "talk": "Talk",
+    "lens": "Lens",
+    "kanji": "Kanji",
+    "words": "Words"
+  }
+}

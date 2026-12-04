@@ -5,10 +5,12 @@
 import { onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useLocalStorage } from '@vueuse/core'
-import { ArrowLeft, Check, Copy, Loader2, ZoomIn, ZoomOut } from '@lucide/vue'
-import { Button } from '@/components/ui/button'
+import { Check, Copy, Loader2, ZoomIn, ZoomOut } from '@lucide/vue'
 import { Switch } from '@/components/ui/switch'
+import AppHeader from '@/components/shell/AppHeader.vue'
+import CompanionBubble from '@/components/shell/CompanionBubble.vue'
 import ImagePicker from '@/components/lens/ImagePicker.vue'
+import LensToolVisual from '@/components/lens/LensToolVisual.vue'
 import FuriganaOverlay from '@/components/lens/FuriganaOverlay.vue'
 import { useLensScan } from '@/composables/useLensScan'
 import { useCopy } from '@/composables/useCopy'
@@ -25,6 +27,9 @@ const clean = useLocalStorage('lens-clean-text', false)
 const ZOOMS = [1, 1.5, 2, 3]
 const zoomIndex = ref(0)
 
+const iconButton =
+  'flex size-11 items-center justify-center rounded-full transition-colors outline-none hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring disabled:opacity-35'
+
 function process(file) {
   zoomIndex.value = 0
   return scan(file)
@@ -38,89 +43,88 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="min-h-screen bg-black pb-10 text-white">
-    <div class="flex items-center justify-between gap-2 p-2">
-      <RouterLink to="/lens">
-        <Button variant="ghost" size="sm" class="text-white hover:bg-white/20">
-          <ArrowLeft class="mr-2 h-4 w-4" /> Kanji Lens
-        </Button>
-      </RouterLink>
-      <h1 class="font-semibold">{{ t('lens.tools.furigana.title') }}</h1>
-      <span class="w-20" />
-    </div>
+  <div class="bg-sky-world min-h-dvh pb-[max(2rem,env(safe-area-inset-bottom))]">
+    <AppHeader :title="t('lens.tools.furigana.title')" :subtitle="t('lens.tools.furigana.task')" back="/lens" />
 
-    <!-- Sin foto todavía -->
-    <div v-if="status === 'idle'" class="mx-auto mt-10 max-w-md space-y-4 px-4 text-center">
-      <p class="text-sm text-white/70">{{ t('lens.tools.furigana.description') }}</p>
-      <ImagePicker size="lg" @pick="process" />
-    </div>
+    <main class="mx-auto max-w-3xl space-y-3 px-2 sm:px-3">
+      <!-- Sin foto todavía -->
+      <section v-if="status === 'idle'" class="panel space-y-4 p-4">
+        <LensToolVisual tool="furigana" large />
+        <p class="text-sm leading-snug text-pretty">{{ t('lens.tools.furigana.description') }}</p>
+        <ImagePicker :tool="t('lens.tools.furigana.title')" @pick="process" />
+      </section>
 
-    <template v-else>
-      <!-- Controles -->
-      <div v-if="status === 'ready'" class="sticky top-0 z-10 flex flex-wrap items-center gap-x-4 gap-y-2 bg-black/80 px-3 py-2 text-sm backdrop-blur">
-        <label class="flex items-center gap-2">
-          <Switch v-model="showFurigana" /> {{ t('lens.furigana') }}
-        </label>
-        <label class="flex items-center gap-2">
-          <Switch v-model="clean" /> {{ t('lens.clean') }}
-        </label>
-        <div class="flex items-center gap-1">
+      <template v-else>
+        <!-- Controles (fijos bajo el encabezado al desplazar la foto) -->
+        <div
+          v-if="status === 'ready'"
+          class="panel sticky z-20 flex flex-wrap items-center gap-x-3 gap-y-1 px-3 py-1 text-sm font-bold"
+          :style="{ top: 'calc(max(0.75rem, env(safe-area-inset-top)) + 4rem)' }"
+        >
+          <label class="flex min-h-11 cursor-pointer items-center gap-2">
+            <Switch v-model="showFurigana" /> {{ t('lens.furigana') }}
+          </label>
+          <label class="flex min-h-11 cursor-pointer items-center gap-2">
+            <Switch v-model="clean" /> {{ t('lens.clean') }}
+          </label>
+          <div class="flex items-center">
+            <button type="button" :aria-label="t('lens.zoomOut')" :disabled="zoomIndex === 0" :class="iconButton" @click="zoomIndex--">
+              <ZoomOut class="size-5" />
+            </button>
+            <span class="w-8 text-center tabular-nums">{{ ZOOMS[zoomIndex] }}×</span>
+            <button
+              type="button"
+              :aria-label="t('lens.zoomIn')"
+              :disabled="zoomIndex === ZOOMS.length - 1"
+              :class="iconButton"
+              @click="zoomIndex++"
+            >
+              <ZoomIn class="size-5" />
+            </button>
+          </div>
           <button
             type="button"
-            :title="t('lens.zoomOut')"
-            :disabled="zoomIndex === 0"
-            class="flex size-8 items-center justify-center rounded-full hover:bg-white/15 disabled:opacity-30"
-            @click="zoomIndex--"
+            class="ml-auto inline-flex min-h-11 items-center gap-1.5 rounded-full bg-secondary px-4 transition-colors outline-none hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring"
+            @click="copy(data.text)"
           >
-            <ZoomOut class="size-4" />
-          </button>
-          <span class="w-8 text-center tabular-nums">{{ ZOOMS[zoomIndex] }}×</span>
-          <button
-            type="button"
-            :title="t('lens.zoomIn')"
-            :disabled="zoomIndex === ZOOMS.length - 1"
-            class="flex size-8 items-center justify-center rounded-full hover:bg-white/15 disabled:opacity-30"
-            @click="zoomIndex++"
-          >
-            <ZoomIn class="size-4" />
+            <Check v-if="copied" class="size-4 text-primary" />
+            <Copy v-else class="size-4" />
+            {{ copied ? t('lens.copied') : t('lens.copyAll') }}
           </button>
         </div>
-        <Button size="sm" variant="secondary" class="ml-auto" @click="copy(data.text)">
-          <Check v-if="copied" class="mr-1.5 size-4 text-green-500" />
-          <Copy v-else class="mr-1.5 size-4" />
-          {{ copied ? t('lens.copied') : t('lens.copyAll') }}
-        </Button>
-      </div>
 
-      <!-- Imagen con el texto superpuesto (con zoom: se desplaza en ambos sentidos) -->
-      <div class="relative overflow-auto">
-        <div :style="{ width: `${ZOOMS[zoomIndex] * 100}%` }" class="mx-auto max-w-none">
-          <FuriganaOverlay
-            v-if="status === 'ready'"
-            :src="imageUrl"
-            :data="data"
-            :show-furigana="showFurigana"
-            :clean="clean"
-          />
-          <img v-else-if="imageUrl" :src="imageUrl" alt="" class="block w-full opacity-60" />
-        </div>
+        <!-- Imagen con el texto superpuesto (con zoom: se desplaza en ambos sentidos) -->
+        <div class="panel relative p-1.5">
+          <div class="overflow-auto rounded-2xl" lang="ja">
+            <div :style="{ width: `${ZOOMS[zoomIndex] * 100}%` }" class="mx-auto max-w-none">
+              <FuriganaOverlay
+                v-if="status === 'ready'"
+                :src="imageUrl"
+                :data="data"
+                :show-furigana="showFurigana"
+                :clean="clean"
+              />
+              <img v-else-if="imageUrl" :src="imageUrl" alt="" class="block w-full opacity-60" />
+            </div>
+          </div>
 
-        <div v-if="status === 'processing'" class="absolute inset-0 flex items-center justify-center">
-          <div class="flex items-center gap-2 rounded-full bg-black/70 px-4 py-2 text-sm">
-            <Loader2 class="size-4 animate-spin" /> {{ t('lens.processing') }}
+          <div v-if="status === 'processing'" class="absolute inset-0 flex items-center justify-center">
+            <p class="panel flex items-center gap-2 px-4 py-2.5 text-sm font-bold" role="status">
+              <Loader2 class="size-4 animate-spin text-primary" /> {{ t('lens.processing') }}
+            </p>
           </div>
         </div>
-      </div>
 
-      <div v-if="status === 'error'" class="mx-auto mt-4 max-w-md space-y-1 px-4 text-center">
-        <p class="text-sm text-red-400">{{ t(errorKey) }}</p>
-        <p v-if="errorDetail" class="text-xs text-white/50">{{ errorDetail }}</p>
-      </div>
+        <div v-if="status === 'error'" role="alert">
+          <CompanionBubble ja="うまく読めなかった…" :sub="t(errorKey)" tail="none" />
+          <p v-if="errorDetail" class="mt-1.5 px-2 text-xs text-muted-foreground">{{ errorDetail }}</p>
+        </div>
 
-      <!-- Otra foto -->
-      <div v-if="status !== 'processing'" class="mx-auto mt-4 max-w-md px-4">
-        <ImagePicker @pick="process" />
-      </div>
-    </template>
+        <!-- Otra foto -->
+        <section v-if="status !== 'processing'" class="panel p-3">
+          <ImagePicker :tool="t('lens.tools.furigana.title')" compact @pick="process" />
+        </section>
+      </template>
+    </main>
   </div>
 </template>

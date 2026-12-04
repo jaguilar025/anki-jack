@@ -1,0 +1,42 @@
+{
+  "data": {
+    "export": "导出进度",
+    "import": "导入进度",
+    "clear": "删除数据",
+    "exported": "进度已导出",
+    "exportedDesc": "包含你进度的文件已下载",
+    "imported": "进度已导入",
+    "importedDesc": "你的进度已成功加载",
+    "importError": "导入数据时出错",
+    "importErrorDesc": "格式无效或文件已损坏",
+    "confirmClear": "确定要删除所有进度和自定义列表吗？此操作无法撤销。",
+    "cleared": "数据已删除",
+    "clearedDesc": "你的所有进度和自定义列表都已删除"
+  },
+  "audioCache": {
+    "button": "清除音频数据",
+    "dialogTitle": "清除音频数据？",
+    "dialogDesc": "此浏览器中保存的所有音频都将被删除。你的进度和列表不会受影响。下次播放时会重新生成音频。",
+    "calculating": "计算中…",
+    "empty": "没有已保存的音频。",
+    "saved": "已保存的音频：",
+    "clearing": "清除中…",
+    "confirm": "清除音频",
+    "cleared": "音频已删除",
+    "clearedDesc": "播放时会重新生成音频",
+    "error": "删除音频时出错"
+  },
+  "upload": {
+    "label": "上传学习列表",
+    "invalidFormat": "文件格式无效",
+    "notArray": "分类“{category}”中不包含单词数组",
+    "badWord": "分类“{category}”中有一个单词的结构不正确",
+    "success": "学习列表已加载",
+    "successDesc": "已成功加载 {count} 个分类",
+    "error": "加载文件时出错"
+  },
+  "voicevox": {
+    "selectCharacter": "选择你的角色",
+    "selectStyle": "选择语音风格"
+  }
+}

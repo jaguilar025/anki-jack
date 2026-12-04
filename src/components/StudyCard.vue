@@ -1,20 +1,17 @@
 <script setup>
 import { ref, watch, nextTick, onMounted, onUnmounted } from 'vue'
-import { Card, CardContent, CardFooter } from '@/components/ui/card'
-import { Button } from '@/components/ui/button'
-import { Input } from '@/components/ui/input'
-import { Switch } from '@/components/ui/switch'
-import { Label } from '@/components/ui/label'
 import { motion, AnimatePresence } from 'motion-v'
-import { Volume2 } from '@lucide/vue'
-import { useAudio } from '@/composables/useAudio'
+import { Check, SkipForward } from '@lucide/vue'
+import CardPrompt from '@/components/study/CardPrompt.vue'
 import { moveFocus, isNavFocused } from '@/lib/focusNav'
 import { useI18n } from 'vue-i18n'
 
 /**
+ * Tarjeta del modo "escribir".
  * word: { japanese_basic, japanese_advance, spanish?, english? }
  * config: { show: ('audio'|'kanji'|'furigana'|'english')[], answer: 'japanese'|'english', autoPlay?: boolean }
  * character: { value } (id del estilo de voz)
+ * paused: con la sesión en pausa no se atienden teclas
  */
 const props = defineProps({
   word: { type: Object, required: true },
@@ -22,30 +19,18 @@ const props = defineProps({
   showResult: { type: Boolean, required: true },
   isCorrect: { type: Boolean, default: null },
   character: { type: Object, required: true },
+  paused: { type: Boolean, default: false },
 })
 
 const emit = defineEmits(['answer', 'see-answer', 'skip', 'next'])
 
 const { t } = useI18n()
 const answer = ref('')
-const showKana = ref(false)
 const inputRef = ref(null)
 const cardRef = ref(null)
 const showAnswer = ref(false)
-const { playAudio, isSpeaking } = useAudio()
+const EASE_OUT_EXPO = [0.16, 1, 0.3, 1]
 
-const showAudio = () => props.config.show.includes('audio')
-const showKanji = () => props.config.show.includes('kanji')
-const showFurigana = () => props.config.show.includes('furigana')
-const showJapanese = () => showKanji() || showFurigana()
-// Kanji y furigana: se muestra el kanji y el switch "Furigana" cambia a kana.
-// Solo uno de los dos: se muestra ese, sin switch.
-const showFuriganaSwitch = () => showKanji() && showFurigana()
-const japaneseText = () => {
-  if (showFuriganaSwitch()) return showKana.value ? props.word.japanese_basic : props.word.japanese_advance
-  return showKanji() ? props.word.japanese_advance : props.word.japanese_basic
-}
-const showEnglish = () => props.config.show.includes('english')
 const answerInJapanese = () => props.config.answer === 'japanese'
 
 watch(
@@ -54,18 +39,10 @@ watch(
     // Enfoca el input al mostrar la tarjeta y reinicia la respuesta al pasar a la siguiente palabra
     if (!props.showResult) {
       answer.value = ''
+      showAnswer.value = false
       await nextTick()
-      inputRef.value?.$el?.focus()
+      inputRef.value?.focus()
     }
-  },
-  { immediate: true },
-)
-
-// Audio automático: reproduce la palabra en cuanto se carga cada tarjeta
-watch(
-  () => props.word,
-  (word) => {
-    if (word && props.config.autoPlay && showAudio()) handlePlayAudio()
   },
   { immediate: true },
 )
@@ -94,12 +71,8 @@ function validateAnswer(answerText, correctWord) {
 }
 
 function handleSubmit() {
-  if (props.showResult && showAnswer.value) {
-    emit('next')
-    return
-  }
-
-  if (props.showResult && !showAnswer.value && props.isCorrect) {
+  if (props.paused) return
+  if (props.showResult && (showAnswer.value || props.isCorrect)) {
     emit('next')
     return
   }
@@ -119,22 +92,12 @@ function handleSubmit() {
   emit('answer', isAnswerCorrect)
 }
 
-const cardEl = () => cardRef.value?.$el
-const inputEl = () => inputRef.value?.$el
-
-// Ctrl solo (pulsado y soltado sin otra tecla) reproduce el audio.
-// Así no interfiere con atajos como Ctrl+C / Ctrl+V.
-let ctrlAlone = false
+const cardEl = () => cardRef.value
+const inputEl = () => inputRef.value
 
 function handleKeyDown(e) {
   // No interceptar teclas mientras el IME está componiendo (escritura en japonés).
-  if (e.isComposing || e.keyCode === 229) return
-
-  if (e.key === 'Control') {
-    if (!e.repeat) ctrlAlone = true
-    return
-  }
-  ctrlAlone = false
+  if (e.isComposing || e.keyCode === 229 || props.paused) return
 
   // Arriba/abajo: mover el foco entre las opciones de la tarjeta.
   if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
@@ -170,136 +133,104 @@ function handleKeyDown(e) {
   }
 }
 
-function handleKeyUp(e) {
-  if (e.key === 'Control' && ctrlAlone && showAudio()) handlePlayAudio()
-  ctrlAlone = false
-}
-
-function resetCtrl() {
-  ctrlAlone = false
-}
-
-onMounted(() => {
-  document.addEventListener('keydown', handleKeyDown)
-  document.addEventListener('keyup', handleKeyUp)
-  window.addEventListener('blur', resetCtrl)
-})
-onUnmounted(() => {
-  document.removeEventListener('keydown', handleKeyDown)
-  document.removeEventListener('keyup', handleKeyUp)
-  window.removeEventListener('blur', resetCtrl)
-})
+onMounted(() => document.addEventListener('keydown', handleKeyDown))
+onUnmounted(() => document.removeEventListener('keydown', handleKeyDown))
 
 function handleShowAnswer() {
   showAnswer.value = true
   emit('see-answer')
 }
-
-async function handlePlayAudio() {
-  await playAudio(props.word.japanese_basic, props.character.value)
-}
 </script>
 
 <template>
-  <Card ref="cardRef" class="w-full">
-    <form @submit.prevent="handleSubmit">
-      <CardContent class="p-6 space-y-6">
-        <!-- Saltar: marca la pregunta como incorrecta y avanza -->
-        <div v-if="!(showResult && (isCorrect || showAnswer))" class="flex justify-end">
+  <div ref="cardRef" class="panel relative w-full px-5 pt-5 pb-5">
+    <form class="flex flex-col gap-5" @submit.prevent="handleSubmit">
+      <!-- Saltar: marca la pregunta como fallada y avanza -->
+      <button
+        v-if="!(showResult && (isCorrect || showAnswer))"
+        type="button"
+        data-nav
+        class="absolute top-1.5 right-1.5 flex min-h-11 items-center gap-1 rounded-full px-3 text-sm font-bold text-muted-foreground outline-none hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring"
+        @click="emit('skip')"
+      >
+        {{ t('study.card.skip') }}
+        <SkipForward class="size-4" :stroke-width="2.5" aria-hidden="true" />
+      </button>
+
+      <CardPrompt class="pt-6" :word="word" :config="config" :character="character" :paused="paused" />
+
+      <!-- Borde rojo cuando la respuesta es incorrecta; sigue habilitado para volver a intentarlo -->
+      <input
+        ref="inputRef"
+        v-model="answer"
+        data-nav
+        type="text"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+        :lang="answerInJapanese() ? 'ja' : undefined"
+        :placeholder="t('study.card.placeholder')"
+        :aria-invalid="showResult && !isCorrect && !showAnswer ? 'true' : undefined"
+        :class="[
+          'h-12 w-full rounded-2xl border-2 bg-card px-4 text-center text-lg font-bold outline-none transition-colors placeholder:font-medium placeholder:text-muted-foreground focus-visible:border-ring disabled:opacity-70',
+          showResult && !isCorrect && !showAnswer ? 'border-destructive' : 'border-input',
+        ]"
+        :disabled="showResult && (isCorrect || showAnswer)"
+      />
+
+      <AnimatePresence>
+        <motion.div
+          v-if="showResult && (isCorrect || showAnswer)"
+          :initial="{ opacity: 0, y: 8 }"
+          :animate="{ opacity: 1, y: 0 }"
+          :exit="{ opacity: 0 }"
+          :transition="{ duration: 0.45, ease: EASE_OUT_EXPO }"
+          class="flex flex-col items-center gap-1 text-center"
+          aria-live="polite"
+        >
+          <span
+            v-if="isCorrect"
+            class="mb-1 grid size-10 place-items-center rounded-full bg-[#178a5f] text-white"
+            :aria-label="t('study.choice.correct')"
+          >
+            <Check class="size-6" :stroke-width="3" />
+          </span>
+          <p lang="ja" class="japanese-text text-xl font-bold">
+            {{ word.japanese_advance }}
+            <span v-if="word.japanese_advance !== word.japanese_basic" class="ml-1 text-muted-foreground">
+              ({{ word.japanese_basic }})
+            </span>
+          </p>
+          <p class="text-sm font-bold text-muted-foreground">{{ word.spanish ?? word.english }}</p>
+        </motion.div>
+      </AnimatePresence>
+
+      <div class="flex gap-2">
+        <template v-if="showResult && !isCorrect && !showAnswer">
+          <button type="submit" data-nav class="ribbon ribbon-sky flex-1 px-3 outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
+            {{ t('study.card.check') }}
+          </button>
           <button
             type="button"
             data-nav
-            class="text-sm text-muted-foreground underline-offset-4 transition-colors hover:text-foreground hover:underline"
-            @click="emit('skip')"
-          >
-            {{ t('study.card.skip') }}
-          </button>
-        </div>
-
-        <div class="flex flex-col items-center gap-4">
-          <!-- Pista: audio -->
-          <Button
-            v-if="showAudio()"
-            type="button"
-            variant="outline"
-            size="icon"
-            class="h-16 w-16 rounded-full"
-            data-nav
-            :title="t('study.card.playAudio')"
-            @click="handlePlayAudio"
-          >
-            <Volume2 :class="['h-8 w-8', isSpeaking ? 'text-primary animate-pulse' : '']" />
-          </Button>
-
-          <!-- Pista: texto en japonés (kanji y/o furigana; el switch solo si están los dos) -->
-          <div v-if="showJapanese()" class="flex flex-col items-center gap-2">
-            <div v-if="showFuriganaSwitch()" class="flex items-center gap-2 mb-2">
-              <Switch id="show-kana" v-model="showKana" data-nav />
-              <Label for="show-kana">{{ t('study.card.furigana') }}</Label>
-            </div>
-            <h3 class="japanese-text text-[40px] font-normal">
-              {{ japaneseText() }}
-            </h3>
-          </div>
-
-          <!-- Pista: traducción (español/inglés) -->
-          <h3 v-if="showEnglish()" class="text-xl font-bold">{{ word.spanish ?? word.english }}</h3>
-        </div>
-
-        <!-- Input con borde rojo cuando la respuesta es incorrecta; sigue habilitado para escribir -->
-        <div class="space-y-2">
-          <Input
-            ref="inputRef"
-            data-nav
-            v-model="answer"
-            type="text"
-            :placeholder="t('study.card.placeholder')"
-            :class="[
-              'text-center japanese-text',
-              showResult && !isCorrect && !showAnswer ? 'border-red-500 focus-visible:ring-red-500' : '',
-            ]"
-            :disabled="showResult && (isCorrect || showAnswer)"
-          />
-        </div>
-
-        <AnimatePresence>
-          <motion.div
-            v-if="showResult && (isCorrect || showAnswer)"
-            :initial="{ opacity: 0, height: 0 }"
-            :animate="{ opacity: 1, height: 'auto' }"
-            :exit="{ opacity: 0, height: 0 }"
-            class="text-center space-y-2"
-          >
-            <div v-if="isCorrect" class="text-2xl text-green-500">✓</div>
-
-            <div class="japanese-text font-bold">
-              {{ word.japanese_advance }}
-              <span v-if="word.japanese_advance !== word.japanese_basic" class="text-muted-foreground ml-2">
-                ({{ word.japanese_basic }})
-              </span>
-            </div>
-            <p class="text-sm text-muted-foreground">{{ word.spanish ?? word.english }}</p>
-          </motion.div>
-        </AnimatePresence>
-      </CardContent>
-
-      <CardFooter class="flex justify-center p-6 pt-0">
-        <template v-if="showResult && !isCorrect && !showAnswer">
-          <Button type="submit" class="flex-1" data-nav>{{ t('study.card.check') }}</Button>
-          <Button
-            type="button"
-            variant="outline"
-            class="flex-1"
-            data-nav
+            class="min-h-[3.25rem] flex-1 rounded-full border-2 border-primary/30 bg-card px-3 font-extrabold text-primary outline-none focus-visible:ring-2 focus-visible:ring-ring"
             @click="handleShowAnswer"
           >
             {{ t('study.card.showAnswer') }}
-          </Button>
+          </button>
         </template>
-        <Button v-else type="submit" class="w-full" data-nav>
+        <button
+          v-else
+          type="submit"
+          data-nav
+          :class="[
+            'ribbon w-full outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2',
+            showResult ? '' : 'ribbon-sky',
+          ]"
+        >
           {{ showResult ? t('study.card.next') : t('study.card.check') }}
-        </Button>
-      </CardFooter>
+        </button>
+      </div>
     </form>
-  </Card>
+  </div>
 </template>

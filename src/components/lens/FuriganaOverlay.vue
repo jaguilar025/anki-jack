@@ -115,12 +115,13 @@ function rubyStyle(line, r) {
 <style scoped>
 /* Selección visible aunque el texto sea transparente */
 .lens-char::selection {
-  background: rgb(59 130 246 / 0.4);
+  background: color-mix(in srgb, var(--sky) 40%, transparent);
   color: inherit;
 }
-/* Furigana legible sobre cualquier foto: letra roja con borde blanco */
+/* Furigana legible sobre cualquier foto: letra azul de acción con borde blanco (el rojo queda
+   para lo pendiente y los errores). Color fijo del día: la foto no cambia con el tema. */
 .lens-ruby {
-  color: #be123c;
+  color: #1459c0;
   -webkit-text-stroke: 3px white;
   paint-order: stroke fill;
 }

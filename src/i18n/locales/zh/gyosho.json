@@ -1,0 +1,19 @@
+{
+  "title": "半草书（行书）",
+  "intro": "按部件练习{gyosho}：了解每个部件如何简化，并将其运用到多个汉字中。请描摹参考模型，然后点击“验证”。",
+  "units": "单元",
+  "unit": "第 {n} 单元",
+  "prev": "上一个",
+  "next": "下一个",
+  "validate": "验证",
+  "validating": "验证中…",
+  "showGuide": "背景模型",
+  "strokeNote": "供参考的{kaisho}（楷书）笔顺：{gyosho}几乎总是遵循它，只是把笔画连接起来。",
+  "recognized": "识别成功！",
+  "notRecognized": "识别为另一个汉字：",
+  "trace": "描摹",
+  "coverage": "覆盖率",
+  "precision": "精确度",
+  "traceNote": "不显示背景模型时，描摹结果会与模型应在的位置进行比较。",
+  "error": "无法验证。请检查网络连接后重试。"
+}

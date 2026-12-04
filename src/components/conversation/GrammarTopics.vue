@@ -5,6 +5,7 @@
 //  - props: lesson (datos de la lección), focus ({ st, grammar } | null), disabled
 //  - emits: toggle(st, grammar), explain(grammar), change-lesson
 import { useI18n } from 'vue-i18n'
+import { ChevronDown, CircleHelp } from '@lucide/vue'
 import { LEVEL_LABEL } from '@/lib/conversationPrompt'
 
 defineProps({
@@ -16,20 +17,22 @@ const emit = defineEmits(['toggle', 'explain', 'change-lesson'])
 const { t } = useI18n()
 
 const STEP_BADGE = {
-  1: 'bg-sky-500 text-white',
-  2: 'bg-violet-500 text-white',
+  1: 'bg-primary text-primary-foreground',
+  2: 'bg-[#6c50dc] text-white', // gema de 単語 (area-words)
 }
 </script>
 
 <template>
-  <div class="scrollbar-hide flex items-center gap-2 overflow-x-auto px-1 pb-1 pt-2.5">
+  <div class="scrollbar-hide flex items-center gap-2 overflow-x-auto px-1 pt-2.5 pb-1.5">
     <button
       type="button"
       :title="t('conversation.changeLesson')"
-      class="glass japanese-text shrink-0 rounded-full px-3 py-1.5 text-xs font-semibold"
+      :aria-label="`${t('conversation.changeLesson')}: ${LEVEL_LABEL} ${lesson.lesson}`"
+      class="panel flex min-h-11 shrink-0 items-center gap-1 rounded-full pr-2.5 pl-3.5 text-xs font-bold"
       @click="emit('change-lesson')"
     >
-      {{ LEVEL_LABEL }} {{ lesson.lesson }} ▾
+      <span lang="ja">{{ LEVEL_LABEL }} {{ lesson.lesson }}</span>
+      <ChevronDown class="size-4" :stroke-width="2.5" aria-hidden="true" />
     </button>
 
     <template v-for="step in lesson.steps" :key="step.st">
@@ -37,7 +40,7 @@ const STEP_BADGE = {
         v-for="g in step.grammar"
         :key="`${step.st}-${g}`"
         :class="[
-          'glass relative flex shrink-0 items-center rounded-full text-sm transition',
+          'panel relative flex min-h-11 shrink-0 items-center rounded-full text-sm transition',
           focus?.st === step.st && focus?.grammar === g ? 'ring-2 ring-primary' : '',
         ]"
       >
@@ -45,7 +48,9 @@ const STEP_BADGE = {
           type="button"
           :disabled="disabled"
           :title="t('conversation.focus', { grammar: g })"
-          class="japanese-text whitespace-nowrap py-1.5 pl-3 pr-1 disabled:opacity-60"
+          :aria-pressed="focus?.st === step.st && focus?.grammar === g"
+          lang="ja"
+          class="japanese-text min-h-11 whitespace-nowrap pr-1 pl-3.5 disabled:opacity-60"
           @click="emit('toggle', step.st, g)"
         >
           {{ g }}
@@ -54,13 +59,14 @@ const STEP_BADGE = {
           type="button"
           :disabled="disabled"
           :title="t('conversation.explain', { grammar: g })"
-          class="mr-1 flex size-5 items-center justify-center rounded-full bg-foreground/10 text-[11px] font-bold hover:bg-foreground/20 disabled:opacity-40"
+          :aria-label="t('conversation.explain', { grammar: g })"
+          class="grid size-11 place-items-center rounded-full text-muted-foreground hover:text-foreground disabled:opacity-40"
           @click="emit('explain', g)"
         >
-          ?
+          <CircleHelp class="size-5" :stroke-width="2.25" />
         </button>
         <span
-          :class="['absolute -right-1 -top-2 rounded-full px-1.5 text-[9px] font-semibold leading-4', STEP_BADGE[step.st]]"
+          :class="['absolute -right-1 -top-2 rounded-full px-1.5 text-[0.6875rem] font-bold leading-4', STEP_BADGE[step.st]]"
         >
           st{{ step.st }}
         </span>

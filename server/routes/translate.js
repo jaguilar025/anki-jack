@@ -3,16 +3,16 @@ import { openai } from '@ai-sdk/openai'
 import { generateText } from 'ai'
 
 /**
- * Traduce texto japonés: POST /api/translate { text, to: 'en' | 'es', context? } → { translation }
+ * Traduce texto japonés: POST /api/translate { text, to: 'en' | 'es' | 'zh', context? } → { translation }
  * Con `context` (la oración donde aparece), `text` se trata como una palabra y se devuelve su
  * significado breve en ese contexto (estilo diccionario).
  * Mismo modelo que la conversación, sin razonamiento (rápido y barato).
  */
 const MODEL = 'gpt-6-luna'
-const LANGUAGES = { en: 'English', es: 'Spanish' }
+const LANGUAGES = { en: 'English', es: 'Spanish', zh: 'Simplified Chinese' }
 // Ejemplo para partículas, en el idioma de la respuesta (si va en inglés, el modelo tiende a
 // responder en inglés aunque se le pida otro idioma)
-const PARTICLE_EXAMPLE = { en: 'topic marker', es: 'marcador de tema' }
+const PARTICLE_EXAMPLE = { en: 'topic marker', es: 'marcador de tema', zh: '主题标记' }
 const MAX_LENGTH = 500
 
 const app = new Hono()

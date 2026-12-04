@@ -1,10 +1,15 @@
 {
   "nav": {
-    "back": "Volver",
+    "back": "Volver al inicio",
     "history": "Historial",
     "motions": "Movimientos",
     "settings": "Ajustes",
-    "video": "Video de fondo"
+    "video": "Video de fondo",
+    "dock": "Controles de la conversación",
+    "historyShort": "Historial",
+    "motionsShort": "Gestos",
+    "settingsShort": "Ajustes",
+    "videoShort": "Video"
   },
   "view": {
     "downloading": "Descargando avatar…",
@@ -14,7 +19,8 @@
     "duck": "Bajar el video cuando habla el avatar",
     "quality": "Calidad: {quality}",
     "qualityNote": "YouTube la ajusta sola según el tamaño y tu conexión.",
-    "start": "Iniciar"
+    "start": "Iniciar",
+    "talkingWith": "Hablando con {name}"
   },
   "log": {
     "title": "Historial",

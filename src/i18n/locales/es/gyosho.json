@@ -1,6 +1,6 @@
 {
   "title": "Escritura semicursiva",
-  "intro": "Practica el 行書 por componentes: aprende cómo se simplifica cada parte y aplícalo a varios kanji. Calca el modelo y pulsa «Validar».",
+  "intro": "Practica el {gyosho} por componentes: aprende cómo se simplifica cada parte y aplícalo a varios kanji. Calca el modelo y pulsa «Validar».",
   "units": "Unidades",
   "unit": "Unidad {n}",
   "prev": "Anterior",
@@ -8,7 +8,7 @@
   "validate": "Validar",
   "validating": "Validando…",
   "showGuide": "Modelo de fondo",
-  "strokeNote": "Orden de trazos en 楷書 (estilo normal) como referencia: el 行書 lo sigue casi siempre, uniendo trazos.",
+  "strokeNote": "Orden de trazos en {kaisho} (estilo normal) como referencia: el {gyosho} lo sigue casi siempre, uniendo trazos.",
   "recognized": "¡Reconocido!",
   "notRecognized": "Se reconoció otro kanji:",
   "trace": "Calcado",

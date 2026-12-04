@@ -2,15 +2,17 @@
   "open": "メニューを開く",
   "title": "メニュー",
   "sections": {
+    "companion": "パートナー",
     "preferences": "設定",
     "data": "データ",
-    "navigation": "ナビゲーション"
+    "danger": "危険な操作",
+    "about": "情報"
   },
   "theme": "テーマ",
   "themeDark": "ダーク",
   "themeLight": "ライト",
   "language": "言語",
-  "home": "スタート画面に戻る",
+  "home": "ホーム",
   "about": "このアプリについて",
   "aboutTitle": "このアプリについて",
   "aboutDesc": "日本語学習のための個人用アプリ：語彙、漢字、アバターとの会話。",
@@ -27,5 +29,33 @@
     "cubism": "Live2Dモデルのランタイム",
     "oss": "その他のオープンソースライブラリ（MITなどのライセンス）",
     "gyosho": "行書の練習用の手本"
+  },
+  "companion": {
+    "change": "声を変更",
+    "current": "いまの声：{name}",
+    "pickTitle": "パートナーの声を選ぼう",
+    "hint": "スワイプで声を選んで・タップで聞こう",
+    "prev": "前の声",
+    "next": "次の声",
+    "listen": "{name}の声を聞く",
+    "startWith": "{name}の声で"
+  },
+  "danger": {
+    "clear": "データを削除",
+    "clearDesc": "学習の記録と自分のリストを消去します。",
+    "confirmTitle": "すべてのデータを削除しますか？",
+    "confirmDesc": "学習の記録、連続日数、自分のリストが消去されます。元に戻せません。",
+    "confirm": "すべて削除する"
+  },
+  "copyright": "Copyright © All rights reserved · ELNEA 2026",
+  "profile": {
+    "title": "パートナー",
+    "desc": "体（モデル）と声（CV）は別々に選べます。声が話し方と性格を決めます。",
+    "open": "パートナーのプロフィール",
+    "body": "体",
+    "name": "名前をつける",
+    "changeBody": "体を変更",
+    "voice": "声と性格",
+    "changeVoice": "声（CV）を変更"
   }
 }

@@ -1,20 +1,29 @@
 import { createRouter, createWebHistory } from 'vue-router'
+import { CHANGE_COMPANION_QUERY, hasChosenCompanion } from '@/composables/useOnboarding'
 
 // Equivalencias con anki-jack/app/*/page.tsx
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
-    { path: '/', name: 'landing', component: () => import('@/views/LandingView.vue') },
-    { path: '/main', name: 'main', component: () => import('@/views/MainView.vue') },
+    {
+      path: '/',
+      name: 'landing',
+      component: () => import('@/views/LandingView.vue'),
+      // Quien ya eligió compañera entra directo a ホーム (salvo "Cambiar compañera": /?change=1)
+      beforeEnter: (to) => (hasChosenCompanion() && !(CHANGE_COMPANION_QUERY in to.query) ? '/main' : true),
+    },
+    { path: '/main', name: 'main', component: () => import('@/views/MainView.vue'), meta: { nav: true, area: 'home' } },
+    { path: '/words', name: 'words', component: () => import('@/views/WordsView.vue'), meta: { nav: true, area: 'words' } },
+    { path: '/kanji', name: 'kanji', component: () => import('@/views/KanjiHubView.vue'), meta: { nav: true, area: 'kanji' } },
     { path: '/study', name: 'study', component: () => import('@/views/StudyView.vue') },
     // La sección de conversación ahora es el chat con avatar 3D
     { path: '/conversation', redirect: '/avatar-chat' },
-    { path: '/avatar-chat', name: 'avatar-chat', component: () => import('@/views/AvatarChatView.vue') },
+    { path: '/avatar-chat', name: 'avatar-chat', component: () => import('@/views/AvatarChatView.vue'), meta: { area: 'talk' } },
     // Chat anterior (solo texto), se mantiene mientras se termina la migración
     { path: '/conversation/classic', name: 'conversation-classic', component: () => import('@/views/ConversationView.vue') },
     { path: '/dict-lens', name: 'dict-lens', component: () => import('@/views/DictLensView.vue') },
     { path: '/draw-kanji', name: 'draw-kanji', component: () => import('@/views/DrawKanjiView.vue') },
-    { path: '/lens', name: 'lens', component: () => import('@/views/LensHubView.vue') },
+    { path: '/lens', name: 'lens', component: () => import('@/views/LensHubView.vue'), meta: { nav: true, area: 'lens' } },
     { path: '/lens/words', name: 'lens-words', component: () => import('@/views/WordsLensView.vue') },
     { path: '/lens/furigana', name: 'lens-furigana', component: () => import('@/views/FuriganaLensView.vue') },
     { path: '/gyosho', name: 'gyosho', component: () => import('@/views/GyoshoView.vue') },

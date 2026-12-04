@@ -4,8 +4,8 @@
   "description": "Aplicación para estudiar japonés con flashcards estilo Anki y gamificación",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#121212",
-  "theme_color": "#8B5CF6",
+  "background_color": "#eef7ff",
+  "theme_color": "#3d9cf5",
   "icons": [
     {
       "src": "/icons/icon-192x192.png",

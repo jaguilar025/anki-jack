@@ -1,0 +1,21 @@
+{
+  "title": "Kanji",
+  "subtitle": "Dibuja, escribe y practica caligrafía",
+  "bubble": "Elige cómo quieres escribir hoy.",
+  "toolsLabel": "Herramientas de kanji",
+  "tools": {
+    "draw": {
+      "name": "Dibuja un kanji",
+      "description": "Dibuja un kanji con el dedo y te digo cuál es: significado, lecturas y orden de trazos.",
+      "cta": "Empezar a dibujar"
+    },
+    "text": {
+      "name": "Escribe a mano",
+      "description": "Escribe una frase a mano y conviértela en texto para copiarla o traducirla."
+    },
+    "gyosho": {
+      "name": "Semicursiva",
+      "description": "Calca kanji en {gyosho}, componente a componente, y recibe tu nota."
+    }
+  }
+}

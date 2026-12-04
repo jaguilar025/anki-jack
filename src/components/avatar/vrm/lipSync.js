@@ -3,7 +3,8 @@
 //   packages/model-driver-lipsync/src/shared/wlipsync/vowel-driver.ts
 //   packages/stage-ui-three/src/composables/vrm/lip-sync.ts
 // commit 32ffe96dc
-import { createWLipSyncNode } from 'wlipsync'
+// wlipsync se carga al primer audio: al importarse ya usa AudioWorkletNode, que no existe
+// fuera del navegador (tests) y no hace falta hasta que la compañera habla
 import profile from './wlipsync-profile.json'
 
 const VOWELS = ['A', 'E', 'I', 'O', 'U']
@@ -80,6 +81,7 @@ function createVowelDriver(now = () => performance.now()) {
  * y `update(vrm, delta)` aplica las vocales al modelo en cada frame.
  */
 export async function createLipSync(audioContext) {
+  const { createWLipSyncNode } = await import('wlipsync')
   const node = await createWLipSyncNode(audioContext, profile)
   const driver = createVowelDriver()
   let speaking = false

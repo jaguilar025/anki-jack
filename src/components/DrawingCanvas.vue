@@ -171,7 +171,7 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
     <canvas
       ref="canvasRef"
       :class="[
-        'w-full cursor-crosshair touch-none rounded-lg border-2 border-border bg-white text-black',
+        'w-full cursor-crosshair touch-none rounded-2xl bg-[#fffdf8] text-[#16234a] ring-1 ring-[#e3d9c6]',
         wide ? 'line-guide aspect-[4/3] max-w-[720px] sm:aspect-[2/1]' : 'kanji-grid aspect-square max-w-[420px]',
       ]"
       @pointerdown="onPointerDown"
@@ -181,12 +181,12 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
     />
 
     <div :class="['flex w-full justify-between gap-2', wide ? 'max-w-[720px]' : 'max-w-[420px]']">
-      <Button variant="outline" :disabled="disabled || !strokes.length" @click="undo">
-        <Undo2 class="mr-2 h-4 w-4" />
+      <Button variant="outline" class="rounded-full" :disabled="disabled || !strokes.length" @click="undo">
+        <Undo2 class="size-4" />
         {{ t('kanji.canvas.undo') }}
       </Button>
-      <Button variant="outline" :disabled="disabled || !strokes.length" @click="clear">
-        <RotateCcw class="mr-2 h-4 w-4" />
+      <Button variant="outline" class="rounded-full" :disabled="disabled || !strokes.length" @click="clear">
+        <RotateCcw class="size-4" />
         {{ t('kanji.canvas.clear') }}
       </Button>
       <slot />
@@ -196,11 +196,11 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
 
 <style scoped>
 .line-guide {
-  background-image: linear-gradient(to bottom, transparent calc(50% - 1px), #e5e7eb calc(50% - 1px), #e5e7eb calc(50% + 1px), transparent calc(50% + 1px));
+  background-image: linear-gradient(to bottom, transparent calc(50% - 1px), #c9def5 calc(50% - 1px), #c9def5 calc(50% + 1px), transparent calc(50% + 1px));
 }
 .kanji-grid {
   background-image:
-    linear-gradient(to right, transparent calc(50% - 1px), #d1d5db calc(50% - 1px), #d1d5db calc(50% + 1px), transparent calc(50% + 1px)),
-    linear-gradient(to bottom, transparent calc(50% - 1px), #d1d5db calc(50% - 1px), #d1d5db calc(50% + 1px), transparent calc(50% + 1px));
+    linear-gradient(to right, transparent calc(50% - 1px), #f0c9c0 calc(50% - 1px), #f0c9c0 calc(50% + 1px), transparent calc(50% + 1px)),
+    linear-gradient(to bottom, transparent calc(50% - 1px), #f0c9c0 calc(50% - 1px), #f0c9c0 calc(50% + 1px), transparent calc(50% + 1px));
 }
 </style>
