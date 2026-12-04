@@ -7,6 +7,8 @@
  *  - wide (Boolean): lienzo para escribir frases (4:3 en móvil, 2:1 en pantallas grandes), con
  *    línea guía horizontal. Su proporción real se obtiene con getAspect() (expuesto).
  *    Por defecto es cuadrado con una cruz guía (un kanji).
+ *  - fill (Boolean, con wide): en vez de proporción fija, el lienzo crece para ocupar el alto
+ *    libre de su contenedor (que debe ser flex en columna y tener altura).
  *  - strokeScale (Number): multiplica el grosor del trazo (1 = normal). Redibuja al cambiar.
  *  - guide (String) + guideFont (String): kanji modelo semitransparente de fondo para calcar
  *    (se dibuja en el lienzo con src/lib/guideGlyph.js, igual que en la evaluación).
@@ -28,6 +30,7 @@ const { t } = useI18n()
 const props = defineProps({
   disabled: { type: Boolean, default: false },
   wide: { type: Boolean, default: false },
+  fill: { type: Boolean, default: false },
   strokeScale: { type: Number, default: 1 },
   guide: { type: String, default: '' },
   guideFont: { type: String, default: '' },
@@ -62,8 +65,10 @@ function resize() {
 
 function setStyle() {
   ctx.strokeStyle = getComputedStyle(canvasRef.value).color
-  // En frases las letras son más pequeñas que el lienzo: trazo relativo al alto
-  ctx.lineWidth = Math.max(2, (props.wide ? height / 28 : height / 45) * props.strokeScale)
+  // En frases las letras son más pequeñas que el lienzo: trazo relativo al alto (como si fuera
+  // 4:3 a lo sumo, para que un lienzo alto no dé trazos más gruesos)
+  const base = props.wide ? Math.min(height, width * 0.75) / 28 : height / 45
+  ctx.lineWidth = Math.max(1.5, base * props.strokeScale)
   ctx.lineCap = 'round'
   ctx.lineJoin = 'round'
 }
@@ -166,13 +171,17 @@ onBeforeUnmount(() => resizeObserver?.disconnect())
 </script>
 
 <template>
-  <div class="flex w-full flex-col items-center gap-3">
+  <div :class="['flex w-full flex-col items-center gap-3', fill && 'min-h-0 flex-1']">
     <!-- Guía con CSS: cruz central (kanji) o línea horizontal (frases) -->
     <canvas
       ref="canvasRef"
       :class="[
         'w-full cursor-crosshair touch-none rounded-2xl bg-[#fffdf8] text-[#16234a] ring-1 ring-[#e3d9c6]',
-        wide ? 'line-guide aspect-[4/3] max-w-[720px] sm:aspect-[2/1]' : 'kanji-grid aspect-square max-w-[420px]',
+        wide && fill
+          ? 'line-guide min-h-56 max-w-[720px] flex-1'
+          : wide
+            ? 'line-guide aspect-[4/3] max-w-[720px] sm:aspect-[2/1]'
+            : 'kanji-grid aspect-square max-w-[420px]',
       ]"
       @pointerdown="onPointerDown"
       @pointermove="onPointerMove"

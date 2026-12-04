@@ -100,4 +100,20 @@ app.post('/furigana', async (c) => {
   }
 })
 
+/**
+ * Furigana de un texto (sin imagen): POST /api/lens/reading { text } → { ruby: [{ start, end, reading }] }
+ * Lo usa "Escribir texto" para poner la lectura sobre los kanji del texto reconocido.
+ */
+app.post('/reading', async (c) => {
+  try {
+    const { text } = await c.req.json()
+    const source = typeof text === 'string' ? text.trim().slice(0, 200) : ''
+    if (!source) return c.json({ error: 'missing-text' }, 400)
+    return c.json({ ruby: await furiganaFor(source) })
+  } catch (error) {
+    console.error('Error en lens/reading:', error)
+    return c.json({ error: 'server' }, 500)
+  }
+})
+
 export default app

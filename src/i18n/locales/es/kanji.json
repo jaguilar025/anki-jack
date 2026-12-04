@@ -79,9 +79,6 @@
     "noResult": "No se reconoció ningún texto. Intenta escribir más claro.",
     "recognizeError": "No se pudo reconocer el dibujo. Revisa tu conexión e inténtalo de nuevo.",
     "translateError": "No se pudo traducir el texto.",
-    "stroke": "Grosor",
-    "thin": "Fino",
-    "medium": "Medio",
-    "thick": "Grueso"
+    "stroke": "Grosor"
   }
 }

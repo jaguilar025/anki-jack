@@ -79,9 +79,6 @@
     "noResult": "No text was recognized. Try writing more clearly.",
     "recognizeError": "Couldn't recognize the drawing. Check your connection and try again.",
     "translateError": "Couldn't translate the text.",
-    "stroke": "Stroke",
-    "thin": "Thin",
-    "medium": "Medium",
-    "thick": "Thick"
+    "stroke": "Stroke"
   }
 }
