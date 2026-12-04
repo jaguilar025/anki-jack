@@ -79,9 +79,6 @@
     "noResult": "没有识别到文字。请尝试写得更清楚一些。",
     "recognizeError": "无法识别该绘图。请检查网络连接后重试。",
     "translateError": "无法翻译该文本。",
-    "stroke": "笔画",
-    "thin": "细",
-    "medium": "中",
-    "thick": "粗"
+    "stroke": "笔画"
   }
 }
