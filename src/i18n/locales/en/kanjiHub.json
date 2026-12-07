@@ -1,7 +1,6 @@
 {
   "title": "Kanji",
   "subtitle": "Draw, handwrite and practise calligraphy",
-  "bubble": "Pick how you want to write today.",
   "toolsLabel": "Kanji tools",
   "tools": {
     "draw": {

@@ -1,0 +1,38 @@
+{
+  "hub": {
+    "title": "Conversar",
+    "subtitle": "Con una persona real o con tu compañera",
+    "toolsLabel": "Formas de conversar",
+    "interpret": {
+      "name": "Intérprete en vivo",
+      "description": "Habla con una persona real: lo que dices se traduce al instante mientras hablas.",
+      "cta": "Empezar a interpretar"
+    },
+    "ai": {
+      "name": "Charla con {name}",
+      "description": "Practica japonés hablando con tu compañera.",
+      "cta": "Empezar a charlar"
+    }
+  },
+  "interpret": {
+    "title": "Intérprete en vivo",
+    "langs": "Idiomas",
+    "from": "Hablo",
+    "to": "Traducir a",
+    "empty": "Elige los idiomas y pulsa Escuchar. Para que conteste la otra persona, pulsa Turno.",
+    "start": "Escuchar",
+    "stop": "Detener",
+    "swap": "Cambiar de turno (invierte los idiomas)",
+    "swapShort": "Turno",
+    "clear": "Borrar conversación",
+    "errors": {
+      "missing-key": "Falta configurar SONIOX_API_KEY en el servidor.",
+      "mic-denied": "Sin permiso para usar el micrófono. Actívalo en los ajustes del navegador.",
+      "mic-unavailable": "No se encontró ningún micrófono.",
+      "network": "Se perdió la conexión. Revisa tu internet e inténtalo de nuevo.",
+      "soniox": "El servicio de traducción no respondió. Inténtalo de nuevo."
+    },
+    "soon": "Ya casi está: estamos afinando el intérprete en vivo para que traduzca rápido y sin errores.",
+    "back": "Volver a Conversar"
+  }
+}

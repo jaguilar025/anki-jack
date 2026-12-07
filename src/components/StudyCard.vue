@@ -3,6 +3,7 @@ import { ref, watch, nextTick, onMounted, onUnmounted } from 'vue'
 import { motion, AnimatePresence } from 'motion-v'
 import { Check, SkipForward } from '@lucide/vue'
 import CardPrompt from '@/components/study/CardPrompt.vue'
+import Furigana from '@/components/Furigana.vue'
 import { moveFocus, isNavFocused } from '@/lib/focusNav'
 import { useI18n } from 'vue-i18n'
 
@@ -196,10 +197,7 @@ function handleShowAnswer() {
             <Check class="size-6" :stroke-width="3" />
           </span>
           <p lang="ja" class="japanese-text text-xl font-bold">
-            {{ word.japanese_advance }}
-            <span v-if="word.japanese_advance !== word.japanese_basic" class="ml-1 text-muted-foreground">
-              ({{ word.japanese_basic }})
-            </span>
+            <Furigana :text="word.japanese_advance" :reading="word.japanese_basic" rt-class="text-[0.6em] font-normal text-muted-foreground" />
           </p>
           <p class="text-sm font-bold text-muted-foreground">{{ word.spanish ?? word.english }}</p>
         </motion.div>

@@ -312,7 +312,7 @@ const subtitleCollapsed = useLocalStorage('avatar-subtitle-collapsed', false)
 
 const goBack = () => {
   stopAllAudio()
-  router.push('/main')
+  router.push('/talk')
 }
 
 onUnmounted(() => {

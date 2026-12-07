@@ -13,7 +13,7 @@ const progress = useProgressStore()
 
 const tabs = computed(() => [
   { to: '/main', area: 'home', icon: House, label: t('shell.tabs.home') },
-  { to: '/avatar-chat', area: 'talk', icon: MessageCircleHeart, label: t('shell.tabs.talk') },
+  { to: '/talk', area: 'talk', icon: MessageCircleHeart, label: t('shell.tabs.talk') },
   { to: '/lens', area: 'lens', icon: Camera, label: t('shell.tabs.lens'), center: true },
   { to: '/kanji', area: 'kanji', icon: Brush, label: t('shell.tabs.kanji') },
   {

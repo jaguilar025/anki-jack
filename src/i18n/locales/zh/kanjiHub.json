@@ -1,7 +1,6 @@
 {
   "title": "汉字",
   "subtitle": "绘制、手写并练习书法",
-  "bubble": "选择你今天想怎么写。",
   "toolsLabel": "汉字工具",
   "tools": {
     "draw": {

@@ -5,7 +5,7 @@
 //  - Cada carpeta (y subcarpeta) es un nivel de navegación; su nombre se usa tal cual.
 //  - Cada archivo .json es una categoría (array de palabras); su nombre es el del
 //    archivo sin la extensión y con los guiones bajos cambiados por espacios.
-//    Ej.: "Kanjis ISI/Kanjis_ISI_5_&_6.json" -> nivel "Kanjis ISI" > "Kanjis ISI 5 & 6"
+//    Ej.: "ARES Kanjis/Kanjis_ARES_5_&_6.json" -> nivel "ARES Kanjis" > "Kanjis ARES 5 & 6"
 //
 // Exporta:
 //  - categories: mapa plano { [nombre]: Word[] } (lo que usan Study/Table por nombre)

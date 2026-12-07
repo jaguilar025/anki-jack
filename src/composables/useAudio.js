@@ -67,6 +67,8 @@ export function useAudio({ onAudio, cache = true } = {}) {
     audioUrls.clear()
 
     isVoiceVoxSpeaking.value = false
+    // También la voz del navegador (respaldo), si está hablando
+    if (typeof window !== 'undefined' && window.speechSynthesis?.speaking) window.speechSynthesis.cancel()
   }
 
   if (getCurrentInstance()) {
@@ -194,24 +196,54 @@ export function useAudio({ onAudio, cache = true } = {}) {
     return await playBytes(new Uint8Array(data), 'audio/mpeg', 'Error playing OpenAI audio')
   }
 
-  // Orden: VoiceVox → OpenAI TTS → voz del navegador
+  // Orden: VoiceVox → OpenAI TTS → voz del navegador.
+  // Resuelve cuando el audio empieza; devuelve el <audio> (o null si usó la voz del navegador).
   const playAudio = async (text, speaker) => {
     if (voiceVoxStatus.value || elevanLabsStatus.value) {
       try {
-        await playVoiceVoxAudio(text, speaker)
-        // await _playElevenLabsAudio(text, speaker)
-        return
+        return await playVoiceVoxAudio(text, speaker)
+        // return await _playElevenLabsAudio(text, speaker)
       } catch (e) {
         console.error('Error in playAudio (VoiceVox):', e)
       }
     }
     try {
-      await playOpenAIAudio(text)
+      return await playOpenAIAudio(text)
     } catch (e) {
       console.error('Error in playAudio (OpenAI TTS):', e)
       speak(text)
+      return null
     }
   }
 
-  return { playAudio, stopAllAudio, voiceVoxStatus, elevanLabsStatus, isSpeaking, veryfyVoiceVoxStatus, veryfyElevenLabsStatus }
+  /**
+   * Como playAudio, pero resuelve cuando el audio termina o se detiene (stopAllAudio).
+   * Sirve para reproducir varias palabras seguidas. `maxMs` evita quedarse colgado.
+   */
+  const playAudioAndWait = async (text, speaker, maxMs = 15000) => {
+    const audio = await playAudio(text, speaker)
+    const timeout = new Promise((r) => setTimeout(r, maxMs))
+    if (audio) {
+      if (audio.ended || audio.paused) return
+      const done = new Promise((resolve) => {
+        for (const ev of ['ended', 'pause', 'error']) audio.addEventListener(ev, resolve, { once: true })
+      })
+      return Promise.race([done, timeout])
+    }
+    // Voz del navegador: esperar a que empiece y termine de hablar
+    const synth = typeof window !== 'undefined' ? window.speechSynthesis : null
+    if (!synth) return
+    const finished = new Promise((resolve) => {
+      const started = Date.now()
+      const check = () => {
+        // Antes de empezar, speaking puede seguir en false un momento
+        if (!synth.speaking && !synth.pending && Date.now() - started > 300) return resolve()
+        setTimeout(check, 100)
+      }
+      check()
+    })
+    return Promise.race([finished, timeout])
+  }
+
+  return { playAudio, playAudioAndWait, stopAllAudio, voiceVoxStatus, elevanLabsStatus, isSpeaking, veryfyVoiceVoxStatus, veryfyElevenLabsStatus }
 }

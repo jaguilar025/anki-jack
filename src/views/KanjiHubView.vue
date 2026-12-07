@@ -4,15 +4,10 @@
 // Cada una se presenta con glifos reales: 明朝 para el estudio, Kouzan Gyosho para el 行書.
 import { useI18n } from 'vue-i18n'
 import { ChevronRight, PenLine } from '@lucide/vue'
-import CompanionBubble from '@/components/shell/CompanionBubble.vue'
 import HubHeader from '@/components/shell/HubHeader.vue'
-import { useCompanion } from '@/composables/useCompanion'
 import { GYOSHO_FONT_STACK } from '@/data/gyosho'
 
 const { t } = useI18n()
-
-/** Nombre de la compañera (el del cuerpo 3D elegido) */
-const companionName = useCompanion().name
 
 // Papel con cruz guía, como el lienzo de dibujo
 const paper = 'bg-[#fffdf8] text-[#16234a] ring-1 ring-[#e3d9c6]'
@@ -22,9 +17,7 @@ const paper = 'bg-[#fffdf8] text-[#16234a] ring-1 ring-[#e3d9c6]'
   <main class="bg-sky-world min-h-dvh pb-nav">
     <HubHeader ja="漢字" :label="t('kanjiHub.title')" :subtitle="t('kanjiHub.subtitle')" />
 
-    <nav :aria-label="t('kanjiHub.toolsLabel')" class="mx-auto flex max-w-xl flex-col gap-3 px-3">
-      <CompanionBubble ja="今日[きょう]はどれを書[か]く？" :sub="t('kanjiHub.bubble')" :name="companionName" tail="none" class="mt-4" />
-
+    <nav :aria-label="t('kanjiHub.toolsLabel')" class="mx-auto mt-4 flex max-w-xl flex-col gap-3 px-3">
       <!-- 書く: la herramienta principal -->
       <RouterLink
         to="/draw-kanji"

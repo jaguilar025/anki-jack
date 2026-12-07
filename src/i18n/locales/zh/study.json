@@ -62,6 +62,8 @@
     "kana": "假名",
     "translation": "译文",
     "listen": "收听 {word}",
+    "playAll": "全部播放",
+    "stopAll": "停止",
     "count": "{n} 个单词 | {n} 个单词",
     "study": "学习此列表",
     "japanese": "日语",

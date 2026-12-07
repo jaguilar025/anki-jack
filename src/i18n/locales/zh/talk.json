@@ -1,0 +1,38 @@
+{
+  "hub": {
+    "title": "对话",
+    "subtitle": "与真人或你的伙伴交谈",
+    "toolsLabel": "对话方式",
+    "interpret": {
+      "name": "实时口译",
+      "description": "与真人交谈：边说边即时翻译。",
+      "cta": "开始口译"
+    },
+    "ai": {
+      "name": "和{name}聊天",
+      "description": "与伙伴对话，练习日语。",
+      "cta": "开始聊天"
+    }
+  },
+  "interpret": {
+    "title": "实时口译",
+    "langs": "语言",
+    "from": "我说",
+    "to": "翻译成",
+    "empty": "选择语言后点击「聆听」。轮到对方说话时，点击「轮换」。",
+    "start": "聆听",
+    "stop": "停止",
+    "swap": "轮换（交换语言）",
+    "swapShort": "轮换",
+    "clear": "清除对话",
+    "errors": {
+      "missing-key": "服务器未配置 SONIOX_API_KEY。",
+      "mic-denied": "没有麦克风权限。请在浏览器设置中允许。",
+      "mic-unavailable": "未找到麦克风。",
+      "network": "连接已断开。请检查网络后重试。",
+      "soniox": "翻译服务没有响应。请重试。"
+    },
+    "soon": "快好了：我们正在调整实时口译，让翻译又快又准。",
+    "back": "返回对话"
+  }
+}

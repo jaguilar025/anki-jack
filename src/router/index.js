@@ -16,8 +16,12 @@ const router = createRouter({
     { path: '/words', name: 'words', component: () => import('@/views/WordsView.vue'), meta: { nav: true, area: 'words' } },
     { path: '/kanji', name: 'kanji', component: () => import('@/views/KanjiHubView.vue'), meta: { nav: true, area: 'kanji' } },
     { path: '/study', name: 'study', component: () => import('@/views/StudyView.vue') },
+    // Duelo multijugador: por ahora solo la pantalla de "Próximamente"
+    { path: '/battle', name: 'battle', component: () => import('@/views/BattleView.vue'), meta: { area: 'words' } },
     // La sección de conversación ahora es el chat con avatar 3D
-    { path: '/conversation', redirect: '/avatar-chat' },
+    { path: '/talk', name: 'talk', component: () => import('@/views/TalkHubView.vue'), meta: { nav: true, area: 'talk' } },
+    { path: '/interpret', name: 'interpret', component: () => import('@/views/InterpretView.vue'), meta: { area: 'talk' } },
+    { path: '/conversation', redirect: '/talk' },
     { path: '/avatar-chat', name: 'avatar-chat', component: () => import('@/views/AvatarChatView.vue'), meta: { area: 'talk' } },
     // Chat anterior (solo texto), se mantiene mientras se termina la migración
     { path: '/conversation/classic', name: 'conversation-classic', component: () => import('@/views/ConversationView.vue') },

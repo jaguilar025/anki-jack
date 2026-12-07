@@ -1,7 +1,6 @@
 {
   "title": "漢字",
   "subtitle": "書く・手書き入力・行書の練習",
-  "bubble": "下から選んでね。",
   "toolsLabel": "漢字のツール",
   "tools": {
     "draw": {

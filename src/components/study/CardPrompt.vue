@@ -1,6 +1,6 @@
 <script setup>
 // Lo que pregunta la tarjeta: audio, japonés (kanji y/o kana; con los dos, el kanji lleva su
-// furigana encima con <ruby>, que se puede ocultar) y traducción, según `config.show`. Compartido por el modo de escribir y el
+// furigana sobre cada kanji con <ruby>, que se puede ocultar) y traducción, según `config.show`. Compartido por el modo de escribir y el
 // de elegir. Ctrl solo (pulsado y soltado sin otra tecla) reproduce el audio.
 //  - props: word, config ({ show, autoPlay }), character ({ value }), paused
 //  - expone: playAudio()
@@ -8,6 +8,7 @@ import { ref, watch, onMounted, onUnmounted } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { Volume2 } from '@lucide/vue'
 import { useAudio, waitForVoice } from '@/composables/useAudio'
+import Furigana from '@/components/Furigana.vue'
 
 const props = defineProps({
   word: { type: Object, required: true },
@@ -24,7 +25,7 @@ const showRuby = ref(false)
 const has = (key) => props.config.show.includes(key)
 // Palabras solo en kana (メンバー): la lectura es la misma, no hay nada que poner encima
 const kanaOnly = () => props.word.japanese_basic === props.word.japanese_advance
-// Kanji y furigana: ruby de palabra entera (la lectura sobre el kanji) con su interruptor
+// Kanji y furigana: lectura sobre cada kanji (<ruby>) con su interruptor
 const withRuby = () => has('kanji') && has('furigana') && !kanaOnly()
 const japaneseText = () => (has('kanji') ? props.word.japanese_advance : props.word.japanese_basic)
 
@@ -91,13 +92,13 @@ defineExpose({ playAudio: handlePlayAudio })
 
     <template v-if="has('kanji') || has('furigana')">
       <p lang="ja" class="japanese-text text-[2.75rem] leading-tight font-medium text-balance break-keep">
-        <ruby v-if="withRuby()" class="[ruby-position:over]">{{ word.japanese_advance }}<rp>(</rp><rt
-            :class="[
-              'text-[0.4em] leading-none font-normal text-muted-foreground transition-opacity duration-200',
-              showRuby ? '' : 'opacity-0',
-            ]"
-            :aria-hidden="showRuby ? undefined : 'true'"
-          >{{ word.japanese_basic }}</rt><rp>)</rp></ruby>
+        <Furigana
+          v-if="withRuby()"
+          :text="word.japanese_advance"
+          :reading="word.japanese_basic"
+          :hide-reading="!showRuby"
+          rt-class="text-[0.4em] font-normal text-muted-foreground"
+        />
         <template v-else>{{ japaneseText() }}</template>
       </p>
       <button

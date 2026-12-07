@@ -1,7 +1,6 @@
 {
   "title": "Kanji",
   "subtitle": "Dibuja, escribe y practica caligrafía",
-  "bubble": "Elige cómo quieres escribir hoy.",
   "toolsLabel": "Herramientas de kanji",
   "tools": {
     "draw": {

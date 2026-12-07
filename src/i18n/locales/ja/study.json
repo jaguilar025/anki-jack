@@ -62,6 +62,8 @@
     "kana": "かな",
     "translation": "訳",
     "listen": "{word} を聞く",
+    "playAll": "すべて再生",
+    "stopAll": "停止",
     "count": "{n}語",
     "study": "このリストを学習",
     "japanese": "日本語",
