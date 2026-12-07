@@ -1,11 +1,12 @@
 <script setup>
 // Tabla de una lista ("Ver lista"): todas sus palabras con audio, japonés y traducción.
 // Kanji y kana van en una sola columna: la lectura en kana encima del kanji, alineadas a la izquierda.
-import { computed, ref, watch } from 'vue'
+import { computed, ref, watch, onUnmounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { motion } from 'motion-v'
-import { Volume2, Play } from '@lucide/vue'
+import { Volume2, Play, Square, ListMusic } from '@lucide/vue'
 import AppHeader from '@/components/shell/AppHeader.vue'
+import Furigana from '@/components/Furigana.vue'
 import { useCategoriesStore } from '@/stores/categories'
 import { useVoiceStore } from '@/stores/voice'
 import { usePracticeStore } from '@/stores/practice'
@@ -84,10 +85,49 @@ const voiceStore = useVoiceStore()
 const speaker = computed(
   () => (voiceStore.character?.id_style_default ?? Characters[0].styles[0].id).toString(),
 )
-const { playAudio, stopAllAudio, isSpeaking } = useAudio()
+const { playAudio, playAudioAndWait, stopAllAudio, isSpeaking } = useAudio()
 const playingIndex = ref(null)
 
+// --- Reproducir todas: lee cada palabra en orden. De paso deja los audios guardados en el
+// navegador, así luego el juego los carga al instante. Se detiene con el mismo botón.
+const playingAll = ref(false)
+let playAllRun = 0 // cada ejecución tiene su número; si cambia, la anterior se detiene
+const PAUSE_BETWEEN_MS = 400
+
+async function playAll() {
+  const run = ++playAllRun
+  playingAll.value = true
+  const list = words.value
+  for (let i = 0; i < list.length; i++) {
+    if (run !== playAllRun) return
+    playingIndex.value = i
+    document.querySelector(`[data-row="${i}"]`)?.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
+    try {
+      await playAudioAndWait(list[i].japanese_basic, speaker.value)
+    } catch (error) {
+      console.error('Error al reproducir la palabra:', error)
+    }
+    if (run !== playAllRun) return
+    await new Promise((r) => setTimeout(r, PAUSE_BETWEEN_MS))
+  }
+  if (run === playAllRun) stopPlayAll()
+}
+
+function stopPlayAll() {
+  playAllRun++
+  playingAll.value = false
+  playingIndex.value = null
+  stopAllAudio()
+}
+
+const togglePlayAll = () => (playingAll.value ? stopPlayAll() : playAll())
+
+// Se detiene si se oculta la columna de audio, cambia la lista o se sale de la vista
+watch([() => columns.value.audio, categoryParam], () => playingAll.value && stopPlayAll())
+onUnmounted(() => playAllRun++)
+
 async function playWord(word, index) {
+  if (playingAll.value) stopPlayAll()
   playingIndex.value = index
   try {
     await playAudio(word.japanese_basic, speaker.value)
@@ -99,7 +139,7 @@ async function playWord(word, index) {
 const canStudy = computed(() => practice.selectedShow.length > 0)
 function study() {
   if (!categoryParam.value || !canStudy.value) return
-  stopAllAudio()
+  stopPlayAll()
   practice.lastCategory = categoryParam.value
   router.push(practice.studyRoute(categoryParam.value))
 }
@@ -157,13 +197,35 @@ function study() {
         <table class="w-full border-collapse text-left">
           <thead>
             <tr class="border-b border-border text-xs font-extrabold text-muted-foreground">
-              <th v-if="columns.audio" scope="col" class="w-12 py-2.5 pl-2"><span class="sr-only">{{ t('study.table.audio') }}</span></th>
+              <th v-if="columns.audio" scope="col" class="w-12 py-0.5 pl-1">
+                <!-- Reproducir todas / detener -->
+                <button
+                  type="button"
+                  :class="[
+                    'grid size-11 place-items-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-ring',
+                    playingAll ? 'bg-primary text-primary-foreground' : 'text-primary hover:bg-primary/10',
+                  ]"
+                  :aria-label="playingAll ? t('study.table.stopAll') : t('study.table.playAll')"
+                  :title="playingAll ? t('study.table.stopAll') : t('study.table.playAll')"
+                  :aria-pressed="playingAll"
+                  :disabled="!words.length"
+                  @click="togglePlayAll"
+                >
+                  <Square v-if="playingAll" class="size-4" fill="currentColor" :stroke-width="0" aria-hidden="true" />
+                  <ListMusic v-else class="size-5" :stroke-width="2.25" aria-hidden="true" />
+                </button>
+              </th>
               <th v-if="showJapanese" scope="col" class="px-3 py-2.5 whitespace-nowrap">{{ japaneseHeader }}</th>
               <th v-if="columns.english" scope="col" class="w-full px-3 py-2.5">{{ translationHeader }}</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-border/70">
-            <tr v-for="(word, i) in words" :key="`${word.japanese_basic}-${i}`" class="hover:bg-primary/5">
+            <tr
+              v-for="(word, i) in words"
+              :key="`${word.japanese_basic}-${i}`"
+              :data-row="i"
+              :class="playingAll && playingIndex === i ? 'bg-primary/10' : 'hover:bg-primary/5'"
+            >
               <td v-if="columns.audio" class="py-0.5 pl-1">
                 <button
                   type="button"
@@ -181,10 +243,13 @@ function study() {
                    lectura encima comparten familia y tinta; la lectura solo baja de tamaño y de tono.
                    Sin kana encima, se deja el mismo hueco arriba para que las filas no salten -->
               <td v-if="showJapanese" lang="ja" class="japanese-text px-3 py-1.5 whitespace-nowrap text-foreground">
-                <!-- Lectura encima del kanji, ambos alineados a la izquierda (un <ruby> la centraría) -->
-                <span v-if="columns.kanji && columns.furigana && !kanaOnly(word)" class="flex flex-col items-start">
-                  <span class="text-xs leading-none text-foreground/70 dark:font-semibold">{{ word.japanese_basic }}</span>
-                  <span class="text-xl leading-snug">{{ word.japanese_advance }}</span>
+                <!-- Lectura sobre cada kanji (<ruby>); el okurigana queda sin lectura -->
+                <span v-if="columns.kanji && columns.furigana && !kanaOnly(word)" class="block text-xl leading-snug">
+                  <Furigana
+                    :text="word.japanese_advance"
+                    :reading="word.japanese_basic"
+                    rt-class="text-xs text-foreground/70 dark:font-semibold"
+                  />
                 </span>
                 <span v-else class="block text-xl leading-snug" :class="columns.kanji && columns.furigana && 'pt-3'">{{ columns.kanji ? word.japanese_advance : word.japanese_basic }}</span>
               </td>

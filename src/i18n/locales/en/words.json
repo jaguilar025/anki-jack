@@ -63,8 +63,8 @@
   "chapter": {
     "jlrc": "First steps · JLRC",
     "jlrcN4": "Level N4 · JLRC",
-    "isiVocab": "Vocabulary · ISI course",
-    "isiKanji": "Kanji · ISI course",
+    "aresVocab": "Vocabulary · ARES course",
+    "aresKanji": "Kanji · ARES course",
     "topics": "General topics",
     "sakura": "Sakura",
     "ume": "Ume"
@@ -82,5 +82,12 @@
     "spanish": "Spanish",
     "english": "English",
     "translation": "Translation"
+  },
+  "battle": {
+    "entry": "Duel",
+    "entryHint": "Compete against a friend",
+    "title": "Duel",
+    "body": "Soon you will be able to create a room, share the link and compete against a friend by answering words: every correct answer scores points and takes health from your rival.",
+    "back": "Back to Words"
   }
 }

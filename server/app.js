@@ -8,6 +8,7 @@ import kanjiInfo from './routes/kanji-info.js'
 import lens from './routes/lens.js'
 import openaiTts from './routes/openai-tts.js'
 import processKanji from './routes/process-kanji.js'
+import soniox from './routes/soniox.js'
 import translate from './routes/translate.js'
 import tts from './routes/tts.js'
 import ttsVersion from './routes/tts-version.js'
@@ -27,6 +28,7 @@ api.route('/kanji-info', kanjiInfo)
 api.route('/lens', lens)
 api.route('/openai-tts', openaiTts)
 api.route('/process-kanji', processKanji)
+api.route('/soniox', soniox)
 api.route('/translate', translate)
 api.route('/tts', tts)
 api.route('/tts_version', ttsVersion)

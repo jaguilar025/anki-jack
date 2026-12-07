@@ -20,8 +20,8 @@ export function translationLang(words) {
 const FOLDERS = {
   'JLRC': { ja: '入門', key: 'words.chapter.jlrc' },
   'JLRC N4': { ja: 'N4', key: 'words.chapter.jlrcN4' },
-  'ISI Vocab': { ja: '語彙', key: 'words.chapter.isiVocab' },
-  'ISI Kanjis': { ja: '漢字', key: 'words.chapter.isiKanji' },
+  'ARES Vocab': { ja: '語彙', key: 'words.chapter.aresVocab' },
+  'ARES Kanjis': { ja: '漢字', key: 'words.chapter.aresKanji' },
   'Temas generales': { ja: 'テーマ', key: 'words.chapter.topics' },
   'Sakura': { ja: 'さくら', key: 'words.chapter.sakura' },
   'Ume': { ja: 'うめ', key: 'words.chapter.ume' },
@@ -42,8 +42,8 @@ const TOPICS = {
   'verbs': 'words.topic.verbs',
 }
 
-// "JLRC 2 - General Vocabulary", "ISI VOCAB 15", "Kanjis ISI 1 & 2", "JLRC N4 UME 5", "JLRC VERBS"
-const STAGE_RE = /^(?:JLRC(?:\s+N\d)?(?:\s+(?:UME|SAKURA))?|ISI\s+VOCAB|Kanjis\s+ISI)\s+(\d+(?:\s*&\s*\d+)?)?\s*(?:-\s*)?(.*)$/i
+// "JLRC 2 - General Vocabulary", "ARES VOCAB 15", "Kanjis ARES 1 & 2", "JLRC N4 UME 5", "JLRC VERBS"
+const STAGE_RE = /^(?:JLRC(?:\s+N\d)?(?:\s+(?:UME|SAKURA))?|ARES\s+VOCAB|Kanjis\s+ARES)\s+(\d+(?:\s*&\s*\d+)?)?\s*(?:-\s*)?(.*)$/i
 
 /**
  * Cómo se pinta una lista: número de nivel (o null) y título. `t` traduce las claves.

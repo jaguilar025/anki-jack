@@ -63,8 +63,8 @@
   "chapter": {
     "jlrc": "入门 · JLRC",
     "jlrcN4": "N4 级 · JLRC",
-    "isiVocab": "词汇 · ISI 课程",
-    "isiKanji": "汉字 · ISI 课程",
+    "aresVocab": "词汇 · ARES 课程",
+    "aresKanji": "汉字 · ARES 课程",
     "topics": "通用主题",
     "sakura": "樱",
     "ume": "梅"
@@ -82,5 +82,12 @@
     "spanish": "西班牙语",
     "english": "英语",
     "translation": "译文"
+  },
+  "battle": {
+    "entry": "对战",
+    "entryHint": "和朋友一较高下",
+    "title": "对战",
+    "body": "很快你就可以创建房间、分享链接，并通过回答单词与朋友对战：每答对一次都会得分，并削减对手的体力。",
+    "back": "返回单词"
   }
 }

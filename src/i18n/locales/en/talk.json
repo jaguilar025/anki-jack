@@ -1,0 +1,38 @@
+{
+  "hub": {
+    "title": "Talk",
+    "subtitle": "With a real person or with your companion",
+    "toolsLabel": "Ways to talk",
+    "interpret": {
+      "name": "Live interpreter",
+      "description": "Talk with a real person: what you say is translated instantly as you speak.",
+      "cta": "Start interpreting"
+    },
+    "ai": {
+      "name": "Chat with {name}",
+      "description": "Practice Japanese by talking with your companion.",
+      "cta": "Start chatting"
+    }
+  },
+  "interpret": {
+    "title": "Live interpreter",
+    "langs": "Languages",
+    "from": "I speak",
+    "to": "Translate to",
+    "empty": "Pick the languages and tap Listen. To let the other person reply, tap Turn.",
+    "start": "Listen",
+    "stop": "Stop",
+    "swap": "Switch turn (swaps the languages)",
+    "swapShort": "Turn",
+    "clear": "Clear conversation",
+    "errors": {
+      "missing-key": "SONIOX_API_KEY is not configured on the server.",
+      "mic-denied": "No permission to use the microphone. Allow it in your browser settings.",
+      "mic-unavailable": "No microphone found.",
+      "network": "Connection lost. Check your internet and try again.",
+      "soniox": "The translation service didn't respond. Try again."
+    },
+    "soon": "Almost there: we are fine-tuning the live interpreter so it translates fast and accurately.",
+    "back": "Back to Talk"
+  }
+}

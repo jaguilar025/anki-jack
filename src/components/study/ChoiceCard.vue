@@ -11,6 +11,7 @@ import { motion, AnimatePresence } from 'motion-v'
 import { Check, X, SkipForward, ArrowRight } from '@lucide/vue'
 import { useI18n } from 'vue-i18n'
 import CardPrompt from '@/components/study/CardPrompt.vue'
+import Furigana from '@/components/Furigana.vue'
 import { moveFocus, isNavFocused } from '@/lib/focusNav'
 
 const props = defineProps({
@@ -151,9 +152,9 @@ onUnmounted(() => {
             :lang="optionsJa ? 'ja' : undefined"
             :class="['leading-snug font-extrabold text-balance break-words', optionsJa ? 'text-xl' : 'text-[0.9375rem]']"
           >
-            {{ opt.label }}
+            <Furigana v-if="opt.sub" :text="opt.label" :reading="opt.sub" rt-class="text-[0.55em] font-bold opacity-80" />
+            <template v-else>{{ opt.label }}</template>
           </span>
-          <span v-if="opt.sub" lang="ja" class="text-xs font-bold opacity-80">{{ opt.sub }}</span>
           <span
             v-if="optionState(i) === 'right' || optionState(i) === 'wrong'"
             class="absolute -top-2 -right-1.5 grid size-7 place-items-center rounded-full bg-white shadow-md"
@@ -166,7 +167,7 @@ onUnmounted(() => {
       </li>
     </ul>
 
-    <!-- Resultado de la tarjeta y "Siguiente" -->
+    <!-- Resultado de la tarjeta y "Siguiente" (el hueco se reserva para que nada salte) -->
     <div class="min-h-[3.25rem]" aria-live="polite">
       <AnimatePresence>
         <motion.div
@@ -185,7 +186,9 @@ onUnmounted(() => {
               </template>
             </i18n-t>
           </p>
+          <!-- Tras un acierto se avanza sola: el botón solo hace falta tras un fallo o si se acaba el tiempo -->
           <button
+            v-if="!pickedRight"
             ref="nextRef"
             type="button"
             data-nav

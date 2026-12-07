@@ -63,8 +63,8 @@
   "chapter": {
     "jlrc": "はじめの一歩 · JLRC",
     "jlrcN4": "N4レベル · JLRC",
-    "isiVocab": "語彙 · ISIコース",
-    "isiKanji": "漢字 · ISIコース",
+    "aresVocab": "語彙 · ARESコース",
+    "aresKanji": "漢字 · ARESコース",
     "topics": "いろいろなテーマ",
     "sakura": "さくら",
     "ume": "うめ"
@@ -82,5 +82,12 @@
     "spanish": "スペイン語",
     "english": "英語",
     "translation": "訳"
+  },
+  "battle": {
+    "entry": "対戦",
+    "entryHint": "友だちと勝負しよう",
+    "title": "対戦",
+    "body": "もうすぐ、ルームを作ってリンクを共有し、友だちと単語で勝負できるようになります。正解するたびにポイントが入り、相手の体力が減ります。",
+    "back": "単語に戻る"
   }
 }

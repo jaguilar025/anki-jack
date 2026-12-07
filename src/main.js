@@ -16,6 +16,10 @@ import { createPinia } from 'pinia'
 import App from './App.vue'
 import router from './router'
 import { i18n } from './i18n'
+import { runMigrations } from './lib/migrations'
+
+// Antes de crear las stores: adapta datos guardados con formatos o nombres antiguos
+runMigrations()
 
 const app = createApp(App)
 

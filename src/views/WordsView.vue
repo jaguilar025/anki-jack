@@ -6,7 +6,7 @@
 import { ref, computed } from 'vue'
 import { useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
-import { Play, SlidersHorizontal, List, RotateCcw } from '@lucide/vue'
+import { Play, SlidersHorizontal, List, RotateCcw, Swords, ChevronRight } from '@lucide/vue'
 import HubHeader from '@/components/shell/HubHeader.vue'
 import CategoryWheel from '@/components/CategoryWheel.vue'
 import PracticeSheet from '@/components/words/PracticeSheet.vue'
@@ -106,6 +106,27 @@ function viewList() {
 
     <div class="mx-auto flex max-w-md flex-col gap-3 px-3 pb-[calc(10rem+env(safe-area-inset-bottom))]">
       <CategoryWheel :model-value="selected" :tree="categories.categoryTree" @update:model-value="onSelect" />
+
+      <!-- 対戦: duelo multijugador (por ahora lleva a "Próximamente") -->
+      <RouterLink
+        to="/battle"
+        class="panel flex min-h-14 items-center gap-3 px-3.5 py-2.5 outline-none active:translate-y-px focus-visible:ring-2 focus-visible:ring-ring"
+      >
+        <span class="grid size-10 shrink-0 place-items-center rounded-full bg-primary/12 text-primary">
+          <Swords class="size-5" :stroke-width="2.5" aria-hidden="true" />
+        </span>
+        <span class="flex min-w-0 flex-1 flex-col leading-tight">
+          <span class="flex items-baseline gap-2">
+            <span lang="ja" class="text-base font-extrabold">対戦</span>
+            <span class="truncate text-sm font-extrabold">{{ t('words.battle.entry') }}</span>
+          </span>
+          <span class="truncate text-xs font-bold text-muted-foreground">{{ t('words.battle.entryHint') }}</span>
+        </span>
+        <span class="shrink-0 rounded-full bg-primary/12 px-2.5 py-1 text-[0.6875rem] font-extrabold text-primary">
+          {{ t('common.soon') }}
+        </span>
+        <ChevronRight class="size-5 shrink-0 text-muted-foreground" :stroke-width="2.5" aria-hidden="true" />
+      </RouterLink>
     </div>
 
     <template v-if="cta">

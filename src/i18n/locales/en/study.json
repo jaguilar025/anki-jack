@@ -62,6 +62,8 @@
     "kana": "Kana",
     "translation": "Translation",
     "listen": "Listen to {word}",
+    "playAll": "Play all",
+    "stopAll": "Stop",
     "count": "{n} word | {n} words",
     "study": "Study this list",
     "japanese": "Japanese",
