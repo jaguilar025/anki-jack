@@ -12,7 +12,7 @@ import { Check, ChevronLeft, ChevronRight, Loader2, X } from '@lucide/vue'
 import { Switch } from '@/components/ui/switch'
 import AppHeader from '@/components/shell/AppHeader.vue'
 import DrawingCanvas from '@/components/DrawingCanvas.vue'
-import StrokeOrder from '@/components/kanji/StrokeOrder.vue'
+import GyoshoStrokeOrder from '@/components/kanji/GyoshoStrokeOrder.vue'
 import { GYOSHO_FONT, GYOSHO_FONT_STACK, GYOSHO_UNITS } from '@/data/gyosho'
 import { recognizeKanji } from '@/lib/handwriting'
 import { traceScore } from '@/lib/traceScore'
@@ -203,13 +203,14 @@ const scoreColor = (s) =>
           <p v-else-if="result?.error" role="alert" class="panel p-4 text-sm font-bold text-destructive">{{ t('gyosho.error') }}</p>
 
           <section class="panel flex flex-col items-center gap-1 p-3">
-            <StrokeOrder :kanji="kanji" />
-            <p class="max-w-64 text-center text-xs text-muted-foreground">
-              <i18n-t keypath="gyosho.strokeNote" scope="global">
-                <template #kaisho><span lang="ja">楷書</span></template>
-                <template #gyosho><span lang="ja">行書</span></template>
-              </i18n-t>
-            </p>
+            <GyoshoStrokeOrder v-slot="{ source }" :kanji="kanji">
+              <p class="max-w-64 text-center text-xs text-muted-foreground">
+                <i18n-t :keypath="source === 'gyosho' ? 'gyosho.strokeNoteGyosho' : 'gyosho.strokeNote'" scope="global">
+                  <template #kaisho><span lang="ja">楷書</span></template>
+                  <template #gyosho><span lang="ja">行書</span></template>
+                </i18n-t>
+              </p>
+            </GyoshoStrokeOrder>
           </section>
         </div>
       </div>

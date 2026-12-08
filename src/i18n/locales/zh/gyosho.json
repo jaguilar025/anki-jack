@@ -15,5 +15,6 @@
   "coverage": "覆盖率",
   "precision": "精确度",
   "traceNote": "不显示背景模型时，描摹结果会与模型应在的位置进行比较。",
-  "error": "无法验证。请检查网络连接后重试。"
+  "error": "无法验证。请检查网络连接后重试。",
+  "strokeNoteGyosho": "{gyosho}的笔顺：随着笔势，笔画相连。"
 }
