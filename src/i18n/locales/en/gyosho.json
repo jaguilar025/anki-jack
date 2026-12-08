@@ -15,5 +15,6 @@
   "coverage": "Coverage",
   "precision": "Precision",
   "traceNote": "Without the background model, tracing is compared with where the model would be.",
-  "error": "Couldn't validate. Check your connection and try again."
+  "error": "Couldn't validate. Check your connection and try again.",
+  "strokeNoteGyosho": "Stroke order in {gyosho}: strokes join as the brush flows."
 }

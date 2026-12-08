@@ -15,5 +15,6 @@
   "coverage": "Cobertura",
   "precision": "Precisión",
   "traceNote": "Sin el modelo de fondo, el calcado compara con dónde estaría el modelo.",
-  "error": "No se pudo validar. Revisa tu conexión e inténtalo de nuevo."
+  "error": "No se pudo validar. Revisa tu conexión e inténtalo de nuevo.",
+  "strokeNoteGyosho": "Orden de trazos en {gyosho}: los trazos se unen como con el pincel."
 }
