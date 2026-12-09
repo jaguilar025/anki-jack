@@ -40,6 +40,11 @@ const short = (code) => LANGS.find((l) => l.code === code)?.short ?? code.toUppe
 
 const langs = useLocalStorage('interpret-langs', { from: 'es', to: 'ja' }, { mergeDefaults: true })
 
+// Dual: una mitad por persona. "Hablo" (de Ajustes) siempre abajo y "Traducir a" arriba; cambiar de
+// turno no las mueve (solo cambia quién habla)
+const dual = useLocalStorage('interpret-dual', false)
+const halves = useLocalStorage('interpret-halves', { bottom: langs.value.from, top: langs.value.to }, { mergeDefaults: true })
+
 /** Pausa (ms) tras la que Soniox da por terminada una frase: más larga, frases más completas */
 const PAUSES = [1000, 2000, 3000]
 const pauseMs = useLocalStorage('interpret-pause', 1000)
@@ -50,13 +55,25 @@ watch(pauseMs, () => {
 })
 
 // Mismo idioma en los dos lados: se intercambian
+/**
+ * Par elegido en Ajustes. En Dual es fijo aunque se cambie de turno: "Hablo" es la mitad de abajo
+ * y "Traducir a" la de arriba; fuera de Dual es la dirección actual.
+ */
+const chosen = computed(() => (dual.value ? { from: halves.value.bottom, to: halves.value.top } : langs.value))
+
+/** Aplica un par elegido en Ajustes: quien habla es "Hablo" (en Dual, la mitad de abajo) */
+function choose(pair) {
+  halves.value = { bottom: pair.from, top: pair.to }
+  langs.value = pair
+}
+// Mismo idioma en los dos lados: se intercambian
 function setFrom(code) {
-  if (code === langs.value.to) langs.value = { from: code, to: langs.value.from }
-  else langs.value = { ...langs.value, from: code }
+  const { from, to } = chosen.value
+  choose(code === to ? { from: code, to: from } : { from: code, to })
 }
 function setTo(code) {
-  if (code === langs.value.from) langs.value = { from: langs.value.to, to: code }
-  else langs.value = { ...langs.value, to: code }
+  const { from, to } = chosen.value
+  choose(code === from ? { from: to, to: code } : { from, to: code })
 }
 
 const active = computed(() => status.value !== 'idle')
@@ -135,25 +152,13 @@ function setHorizontal(on) {
   else leaveLandscape()
 }
 
-// Dual: una mitad por persona. Cada mitad conserva su idioma aunque se cambie de turno
-// (solo se reasignan si en Ajustes se elige otro par)
-const dual = useLocalStorage('interpret-dual', false)
-const duo = useLocalStorage('interpret-duo', { top: langs.value.from, bottom: langs.value.to }, { mergeDefaults: true })
-watch(
-  () => [langs.value.from, langs.value.to],
-  ([from, to]) => {
-    const pair = [duo.value.top, duo.value.bottom]
-    if (!pair.includes(from) || !pair.includes(to)) duo.value = { top: from, bottom: to }
-  },
-  { immediate: true },
-)
 const isDual = computed(() => dual.value)
 function setDual(on) {
   dual.value = on
 }
 
 /** Mitad a la que le toca hablar: la del idioma de entrada actual */
-const speakingSide = computed(() => (duo.value.top === langs.value.from ? 'top' : 'bottom'))
+const speakingSide = computed(() => (halves.value.top === langs.value.from ? 'top' : 'bottom'))
 
 /** Textos de cada mitad en el idioma de esa persona (quien está enfrente puede no leer la interfaz) */
 const DUAL_TEXT = {
@@ -169,7 +174,7 @@ const feeds = computed(() => {
   for (const s of sessions.value) {
     s.segments.forEach((seg, i) => {
       for (const side of ['top', 'bottom']) {
-        const lang = duo.value[side]
+        const lang = halves.value[side]
         if (s.from === lang) {
           out[side].push({ key: `${s.id}-${i}-o`, own: true, text: seg.original, partial: seg.partial && !seg.translation })
         } else if (s.to === lang && (seg.translation || seg.partial)) {
@@ -183,8 +188,8 @@ const feeds = computed(() => {
 
 /** Botón de una mitad: le da el turno a esa persona y escucha; si ya la escuchaba, se detiene */
 async function speakFrom(side) {
-  const from = duo.value[side]
-  const to = duo.value[side === 'top' ? 'bottom' : 'top']
+  const from = halves.value[side]
+  const to = halves.value[side === 'top' ? 'bottom' : 'top']
   if (langs.value.from === from && active.value) return stop()
   const wasListening = status.value === 'listening'
   langs.value = { from, to }
@@ -192,12 +197,12 @@ async function speakFrom(side) {
 }
 
 // Cada mitad baja sola a lo último
-const halves = { top: ref(null), bottom: ref(null) }
+const scrollers = { top: ref(null), bottom: ref(null) }
 watch(
   feeds,
   async () => {
     await nextTick()
-    for (const el of [halves.top.value, halves.bottom.value]) el?.scrollTo({ top: el.scrollHeight, behavior: 'smooth' })
+    for (const el of [scrollers.top.value, scrollers.bottom.value]) el?.scrollTo({ top: el.scrollHeight, behavior: 'smooth' })
   },
   { deep: true },
 )
@@ -233,8 +238,8 @@ const chip =
       <section
         v-for="side in ['top', 'bottom']"
         :key="side"
-        :lang="duo[side]"
-        :aria-label="LANGS.find((l) => l.code === duo[side])?.name"
+        :lang="halves[side]"
+        :aria-label="LANGS.find((l) => l.code === halves[side])?.name"
         :class="[
           'flex min-h-0 flex-1 gap-2 rounded-2xl p-1.5 transition-colors',
           side === 'top' && 'rotate-180',
@@ -246,10 +251,10 @@ const chip =
               : 'ring-1 ring-border/60',
         ]"
       >
-        <div :ref="(el) => (halves[side].value = el)" class="min-h-0 flex-1 overflow-y-auto overscroll-contain px-1" aria-live="polite">
+        <div :ref="(el) => (scrollers[side].value = el)" class="min-h-0 flex-1 overflow-y-auto overscroll-contain px-1" aria-live="polite">
           <div v-if="!feeds[side].length" class="flex h-full flex-col items-center justify-center gap-1 px-2 text-center">
-            <span class="text-xs font-extrabold text-primary">{{ short(duo[side]) }} → {{ short(duo[side === 'top' ? 'bottom' : 'top']) }}</span>
-            <p class="text-sm font-bold text-muted-foreground">{{ DUAL_TEXT[duo[side]].hint }}</p>
+            <span class="text-xs font-extrabold text-primary">{{ short(halves[side]) }} → {{ short(halves[side === 'top' ? 'bottom' : 'top']) }}</span>
+            <p class="text-sm font-bold text-muted-foreground">{{ DUAL_TEXT[halves[side]].hint }}</p>
           </div>
           <ol v-else class="flex flex-col gap-2 py-1">
             <li
@@ -292,10 +297,10 @@ const chip =
           <Mic v-else class="size-6" :stroke-width="2.5" />
           {{
               speakingSide !== side || !active
-                ? DUAL_TEXT[duo[side]].speak
+                ? DUAL_TEXT[halves[side]].speak
                 : status === 'connecting'
-                  ? DUAL_TEXT[duo[side]].connecting
-                  : DUAL_TEXT[duo[side]].listening
+                  ? DUAL_TEXT[halves[side]].connecting
+                  : DUAL_TEXT[halves[side]].listening
             }}
         </button>
         </div>
@@ -462,9 +467,9 @@ const chip =
               :key="l.code"
               type="button"
               :lang="l.code"
-              :aria-pressed="langs[side] === l.code"
+              :aria-pressed="chosen[side] === l.code"
               :title="l.name"
-              :class="[chip, langs[side] === l.code ? 'border-primary bg-primary text-primary-foreground' : 'border-border hover:bg-accent']"
+              :class="[chip, chosen[side] === l.code ? 'border-primary bg-primary text-primary-foreground' : 'border-border hover:bg-accent']"
               @click="side === 'from' ? setFrom(l.code) : setTo(l.code)"
             >
               {{ l.short }}
