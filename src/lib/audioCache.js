@@ -7,8 +7,12 @@
  * disponible, todas las funciones se comportan como un caché vacío.
  */
 
-const CACHE_PREFIX = 'anki-jack-audio'
+import { moveCache } from './migrations'
+
+const CACHE_PREFIX = 'arutamo-audio'
 const CACHE_NAME = `${CACHE_PREFIX}-v1`
+// Audios guardados con el nombre anterior de la app
+const migrated = () => moveCache('anki-jack-audio-v1', CACHE_NAME)
 
 const isSupported = () => typeof window !== 'undefined' && 'caches' in window
 
@@ -28,6 +32,7 @@ function requestPersist() {
 export async function getCachedAudio(key) {
   if (!isSupported()) return null
   try {
+    await migrated()
     const cache = await caches.open(CACHE_NAME)
     const response = await cache.match(keyToUrl(key))
     return response ? await response.arrayBuffer() : null
@@ -41,6 +46,7 @@ export async function putCachedAudio(key, data, mime = 'audio/mpeg') {
   if (!isSupported()) return
   try {
     requestPersist()
+    await migrated()
     const cache = await caches.open(CACHE_NAME)
     await cache.put(
       keyToUrl(key),
@@ -57,6 +63,7 @@ export async function getAudioCacheStats() {
   if (!isSupported()) return { count: 0, bytes: 0 }
   let count = 0
   let bytes = 0
+  await migrated()
   for (const name of await caches.keys()) {
     if (!name.startsWith(CACHE_PREFIX)) continue
     const cache = await caches.open(name)
@@ -72,6 +79,7 @@ export async function getAudioCacheStats() {
 /** Borra todos los audios guardados (incluidas versiones antiguas del caché) */
 export async function clearAudioCache() {
   if (!isSupported()) return
+  await migrated()
   const names = (await caches.keys()).filter((name) => name.startsWith(CACHE_PREFIX))
   await Promise.all(names.map((name) => caches.delete(name)))
 }

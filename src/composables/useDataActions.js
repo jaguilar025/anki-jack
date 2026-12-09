@@ -28,7 +28,7 @@ export function useDataActions() {
       'data:application/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(progressStore.progress))
     const link = document.createElement('a')
     link.setAttribute('href', dataUri)
-    link.setAttribute('download', 'nihongo-study-progress.json')
+    link.setAttribute('download', 'arutamo-progress.json')
     link.click()
     toast.success(t('dashboard.data.exported'), { description: t('dashboard.data.exportedDesc') })
   }

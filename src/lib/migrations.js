@@ -4,6 +4,52 @@
  */
 
 /**
+ * La app pasó a llamarse アルタモ (Arutamo). Las claves con los nombres anteriores
+ * ("nihongo-study-…", "anki-jack-…") se trasladan a las nuevas sin perder datos.
+ */
+const RENAMED_KEYS = {
+  'nihongo-study-progress': 'arutamo-progress',
+  'nihongo-study-custom-categories': 'arutamo-custom-categories',
+  'anki-jack-auto-audio': 'arutamo-auto-audio',
+}
+
+function migrateRenamedKeys() {
+  for (const [from, to] of Object.entries(RENAMED_KEYS)) {
+    const value = localStorage.getItem(from)
+    if (value === null) continue
+    // Si ya hubiera datos con la clave nueva, se conservan esos
+    if (localStorage.getItem(to) === null) localStorage.setItem(to, value)
+    localStorage.removeItem(from)
+  }
+}
+
+const cacheMoves = new Map()
+
+/**
+ * Traslada el contenido de un caché de la Cache API a otro con nombre nuevo y borra el
+ * antiguo. Se ejecuta una sola vez por sesión; quien use el caché nuevo debe esperar la
+ * promesa antes de leerlo.
+ * @returns {Promise<void>}
+ */
+export function moveCache(from, to) {
+  if (typeof caches === 'undefined') return Promise.resolve()
+  if (!cacheMoves.has(from)) {
+    const move = (async () => {
+      if (!(await caches.has(from))) return
+      const [source, target] = await Promise.all([caches.open(from), caches.open(to)])
+      for (const request of await source.keys()) {
+        if (await target.match(request)) continue
+        const response = await source.match(request)
+        if (response) await target.put(request, response)
+      }
+      await caches.delete(from)
+    })().catch((error) => console.error(`Error trasladando el caché ${from}:`, error))
+    cacheMoves.set(from, move)
+  }
+  return cacheMoves.get(from)
+}
+
+/**
  * El curso ISI pasó a llamarse ARES: las listas cambiaron de nombre
  * ("ISI VOCAB 10" → "ARES VOCAB 10", "Kanjis ISI 1 & 2" → "Kanjis ARES 1 & 2").
  * El nombre de la lista es la clave del progreso, de la última lista elegida y de las
@@ -18,7 +64,7 @@ function migrateIsiToAres() {
   if (localStorage.getItem(ARES_DONE_KEY)) return
 
   // Progreso: { [lista]: {...}, _stats: { lastCategory, ... } }
-  const PROGRESS_KEY = 'nihongo-study-progress'
+  const PROGRESS_KEY = 'arutamo-progress'
   const rawProgress = localStorage.getItem(PROGRESS_KEY)
   if (rawProgress) {
     const progress = JSON.parse(rawProgress)
@@ -58,10 +104,13 @@ function migrateIsiToAres() {
 
 export function runMigrations() {
   if (typeof localStorage === 'undefined') return
-  try {
-    migrateIsiToAres()
-  } catch (error) {
-    // Datos corruptos: mejor arrancar la app que bloquearla
-    console.error('Error migrando datos guardados:', error)
+  // En orden: la de ISI → ARES ya lee la clave de progreso con el nombre nuevo
+  for (const migrate of [migrateRenamedKeys, migrateIsiToAres]) {
+    try {
+      migrate()
+    } catch (error) {
+      // Datos corruptos: mejor arrancar la app que bloquearla
+      console.error('Error migrando datos guardados:', error)
+    }
   }
 }

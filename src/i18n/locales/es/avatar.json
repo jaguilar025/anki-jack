@@ -110,9 +110,12 @@
     "night": "Noche",
     "studio": "Estudio",
     "green": "Pantalla verde",
-    "bridge": "Puente",
-    "room": "Habitación",
-    "sakuraPark": "Parque sakura"
+    "rural": "Estación junto al mar",
+    "school": "Aula",
+    "shrine": "Santuario",
+    "matsuri": "Festival de verano",
+    "room": "Cuarto de estudio",
+    "neonStreet": "Calle neón"
   },
   "stage": {
     "loading": "Cargando avatar…",

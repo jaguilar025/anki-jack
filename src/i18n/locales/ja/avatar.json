@@ -110,9 +110,12 @@
     "night": "夜",
     "studio": "スタジオ",
     "green": "グリーンスクリーン",
-    "bridge": "橋",
-    "room": "部屋",
-    "sakuraPark": "桜並木"
+    "rural": "海辺の駅",
+    "school": "教室",
+    "shrine": "神社",
+    "matsuri": "夏祭り",
+    "room": "勉強部屋",
+    "neonStreet": "ネオン街"
   },
   "stage": {
     "loading": "アバターを読み込み中…",

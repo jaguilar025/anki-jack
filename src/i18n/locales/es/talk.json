@@ -19,7 +19,7 @@
     "langs": "Idiomas",
     "from": "Hablo",
     "to": "Traducir a",
-    "empty": "Elige los idiomas y pulsa Escuchar. Para que conteste la otra persona, pulsa Turno.",
+    "empty": "Pulsa Escuchar para empezar. Para que conteste la otra persona, pulsa Turno. Los idiomas se cambian en Ajustes.",
     "start": "Escuchar",
     "stop": "Detener",
     "swap": "Cambiar de turno (invierte los idiomas)",
@@ -32,7 +32,14 @@
       "network": "Se perdió la conexión. Revisa tu internet e inténtalo de nuevo.",
       "soniox": "El servicio de traducción no respondió. Inténtalo de nuevo."
     },
-    "soon": "Ya casi está: estamos afinando el intérprete en vivo para que traduzca rápido y sin errores.",
-    "back": "Volver a Conversar"
+    "settings": "Ajustes",
+    "horizontal": "Vista horizontal",
+    "horizontalHint": "Pantalla completa, con los controles a la derecha.",
+    "dismissHint": "Cerrar aviso",
+    "controls": "Controles del intérprete",
+    "dual": "Dual (frente a frente)",
+    "dualHint": "Pantalla dividida para dos personas, una frente a la otra.",
+    "pause": "Pausa antes de cortar la frase",
+    "pauseHint": "Más larga: frases más completas, pero la traducción tarda un poco más en quedar fija."
   }
 }

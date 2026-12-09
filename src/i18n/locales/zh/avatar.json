@@ -110,9 +110,12 @@
     "night": "夜晚",
     "studio": "工作室",
     "green": "绿幕",
-    "bridge": "桥",
-    "room": "房间",
-    "sakuraPark": "樱花公园"
+    "rural": "海边车站",
+    "school": "教室",
+    "shrine": "神社",
+    "matsuri": "夏日祭典",
+    "room": "书房",
+    "neonStreet": "霓虹街"
   },
   "stage": {
     "loading": "正在加载头像…",

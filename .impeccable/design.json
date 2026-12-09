@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-12-04T00:00:00Z",
-  "title": "Design System: Repite",
+  "title": "Design System: アルタモ (Arutamo)",
   "extensions": {
     "colorMeta": {
       "sky": { "role": "neutral", "displayName": "Daylight Azure", "canonical": "#4aa8ff", "tonalRamp": ["#06223f", "#0b3a6b", "#135a9f", "#1f7ad4", "#4aa8ff", "#8ccbff", "#c4e3ff", "#eef7ff"] },
@@ -132,7 +132,7 @@
   ],
   "narrative": {
     "northStar": "The Daylight Home Screen",
-    "overview": "Repite is built like the home screen of a gacha game played under a clear daytime sky. The companion stands full-bleed in the middle. The interface floats around her as a HUD made of white, translucent panels. Every screen with the bottom bar shares the same sky gradient ground, so moving between areas feels like moving around one place, not between separate pages.\n\nThe density is phone-first and one-handed. Large round touch targets, a bevelled blue ribbon for the one primary action, and a fixed five-slot bar with a raised centre camera. Ink is deep navy, never black. Colour has jobs. Blue means act, gold means reward, red means something is due, and each of the four areas has its own gem colour. The night theme is the same world under a navy night sky, not a separate palette idea.\n\nJapanese is first-class. UI chrome uses a rounded gothic. Study glyphs (kanji, vocabulary) use a Mincho serif. The calligraphy practice uses a real gyosho brush face.",
+    "overview": "アルタモ (Arutamo) is built like the home screen of a gacha game played under a clear daytime sky. The companion stands full-bleed in the middle. The interface floats around her as a HUD made of white, translucent panels. Every screen with the bottom bar shares the same sky gradient ground, so moving between areas feels like moving around one place, not between separate pages.\n\nThe density is phone-first and one-handed. Large round touch targets, a bevelled blue ribbon for the one primary action, and a fixed five-slot bar with a raised centre camera. Ink is deep navy, never black. Colour has jobs. Blue means act, gold means reward, red means something is due, and each of the four areas has its own gem colour. The night theme is the same world under a navy night sky, not a separate palette idea.\n\nJapanese is first-class. UI chrome uses a rounded gothic. Study glyphs (kanji, vocabulary) use a Mincho serif. The calligraphy practice uses a real gyosho brush face.",
     "keyCharacteristics": [
       "Sky gradient ground on every navigated screen, fixed while content scrolls.",
       "White translucent panels with a thin white inner rim and a soft navy-tinted drop shadow.",

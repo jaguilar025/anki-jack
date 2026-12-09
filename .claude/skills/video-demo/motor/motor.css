@@ -1,0 +1,71 @@
+/* Motor de video de アルタモ. Colores de DESIGN.md: navy #16234a, ribbon #1866cc, gold #ffc83d,
+   área talk #d84a80, kanji #1f9168, words #7d61e6, lens #2a7fe0. */
+@font-face { font-family: 'Video Rounded'; font-weight: 800; src: url('fuentes/latin-800.woff2') format('woff2'); }
+@font-face { font-family: 'Video Rounded'; font-weight: 900; src: url('fuentes/latin-900.woff2') format('woff2'); }
+@font-face { font-family: 'Video Rounded'; font-weight: 800; src: url('fuentes/japanese-800.woff2') format('woff2'); }
+@font-face { font-family: 'Video Rounded'; font-weight: 900; src: url('fuentes/japanese-900.woff2') format('woff2'); }
+
+:root { --navy: #16234a; --azul: #1866cc; --oro: #ffc83d; --rosa: #d84a80; --verde: #1f9168; --morado: #7d61e6; --cielo: #4aa8ff; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #0b1020; overflow: hidden; }
+body { font-family: 'Video Rounded', 'M PLUS Rounded 1c', system-ui, sans-serif; }
+
+#stage { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; transform-origin: 0 0; }
+html:not(.captura) #stage { left: 50%; margin-left: calc(-540px * var(--k, 1)); }
+.cam { position: absolute; inset: 0; z-index: 0; transform-origin: 0 0; will-change: transform; }
+.toma { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; display: block; }
+.fx { position: absolute; inset: 0; pointer-events: none; }
+#ui { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.flash { position: absolute; inset: 0; z-index: 3; background: #fff; pointer-events: none; }
+
+/* Dedo: toque de teléfono (no flecha de mouse) */
+.dedo { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+.dedo-punto { position: absolute; left: -46px; top: -46px; width: 92px; height: 92px; border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, rgba(255,255,255,.95), rgba(255,255,255,.7) 55%, rgba(255,255,255,.35));
+  border: 6px solid var(--navy); box-shadow: 0 8px 24px rgba(22,35,74,.45); }
+.dedo-onda { position: absolute; left: -70px; top: -70px; width: 140px; height: 140px; border-radius: 50%; border: 10px solid var(--oro); }
+
+/* Subtítulos karaoke */
+.sub { position: absolute; left: 50%; top: 0; width: 960px; text-align: center;
+  font-weight: 900; font-size: 86px; line-height: 1.08; letter-spacing: -0.5px; color: #fff;
+  -webkit-text-stroke: 16px var(--navy); paint-order: stroke fill; text-shadow: 0 10px 0 rgba(22,35,74,.55); }
+.sub span { display: inline-block; margin: 0 .14em; opacity: .55; }
+.sub span.dicha { opacity: 1; }
+.sub span.ahora { color: var(--oro); transform: scale(1.12) rotate(-2deg); }
+
+/* Stickers y textos que saltan */
+.pop { position: absolute; left: 0; top: 0; white-space: nowrap; font-weight: 900; }
+.pop-sticker { font-size: 76px; color: var(--navy); background: #fff; padding: 18px 38px; border-radius: 999px;
+  border: 8px solid var(--navy); box-shadow: 0 12px 0 var(--navy); }
+.pop-combo { font-size: 120px; color: var(--oro); -webkit-text-stroke: 18px var(--navy); paint-order: stroke fill;
+  text-shadow: 0 12px 0 var(--navy); font-style: italic; }
+.pop-burbuja { font-size: 64px; color: #fff; background: var(--rosa); padding: 20px 36px; border-radius: 48px 48px 48px 10px;
+  border: 7px solid #fff; box-shadow: 0 10px 28px rgba(0,0,0,.3); white-space: normal; max-width: 860px; text-align: center; line-height: 1.2; }
+.pop small { display: block; font-size: .5em; font-weight: 800; opacity: .85; }
+
+/* Título gancho */
+.titulo { position: absolute; left: 50%; top: 0; width: 980px; text-align: center;
+  font-weight: 900; font-size: 112px; line-height: 1.02; color: #fff; -webkit-text-stroke: 20px var(--navy);
+  paint-order: stroke fill; text-shadow: 0 14px 0 var(--navy); }
+.titulo em { font-style: normal; color: var(--oro); }
+
+/* Cierre */
+.cierre { position: absolute; inset: 0; z-index: 4; display: grid; place-items: center;
+  background: radial-gradient(circle at 50% 30%, #8ccbff, #3d9cf5 55%, #1866cc); }
+.cierre-caja { text-align: center; color: #fff; font-weight: 900; font-size: 96px; line-height: 1.1; padding: 0 60px;
+  -webkit-text-stroke: 16px var(--navy); paint-order: stroke fill; text-shadow: 0 12px 0 var(--navy); }
+.cierre-caja em { font-style: normal; color: var(--oro); }
+.cierre-caja .boton { display: inline-block; margin-top: 60px; font-size: 64px; padding: 26px 64px; border-radius: 999px;
+  background: linear-gradient(#4a93f0, #1866cc); -webkit-text-stroke: 0; text-shadow: none; border: 8px solid #fff; box-shadow: 0 12px 0 var(--navy); }
+
+/* Zonas seguras de TikTok / Reels / Shorts (solo en el reproductor, tecla G) */
+.guias #ui::after { content: ''; position: absolute; inset: 220px 140px 400px 40px; border: 4px dashed rgba(255,0,120,.8); }
+
+/* Reproductor */
+.controles { position: fixed; left: 0; right: 0; bottom: 0; height: 60px; display: flex; gap: 12px; align-items: center; padding: 0 16px;
+  background: #111827; color: #e5e7eb; font: 14px system-ui; z-index: 10; }
+.controles button { width: 44px; height: 36px; border: 0; border-radius: 8px; background: #1866cc; color: #fff; font-size: 16px; cursor: pointer; }
+.controles input { flex: 1; }
+.controles .reloj { font-variant-numeric: tabular-nums; min-width: 110px; }
+.controles .aviso { opacity: .6; font-size: 12px; }
+.error-motor { position: fixed; inset: 20px; z-index: 20; background: #7f1d1d; color: #fff; padding: 20px; font: 14px monospace; white-space: pre-wrap; overflow: auto; }

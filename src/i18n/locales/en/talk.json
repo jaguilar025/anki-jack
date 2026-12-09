@@ -19,7 +19,7 @@
     "langs": "Languages",
     "from": "I speak",
     "to": "Translate to",
-    "empty": "Pick the languages and tap Listen. To let the other person reply, tap Turn.",
+    "empty": "Tap Listen to start. To let the other person reply, tap Turn. Change the languages in Settings.",
     "start": "Listen",
     "stop": "Stop",
     "swap": "Switch turn (swaps the languages)",
@@ -32,7 +32,14 @@
       "network": "Connection lost. Check your internet and try again.",
       "soniox": "The translation service didn't respond. Try again."
     },
-    "soon": "Almost there: we are fine-tuning the live interpreter so it translates fast and accurately.",
-    "back": "Back to Talk"
+    "settings": "Settings",
+    "horizontal": "Landscape view",
+    "horizontalHint": "Full screen, with the controls on the right.",
+    "dismissHint": "Dismiss tip",
+    "controls": "Interpreter controls",
+    "dual": "Dual (face to face)",
+    "dualHint": "Split screen for two people facing each other.",
+    "pause": "Pause before ending a sentence",
+    "pauseHint": "Longer: more complete sentences, but the translation takes a bit longer to settle."
   }
 }

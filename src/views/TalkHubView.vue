@@ -45,7 +45,7 @@ watch(body, () => (previewFailed.value = false))
         </span>
       </RouterLink>
 
-      <!-- 通訳: con una persona real (próximamente) -->
+      <!-- 通訳: con una persona real -->
       <RouterLink to="/interpret" class="panel flex items-center gap-3 p-3 outline-none focus-visible:ring-3 focus-visible:ring-ring">
         <span aria-hidden="true" class="flex w-24 shrink-0 flex-col gap-1 rounded-2xl bg-primary/10 p-2">
           <span lang="es" class="self-start rounded-lg rounded-bl-sm bg-background px-1.5 py-0.5 text-xs font-bold">¡Hola!</span>
@@ -57,7 +57,6 @@ watch(body, () => (previewFailed.value = false))
         <span class="flex min-w-0 flex-1 flex-col gap-0.5">
           <span class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
             <span lang="ja" class="text-xl leading-tight font-extrabold">通訳</span>
-            <span class="rounded-full bg-primary/12 px-2.5 py-1 text-[0.6875rem] font-extrabold text-primary">{{ t('common.soon') }}</span>
           </span>
           <span class="text-sm leading-tight font-extrabold">{{ t('talk.hub.interpret.name') }}</span>
           <span class="text-xs leading-snug text-muted-foreground text-pretty">{{ t('talk.hub.interpret.description') }}</span>

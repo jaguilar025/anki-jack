@@ -34,8 +34,7 @@ export const usePracticeStore = defineStore('practice', () => {
   // Sin límite por defecto; quien ya eligió un tiempo lo conserva (valor guardado)
   const timer = useLocalStorage('practice-timer', 0)
   const round = useLocalStorage('practice-round', 10)
-  // Misma clave que antes para no perder la preferencia
-  const autoAudio = useLocalStorage('anki-jack-auto-audio', false)
+  const autoAudio = useLocalStorage('arutamo-auto-audio', false)
   const lastCategory = useLocalStorage('practice-last-category', '')
 
   const selectedShow = computed(() => Object.keys(show.value).filter((k) => show.value[k]))
