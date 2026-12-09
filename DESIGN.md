@@ -1,5 +1,5 @@
 ---
-name: Repite
+name: アルタモ (Arutamo)
 description: A daylight gacha home screen for learning Japanese, with the companion at its centre.
 colors:
   sky: "#4aa8ff"
@@ -140,13 +140,13 @@ components:
     height: "36px"
 ---
 
-# Design System: Repite
+# Design System: アルタモ (Arutamo)
 
 ## Overview
 
 **Creative North Star: "The Daylight Home Screen"**
 
-Repite is built like the home screen of a gacha game played under a clear daytime sky. The companion stands full-bleed in the middle. The interface floats around her as a HUD made of white, translucent panels. Every screen with the bottom bar shares the same sky gradient ground, so moving between areas feels like moving around one place, not between separate pages.
+アルタモ (Arutamo) is built like the home screen of a gacha game played under a clear daytime sky. The companion stands full-bleed in the middle. The interface floats around her as a HUD made of white, translucent panels. Every screen with the bottom bar shares the same sky gradient ground, so moving between areas feels like moving around one place, not between separate pages.
 
 The density is phone-first and one-handed. Large round touch targets, a bevelled blue ribbon for the one primary action, and a fixed five-slot bar with a raised centre camera. Ink is deep navy, never black. Colour has jobs. Blue means act, gold means reward, red means something is due, and each of the four areas has its own gem colour. The night theme is the same world under a navy night sky, not a separate palette idea.
 

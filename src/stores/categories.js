@@ -12,7 +12,7 @@ import {
  * Forma de una categoría: { [nombre]: Word[] }, Word = { japanese_advance, japanese_basic, spanish?, english? }
  */
 export const useCategoriesStore = defineStore('categories', () => {
-  const customCategories = useLocalStorage('nihongo-study-custom-categories', null, {
+  const customCategories = useLocalStorage('arutamo-custom-categories', null, {
     serializer: {
       read: (v) => {
         try {

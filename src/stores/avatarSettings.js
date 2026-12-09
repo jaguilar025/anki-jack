@@ -76,10 +76,13 @@ export const BACKGROUND_PRESETS = [
   { id: 'mint', labelKey: 'avatar.background.mint', css: 'linear-gradient(160deg, #e0fff4 0%, #b8f0dc 50%, #9ad8e6 100%)' },
   { id: 'night', labelKey: 'avatar.background.night', css: 'radial-gradient(ellipse at top, #2b2f4a 0%, #14162a 60%, #0b0c16 100%)' },
   { id: 'studio', labelKey: 'avatar.background.studio', css: 'radial-gradient(ellipse at center, #3a3a3f 0%, #1b1b1f 75%)' },
-  // Ilustraciones (public/backgrounds/)
-  { id: 'bridge', labelKey: 'avatar.background.bridge', css: "url('/backgrounds/bridge.webp') center / cover no-repeat" },
+  // Ilustraciones (public/backgrounds/): verticales 9:16, ordenadas de día a noche
+  { id: 'rural', labelKey: 'avatar.background.rural', css: "url('/backgrounds/rural.webp') center / cover no-repeat" },
+  { id: 'school', labelKey: 'avatar.background.school', css: "url('/backgrounds/school.webp') center / cover no-repeat" },
+  { id: 'shrine', labelKey: 'avatar.background.shrine', css: "url('/backgrounds/tori.webp') center / cover no-repeat" },
+  { id: 'matsuri', labelKey: 'avatar.background.matsuri', css: "url('/backgrounds/matsuri.webp') center / cover no-repeat" },
   { id: 'room', labelKey: 'avatar.background.room', css: "url('/backgrounds/room.webp') center / cover no-repeat" },
-  { id: 'sakuraPark', labelKey: 'avatar.background.sakuraPark', css: "url('/backgrounds/sakura-park.webp') center / cover no-repeat" },
+  { id: 'neonStreet', labelKey: 'avatar.background.neonStreet', css: "url('/backgrounds/street.webp') center / cover no-repeat" },
   // Para recortar el avatar en OBS u otros programas (chroma key)
   { id: 'green', labelKey: 'avatar.background.green', css: '#00ff00' },
 ]

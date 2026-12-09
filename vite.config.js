@@ -8,7 +8,7 @@ import tailwindcss from '@tailwindcss/vite'
 import vueDevTools from 'vite-plugin-vue-devtools'
 
 // HTTPS opcional (necesario para micrófono/cámara desde el móvil en la red local).
-// Usa los certificados mkcert copiados de anki-jack: `npm run dev:https`
+// Usa los certificados mkcert copiados del repo anterior (anki-jack): `npm run dev:https`
 const useHttps = process.env.HTTPS === '1'
 const https = useHttps
   ? {

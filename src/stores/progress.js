@@ -3,7 +3,7 @@ import { defineStore } from 'pinia'
 import { useLocalStorage } from '@vueuse/core'
 
 /**
- * Progreso del usuario. Misma clave de localStorage que anki-jack para mantener compatibilidad.
+ * Progreso del usuario. Se guarda en localStorage ('arutamo-progress'; ver lib/migrations.js para las claves antiguas).
  * Forma:
  *   { [category]: { [mode]: { score, best?, sessions?, lastTotal?, lastPlayed? } },
  *     _stats: { xp, streak, lastDay, today: { day, cards, correct, xp }, lastCategory } }
@@ -46,7 +46,7 @@ export function sessionXp(correct, total) {
 }
 
 export const useProgressStore = defineStore('progress', () => {
-  const progress = useLocalStorage('nihongo-study-progress', {})
+  const progress = useLocalStorage('arutamo-progress', {})
 
   const stats = computed(() => {
     const s = progress.value?.[STATS_KEY] ?? {}

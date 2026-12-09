@@ -110,9 +110,12 @@
     "night": "Night",
     "studio": "Studio",
     "green": "Green screen",
-    "bridge": "Bridge",
-    "room": "Room",
-    "sakuraPark": "Sakura park"
+    "rural": "Seaside station",
+    "school": "Classroom",
+    "shrine": "Shrine",
+    "matsuri": "Summer festival",
+    "room": "Study room",
+    "neonStreet": "Neon street"
   },
   "stage": {
     "loading": "Loading avatar…",

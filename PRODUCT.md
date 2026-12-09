@@ -48,11 +48,11 @@ Study, real-world reading help and spoken practice live in one place, alongside 
 - **Voice:** the Web Speech API (recognition and synthesis) today. Native Capacitor plugins will be needed for mobile, because Android and iOS WebViews do not support it reliably.
 - **Progress and data:** stored locally in the browser today, with import, export and clear options. An audio cache is kept in the browser.
 - **Planned, not built yet:** a database, sign-in and accounts (few users), and Capacitor builds for Android and iOS.
-- **Undecided:** the product name (see Brand Commitments) and how to monetize the app, if at all.
+- **Undecided:** how to monetize the app, if at all.
 
 ## Brand Commitments
 
-- **Name: undecided.** Names in use so far: "Nihongo Study" (HTML title), "anki-jack" (package name), "Repite" (repo). Copyright line: "ELNEA 2026". Do not invent a final name or logo.
+- **Name: アルタモ (Arutamo).** Written in katakana in the UI; "arutamo" in code identifiers (package name, storage keys). Earlier names ("Nihongo Study", "anki-jack", "Repite") are retired. Copyright line: "ELNEA 2026". Do not invent a logo.
 - **Market:** Japan only. The app should feel like a Japanese app, following Japanese app conventions rather than Western ones. China and other Asian markets are explicitly out of scope.
 - **Interaction feel:** game-oriented. The app should be dynamic, with options always easy to reach and interactions that are intuitive without explanation.
 - **Avatar:** the avatar character is a core part of the identity, not an optional extra.

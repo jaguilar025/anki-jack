@@ -7,7 +7,7 @@ import { computed, nextTick, useTemplateRef, watch } from 'vue'
 import { Loader2, Mic, Send, Square } from '@lucide/vue'
 import { toast } from 'vue-sonner'
 import { useI18n } from 'vue-i18n'
-import { useSpeechRecognition } from '@/composables/useSpeechRecognition'
+import { useDictation } from '@/composables/useDictation'
 
 const props = defineProps({
   loading: { type: Boolean, default: false },
@@ -21,10 +21,10 @@ const emit = defineEmits(['send', 'stop'])
 const { t } = useI18n()
 const textarea = useTemplateRef('textarea')
 
-const mic = useSpeechRecognition({
-  lang: 'ja-JP',
+// Dictado en japonés (Soniox; si no está disponible, el del navegador). Al pulsar stop se envía
+// todo lo dicho como un solo mensaje: las pausas al hablar no lo cortan.
+const mic = useDictation({
   onInterim: (t) => (text.value = t),
-  // Al terminar de hablar se envía solo
   onFinal: (t) => {
     text.value = t
     emit('send')

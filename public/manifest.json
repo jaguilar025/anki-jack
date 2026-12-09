@@ -1,6 +1,6 @@
 {
-  "name": "Nihongo Study",
-  "short_name": "NihongoStudy",
+  "name": "アルタモ",
+  "short_name": "アルタモ",
   "description": "Aplicación para estudiar japonés con flashcards estilo Anki y gamificación",
   "start_url": "/",
   "display": "standalone",
