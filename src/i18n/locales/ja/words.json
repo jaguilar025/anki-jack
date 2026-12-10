@@ -1,6 +1,19 @@
 {
   "title": "単語",
   "subtitle": "リストを選んで練習しよう",
+  "hub": {
+    "subtitle": "語彙か文法の練習",
+    "toolsLabel": "練習のしかた",
+    "vocab": {
+      "name": "語彙",
+      "description": "カードで覚える単語のリスト。",
+      "cta": "語彙へ"
+    },
+    "exercises": {
+      "name": "文法の練習",
+      "description": "文や会話の空欄をうめよう（{n}問）。"
+    }
+  },
   "resume": {
     "label": "{list} の続き",
     "session": "{total}問中 {n}問目",

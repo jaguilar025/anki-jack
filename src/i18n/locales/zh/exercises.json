@@ -1,0 +1,27 @@
+{
+  "title": "练习",
+  "subtitle": "填空",
+  "setName": "第{n}课",
+  "list": {
+    "label": "练习组",
+    "count": "{n} 题",
+    "empty": "还没有练习。"
+  },
+  "cta": {
+    "label": "开始{set}",
+    "resume": "继续"
+  },
+  "settings": {
+    "desc": "作答方式和时间限制",
+    "inputChoice": "选择",
+    "note": "每轮包含该组的全部练习，句子始终显示。"
+  },
+  "card": {
+    "playAudio": "听句子 (Ctrl)",
+    "blank": "空格",
+    "placeholder": "输入空格中的内容…",
+    "dontKnow": "不知道",
+    "explanation": "解析",
+    "timeout": "时间到"
+  }
+}

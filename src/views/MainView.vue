@@ -85,7 +85,7 @@ const starter = computed(() => (categories.allCategories[STARTER_LIST] ? STARTER
 function onContinue() {
   const list = lastList.value || starter.value
   if (list) router.push(practice.studyRoute(list))
-  else router.push('/words')
+  else router.push('/words/vocab')
 }
 
 function onReview() {

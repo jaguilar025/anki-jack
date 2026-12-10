@@ -1,6 +1,19 @@
 {
   "title": "Palabras",
   "subtitle": "Elige una lista y practica",
+  "hub": {
+    "subtitle": "Vocabulario o ejercicios de gramática",
+    "toolsLabel": "Formas de practicar",
+    "vocab": {
+      "name": "Vocabulario",
+      "description": "Capítulos y listas de palabras para memorizar con tarjetas.",
+      "cta": "Ir al vocabulario"
+    },
+    "exercises": {
+      "name": "Ejercicios",
+      "description": "Completa el hueco de oraciones y diálogos ({n} ejercicios)."
+    }
+  },
   "resume": {
     "label": "Seguir con {list}",
     "session": "Vas por la {n} de {total}",

@@ -1,0 +1,137 @@
+{
+  "ejercicios": [
+    {
+      "id": 1,
+      "oracion": "私はあまりお酒が飲めないのに、ワインを３杯[___]飲みました。",
+      "opciones": ["も", "を"],
+      "correcta": "も",
+      "explicacion": "Cantidad + も expresa que es mucho, más de lo esperado: '¡bebí nada menos que 3 copas!'."
+    },
+    {
+      "id": 2,
+      "oracion": "朝からパンを１つ[___]食べていません。",
+      "opciones": ["だけ", "しか"],
+      "correcta": "しか",
+      "explicacion": "しか siempre va con verbo negativo (食べていません); だけ va con verbo afirmativo."
+    },
+    {
+      "id": 3,
+      "oracion": "週末は忙しくて、平日しか[___]。",
+      "opciones": ["休みます", "休めません"],
+      "correcta": "休めません",
+      "explicacion": "Después de しか el verbo debe ser negativo: 'solo puedo descansar entre semana'."
+    },
+    {
+      "id": 4,
+      "oracion": "木村さんに聞いたんですが、このジュースは人気が[___]らしいです。",
+      "opciones": ["ある", "あり"],
+      "correcta": "ある",
+      "explicacion": "らしい se une a la forma simple del verbo: ある + らしい."
+    },
+    {
+      "id": 5,
+      "oracion": "今月、駅前のスポーツジムは入会金が[___]らしいです。",
+      "opciones": ["無料だ", "無料", "無料の"],
+      "correcta": "無料",
+      "explicacion": "Con sustantivos, らしい se une directamente, sin だ ni の: 無料らしい."
+    },
+    {
+      "id": 6,
+      "oracion": "牛乳は体にいいですから、毎日[___]ようにしています。",
+      "opciones": ["飲む", "飲み"],
+      "correcta": "飲む",
+      "explicacion": "ようにする va con la forma diccionario: 'procuro beber todos los días'."
+    },
+    {
+      "id": 7,
+      "oracion": "インスタント食品は体にあまりよくないので、[___]ようにしています。",
+      "opciones": ["食べる", "食べない"],
+      "correcta": "食べない",
+      "explicacion": "Como no es bueno para la salud, procura NO comerlo: 食べないようにする."
+    },
+    {
+      "id": 8,
+      "oracion": "速く食べるのは体によくないとテレビで聞きました。これからはゆっくり[___]ことにします。",
+      "opciones": ["食べる", "食べない"],
+      "correcta": "食べる",
+      "explicacion": "ことにする expresa una decisión: 'he decidido comer despacio de ahora en adelante'."
+    },
+    {
+      "id": 9,
+      "dialogo": [
+        { "hablante": "A", "texto": "今朝からおなかが痛いんです。" },
+        { "hablante": "B", "texto": "少し横に[___]どうですか。" }
+      ],
+      "opciones": ["なって", "なったら"],
+      "correcta": "なったら",
+      "explicacion": "〜たらどうですか sirve para dar una sugerencia: '¿por qué no te acuestas un rato?'."
+    },
+    {
+      "id": 10,
+      "oracion": "ジュースを[___]、水を飲んだほうがいいですよ。",
+      "opciones": ["飲まなくて", "飲まないで"],
+      "correcta": "飲まないで",
+      "explicacion": "〜ないで significa 'en lugar de hacer X': 'en vez de jugo, mejor bebe agua'."
+    },
+    {
+      "id": 11,
+      "oracion": "いすに[___]、ジュースを飲みます。",
+      "opciones": ["座って", "座りながら"],
+      "correcta": "座って",
+      "explicacion": "Sentarse es una acción puntual cuyo estado se mantiene; la forma て indica el estado en que se hace algo. ながら es para dos acciones continuas simultáneas."
+    },
+    {
+      "id": 12,
+      "oracion": "バターが[___]、おいしく作れませんでした。",
+      "opciones": ["なくて", "ないで"],
+      "correcta": "なくて",
+      "explicacion": "〜なくて expresa causa: 'como no había mantequilla, no salió rico'. Además, ないで solo va con verbos, no con ない de adjetivo."
+    },
+    {
+      "id": 13,
+      "oracion": "これは野菜を切る[___]便利です。",
+      "opciones": ["ために", "のに"],
+      "correcta": "のに",
+      "explicacion": "Con 便利, 役に立つ, 使う, etc. se usa 〜のに para indicar propósito/uso: 'es práctico para cortar verduras'."
+    },
+    {
+      "id": 14,
+      "oracion": "これは首のマッサージ[___]使います。",
+      "opciones": ["のに", "に"],
+      "correcta": "に",
+      "explicacion": "Con sustantivo se usa に directamente; のに va después de verbo (マッサージするのに)."
+    },
+    {
+      "id": 15,
+      "oracion": "この時計はぬれても壊れ[___]です。",
+      "opciones": ["やすい", "にくい"],
+      "correcta": "にくい",
+      "explicacion": "〜にくい = difícil que ocurra: 'aunque se moje, no se rompe fácilmente'."
+    },
+    {
+      "id": 16,
+      "oracion": "忙しくても、できるだけ運動をする[___]。",
+      "opciones": ["ようになります", "ようにしています"],
+      "correcta": "ようにしています",
+      "explicacion": "ようにしている expresa un esfuerzo habitual: 'procuro hacer ejercicio en lo posible'."
+    },
+    {
+      "id": 17,
+      "oracion": "昨日、ケーキを食べすぎて気持ちが悪くなりました。これから、食べすぎないことに[___]。",
+      "opciones": ["します", "なっています"],
+      "correcta": "します",
+      "explicacion": "ことにする es una decisión propia; ことになっている indica una regla o algo decidido por otros."
+    },
+    {
+      "id": 18,
+      "dialogo": [
+        { "hablante": "A", "texto": "エレナさん、どうしたんですか。" },
+        { "hablante": "B", "texto": "風邪をひいた[___]で、のどが痛いんです。" },
+        { "hablante": "A", "texto": "じゃ、早く帰って休んだほうがいいですよ。" }
+      ],
+      "opciones": ["みたい", "らしい"],
+      "correcta": "みたい",
+      "explicacion": "みたい expresa una suposición basada en lo que uno mismo siente; らしい se basa en información de otros. Además, la forma みたいで existe, pero らしいで no se usa así."
+    }
+  ]
+}

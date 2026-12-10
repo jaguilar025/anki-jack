@@ -1,5 +1,5 @@
 <script setup>
-// 単語: raíz del área de vocabulario. En medio, el mapa de capítulos y listas; abajo, fija
+// 単語 › 語彙: vocabulario (subpantalla del hub de 単語). En medio, el mapa de capítulos y listas; abajo, fija
 // sobre la barra, una sola cinta: sin lista elegida es "続きから" con la última lista (un toque
 // y a estudiar); al elegir una lista pasa a "Estudiar" con su nombre. Sin última lista ni
 // elección, la cinta no aparece (nada de bloques grises muertos). Ajustes en una hoja inferior.
@@ -7,7 +7,7 @@ import { ref, computed } from 'vue'
 import { useRouter } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { Play, SlidersHorizontal, List, RotateCcw, Swords, ChevronRight } from '@lucide/vue'
-import HubHeader from '@/components/shell/HubHeader.vue'
+import AppHeader from '@/components/shell/AppHeader.vue'
 import CategoryWheel from '@/components/CategoryWheel.vue'
 import PracticeSheet from '@/components/words/PracticeSheet.vue'
 import { listLabel } from '@/components/words/vocab'
@@ -89,8 +89,8 @@ function viewList() {
 
 <template>
   <main class="bg-sky-world min-h-dvh">
-    <!-- Barra de título (pantalla raíz: sin botón de volver) -->
-    <HubHeader ja="単語" :label="t('words.title')" width="max-w-md">
+    <!-- Barra de título: vuelve al hub de 単語 -->
+    <AppHeader :title="t('words.hub.vocab.name')" back="/words">
       <template #actions>
         <button
           type="button"
@@ -102,7 +102,7 @@ function viewList() {
           {{ t('words.settings.open') }}
         </button>
       </template>
-    </HubHeader>
+    </AppHeader>
 
     <div class="mx-auto flex max-w-md flex-col gap-3 px-3 pb-[calc(10rem+env(safe-area-inset-bottom))]">
       <CategoryWheel :model-value="selected" :tree="categories.categoryTree" @update:model-value="onSelect" />

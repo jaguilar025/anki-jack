@@ -14,14 +14,15 @@
 // cada quien ve su propia transcripción (tarjeta con contorno, para comprobar que se entendió bien)
 // y la traducción de lo que dice la otra persona. Sin cabecera ni columna lateral: solo queda un
 // engrane pequeño de Ajustes junto al botón de la mitad de abajo (la del dueño del teléfono).
-import { computed, nextTick, onUnmounted, ref, watch } from 'vue'
+import { computed, onUnmounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { useLocalStorage } from '@vueuse/core'
+import { useEventListener, useLocalStorage } from '@vueuse/core'
 import { ArrowLeftRight, House, Mic, Square, Loader2, Settings2, Trash2, X } from '@lucide/vue'
 import { Sheet, SheetContent, SheetDescription, SheetTitle } from '@/components/ui/sheet'
 import { Switch } from '@/components/ui/switch'
 import AppHeader from '@/components/shell/AppHeader.vue'
 import CompanionBubble from '@/components/shell/CompanionBubble.vue'
+import PinnedFeed from '@/components/talk/PinnedFeed.vue'
 import { useCompanion } from '@/composables/useCompanion'
 import { useLiveInterpreter } from '@/composables/useLiveInterpreter'
 
@@ -42,7 +43,8 @@ const langs = useLocalStorage('interpret-langs', { from: 'es', to: 'ja' }, { mer
 
 // Dual: una mitad por persona. "Hablo" (de Ajustes) siempre abajo y "Traducir a" arriba; cambiar de
 // turno no las mueve (solo cambia quién habla)
-const dual = useLocalStorage('interpret-dual', false)
+// Se entra siempre en Dual (se puede apagar en Ajustes durante la visita)
+const dual = ref(true)
 const halves = useLocalStorage('interpret-halves', { bottom: langs.value.from, top: langs.value.to }, { mergeDefaults: true })
 
 /** Pausa (ms) tras la que Soniox da por terminada una frase: más larga, frases más completas */
@@ -96,6 +98,9 @@ async function swap() {
 watch(
   () => [langs.value.from, langs.value.to],
   async ([from, to], [oldFrom, oldTo]) => {
+    // Se volvió a guardar el mismo par (p. ej. al pulsar la mitad que ya tenía el turno): nada cambió.
+    // Sin esto se tomaba como par nuevo y cortaba la conexión que se estaba abriendo.
+    if (from === oldFrom && to === oldTo) return
     const swapped = from === oldTo && to === oldFrom
     if (!swapped) {
       const wasListening = status.value === 'listening'
@@ -108,16 +113,10 @@ watch(
   },
 )
 
-// La conversación baja sola mientras llega texto
-const scroller = ref(null)
-watch(
-  sessions,
-  async () => {
-    await nextTick()
-    const el = scroller.value
-    if (el) el.scrollTo({ top: el.scrollHeight, behavior: 'smooth' })
-  },
-  { deep: true },
+// Conversación como lista plana de frases (el desplazamiento lo maneja PinnedFeed: el último
+// mensaje flota abajo y el historial se puede releer sin que salte al llegar texto)
+const messages = computed(() =>
+  sessions.value.flatMap((s) => s.segments.map((seg, i) => ({ key: `${s.id}-${i}`, from: s.from, to: s.to, ...seg }))),
 )
 
 const hasContent = computed(() => sessions.value.some((s) => s.segments.length))
@@ -128,11 +127,17 @@ const hintDismissed = useLocalStorage('interpret-hint-dismissed', false)
 
 // Vista horizontal: pantalla completa y giro a horizontal si el dispositivo lo permite
 // (en navegadores que no lo permiten, solo cambia la distribución)
-const horizontal = useLocalStorage('interpret-horizontal', false)
+// No se recuerda entre visitas: la pantalla completa y el giro no se pueden recuperar solos al
+// volver (el navegador exige un toque), y el interruptor quedaba encendido sin estar en horizontal
+const horizontal = ref(false)
+let fullscreenByUs = false // la pantalla completa la pidió la vista horizontal
 
 async function enterLandscape() {
   try {
-    if (!document.fullscreenElement) await document.documentElement.requestFullscreen?.()
+    if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+      await document.documentElement.requestFullscreen()
+      fullscreenByUs = true
+    }
     await screen.orientation?.lock?.('landscape')
   } catch {
     /* sin permiso o no disponible: se queda la distribución horizontal */
@@ -144,8 +149,23 @@ function leaveLandscape() {
   } catch {
     /* no disponible */
   }
+  fullscreenByUs = false
   if (document.fullscreenElement) document.exitFullscreen?.().catch(() => {})
 }
+// Si el sistema saca de la pantalla completa (salir de la app, gesto de volver…), se deja de
+// estar en horizontal: así el interruptor nunca queda encendido sin estarlo de verdad. (En
+// iPhone no hay pantalla completa: ahí la vista horizontal es solo la distribución y se mantiene.)
+useEventListener(document, 'fullscreenchange', () => {
+  if (!document.fullscreenElement && fullscreenByUs) {
+    fullscreenByUs = false
+    horizontal.value = false
+    try {
+      screen.orientation?.unlock?.()
+    } catch {
+      /* no disponible */
+    }
+  }
+})
 function setHorizontal(on) {
   horizontal.value = on
   if (on) enterLandscape()
@@ -192,20 +212,10 @@ async function speakFrom(side) {
   const to = halves.value[side === 'top' ? 'bottom' : 'top']
   if (langs.value.from === from && active.value) return stop()
   const wasListening = status.value === 'listening'
-  langs.value = { from, to }
+  if (langs.value.from !== from || langs.value.to !== to) langs.value = { from, to }
   if (!wasListening) listen() // si ya escuchaba, el cambio de idioma lo reinicia
 }
 
-// Cada mitad baja sola a lo último
-const scrollers = { top: ref(null), bottom: ref(null) }
-watch(
-  feeds,
-  async () => {
-    await nextTick()
-    for (const el of [scrollers.top.value, scrollers.bottom.value]) el?.scrollTo({ top: el.scrollHeight, behavior: 'smooth' })
-  },
-  { deep: true },
-)
 onUnmounted(leaveLandscape)
 
 const iconBtn =
@@ -251,16 +261,18 @@ const chip =
               : 'ring-1 ring-border/60',
         ]"
       >
-        <div :ref="(el) => (scrollers[side].value = el)" class="min-h-0 flex-1 overflow-y-auto overscroll-contain px-1" aria-live="polite">
+        <div class="flex min-h-0 flex-1 flex-col px-1">
           <div v-if="!feeds[side].length" class="flex h-full flex-col items-center justify-center gap-1 px-2 text-center">
             <span class="text-xs font-extrabold text-primary">{{ short(halves[side]) }} → {{ short(halves[side === 'top' ? 'bottom' : 'top']) }}</span>
             <p class="text-sm font-bold text-muted-foreground">{{ DUAL_TEXT[halves[side]].hint }}</p>
           </div>
-          <ol v-else class="flex flex-col gap-2 py-1">
-            <li
-              v-for="item in feeds[side]"
-              :key="item.key"
-              :class="item.own ? 'rounded-2xl border-2 border-primary/70 px-3 py-1.5' : 'panel px-3 py-1.5'"
+          <PinnedFeed v-else v-slot="{ item, floating }" :items="feeds[side]" :gap="8" class="my-1">
+            <div
+              :class="
+                item.own
+                  ? ['rounded-2xl border-2 border-primary/70 px-3 py-1.5', floating && 'bg-[var(--panel)] backdrop-blur-md']
+                  : 'panel px-3 py-1.5'
+              "
             >
               <!-- Propia: lo que dijo esta persona, para comprobar que se entendió bien -->
               <p v-if="item.own" :class="['text-base leading-snug text-muted-foreground', item.partial && 'opacity-60']">{{ item.text }}</p>
@@ -268,8 +280,8 @@ const chip =
               <p v-else :class="['text-xl leading-snug font-extrabold text-pretty', item.partial && 'text-foreground/60']">
                 {{ item.text || '…' }}
               </p>
-            </li>
-          </ol>
+            </div>
+          </PinnedFeed>
         </div>
 
         <div class="flex w-16 shrink-0 flex-col gap-1.5">
@@ -321,7 +333,7 @@ const chip =
       ]"
     >
       <!-- Conversación -->
-      <div ref="scroller" :class="['min-h-0 flex-1 overflow-y-auto overscroll-contain', !horizontal && '-mt-1 pt-3']" aria-live="polite">
+      <div :class="['flex min-h-0 flex-1 flex-col', !horizontal && '-mt-1 pt-3']">
         <!-- Aviso inicial (se puede cerrar; en horizontal no aparece) -->
         <div v-if="!hasContent && !error && !hintDismissed && !horizontal" class="relative">
           <CompanionBubble ja="通訳[つうやく]するよ！" :sub="t('talk.interpret.empty')" :name="companionName" tail="none" class="pr-12" />
@@ -342,27 +354,25 @@ const chip =
           {{ short(langs.from) }} → {{ short(langs.to) }}
         </p>
 
-        <ol v-if="hasContent" class="flex flex-col gap-2.5 pb-2">
-          <template v-for="s in sessions" :key="s.id">
-            <li v-for="(seg, i) in s.segments" :key="`${s.id}-${i}`" class="panel flex flex-col gap-1.5 px-4 py-3">
-              <span class="text-[0.6875rem] font-extrabold text-primary">{{ short(s.from) }} → {{ short(s.to) }}</span>
-              <p :lang="s.from" :class="['text-sm leading-snug text-muted-foreground', seg.partial && !seg.translation && 'opacity-70']">
-                {{ seg.original }}
-              </p>
-              <p
-                v-if="seg.translation || seg.partial"
-                :lang="s.to"
-                :class="[
-                  'leading-snug font-extrabold text-pretty',
-                  horizontal ? 'text-2xl' : 'text-xl',
-                  seg.partial ? 'text-foreground/60' : 'text-foreground',
-                ]"
-              >
-                {{ seg.translation || '…' }}
-              </p>
-            </li>
-          </template>
-        </ol>
+        <PinnedFeed v-if="hasContent" v-slot="{ item: m }" :items="messages" class="mb-2">
+          <div class="panel flex flex-col gap-1.5 px-4 py-3">
+            <span class="text-[0.6875rem] font-extrabold text-primary">{{ short(m.from) }} → {{ short(m.to) }}</span>
+            <p :lang="m.from" :class="['text-sm leading-snug text-muted-foreground', m.partial && !m.translation && 'opacity-70']">
+              {{ m.original }}
+            </p>
+            <p
+              v-if="m.translation || m.partial"
+              :lang="m.to"
+              :class="[
+                'leading-snug font-extrabold text-pretty',
+                horizontal ? 'text-2xl' : 'text-xl',
+                m.partial ? 'text-foreground/60' : 'text-foreground',
+              ]"
+            >
+              {{ m.translation || '…' }}
+            </p>
+          </div>
+        </PinnedFeed>
       </div>
 
       <!-- Error -->

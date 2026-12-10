@@ -1,0 +1,27 @@
+{
+  "title": "練習",
+  "subtitle": "空欄をうめよう",
+  "setName": "第{n}課",
+  "list": {
+    "label": "練習のセット",
+    "count": "{n}問",
+    "empty": "まだ練習がありません。"
+  },
+  "cta": {
+    "label": "{set}を始める",
+    "resume": "続きから"
+  },
+  "settings": {
+    "desc": "答え方と制限時間",
+    "inputChoice": "選ぶ",
+    "note": "毎回セットの全問が出て、文はいつも表示されます。"
+  },
+  "card": {
+    "playAudio": "文を聞く (Ctrl)",
+    "blank": "空欄",
+    "placeholder": "空欄に入る言葉を入力…",
+    "dontKnow": "わからない",
+    "explanation": "解説",
+    "timeout": "時間切れ"
+  }
+}

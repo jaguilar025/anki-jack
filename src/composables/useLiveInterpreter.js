@@ -14,7 +14,9 @@
 //   sessions: [{ id, from, to, segments: [{ original, translation, partial }] }]
 //   status: 'idle' | 'connecting' | 'listening' | 'stopping'
 //   error: '' | 'missing-key' | 'mic-denied' | 'mic-unavailable' | 'network' | 'soniox'
+// Si la app pasa a segundo plano, se detiene sola.
 import { computed, onUnmounted, ref, shallowRef, triggerRef } from 'vue'
+import { useEventListener } from '@vueuse/core'
 import { CONTROL_TOKENS, openSonioxStream } from '@/lib/sonioxStream'
 
 /**
@@ -122,6 +124,12 @@ export function useLiveInterpreter() {
   function clear() {
     raw.value = status.value === 'idle' ? [] : raw.value.filter((s) => s === current)
   }
+
+  // Al cambiar de app o de pestaña (la PWA sigue viva en segundo plano) se detiene: el micrófono
+  // no se queda grabando y al volver no hay una conexión a medias. Lo ya traducido se conserva.
+  useEventListener(document, 'visibilitychange', () => {
+    if (document.visibilityState === 'hidden' && status.value !== 'idle') stop()
+  })
 
   onUnmounted(() => {
     run++

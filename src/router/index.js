@@ -13,7 +13,16 @@ const router = createRouter({
       beforeEnter: (to) => (hasChosenCompanion() && !(CHANGE_COMPANION_QUERY in to.query) ? '/main' : true),
     },
     { path: '/main', name: 'main', component: () => import('@/views/MainView.vue'), meta: { nav: true, area: 'home' } },
-    { path: '/words', name: 'words', component: () => import('@/views/WordsView.vue'), meta: { nav: true, area: 'words' } },
+    // 単語: hub con dos opciones, vocabulario (listas) y ejercicios de gramática
+    { path: '/words', name: 'words', component: () => import('@/views/WordsHubView.vue'), meta: { nav: true, area: 'words' } },
+    { path: '/words/vocab', name: 'words-vocab', component: () => import('@/views/WordsView.vue'), meta: { nav: true, area: 'words' } },
+    { path: '/words/exercises', name: 'words-exercises', component: () => import('@/views/ExercisesView.vue'), meta: { nav: true, area: 'words' } },
+    {
+      path: '/words/exercises/study',
+      name: 'exercise-study',
+      component: () => import('@/views/ExerciseStudyView.vue'),
+      meta: { area: 'words' },
+    },
     { path: '/kanji', name: 'kanji', component: () => import('@/views/KanjiHubView.vue'), meta: { nav: true, area: 'kanji' } },
     { path: '/study', name: 'study', component: () => import('@/views/StudyView.vue') },
     // Duelo multijugador: por ahora solo la pantalla de "Próximamente"
