@@ -1,0 +1,27 @@
+{
+  "title": "Ejercicios",
+  "subtitle": "Completa el hueco",
+  "setName": "Lección {n}",
+  "list": {
+    "label": "Sets de ejercicios",
+    "count": "{n} ejercicio | {n} ejercicios",
+    "empty": "Aún no hay ejercicios."
+  },
+  "cta": {
+    "label": "Empezar {set}",
+    "resume": "Continuar"
+  },
+  "settings": {
+    "desc": "Cómo respondes y cuánto tiempo tienes",
+    "inputChoice": "Elegir",
+    "note": "Cada ronda incluye todos los ejercicios del set y la oración siempre se ve."
+  },
+  "card": {
+    "playAudio": "Escuchar la oración (Ctrl)",
+    "blank": "Hueco",
+    "placeholder": "Escribe lo que va en el hueco…",
+    "dontKnow": "No lo sé",
+    "explanation": "Explicación",
+    "timeout": "Se acabó el tiempo"
+  }
+}

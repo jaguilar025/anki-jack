@@ -11,12 +11,12 @@ const { t } = useI18n()
 
 <template>
   <main class="bg-sky-world flex min-h-dvh flex-col">
-    <AppHeader :title="t('words.battle.title')" back="/words" />
+    <AppHeader :title="t('words.battle.title')" back="/words/vocab" />
     <ComingSoon
       :icon="Swords"
       ja="もうすぐ対戦[たいせん]できるよ！"
       :sub="t('words.battle.body')"
-      back="/words"
+      back="/words/vocab"
       :back-label="t('words.battle.back')"
     />
   </main>

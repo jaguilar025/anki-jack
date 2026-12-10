@@ -104,7 +104,7 @@ export const useProgressStore = defineStore('progress', () => {
    *  - missed: claves (p. ej. japonés) de las tarjetas falladas → pila de repaso de la lista
    *  - passed: claves acertadas → salen de la pila
    */
-  function recordSession({ category, correct, total, missed = [], passed = [] }) {
+  function recordSession({ category, correct, total, missed = [], passed = [], remember = true }) {
     const gained = sessionXp(correct, total)
     const before = levelFromXp(stats.value.xp).level
     const prev = progress.value?.[STATS_KEY] ?? {}
@@ -124,7 +124,8 @@ export const useProgressStore = defineStore('progress', () => {
       xp,
       streak: nextStreak,
       lastDay: day,
-      lastCategory: category,
+      // remember=false (ejercicios): no pisa la última lista de vocabulario (続きから)
+      ...(remember ? { lastCategory: category } : {}),
       today: {
         day,
         cards: prevToday.cards + total,

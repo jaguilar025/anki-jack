@@ -1,0 +1,27 @@
+{
+  "title": "Exercises",
+  "subtitle": "Fill in the blank",
+  "setName": "Lesson {n}",
+  "list": {
+    "label": "Exercise sets",
+    "count": "{n} exercise | {n} exercises",
+    "empty": "No exercises yet."
+  },
+  "cta": {
+    "label": "Start {set}",
+    "resume": "Continue"
+  },
+  "settings": {
+    "desc": "How you answer and how much time you have",
+    "inputChoice": "Pick",
+    "note": "Each round includes every exercise in the set, and the sentence is always shown."
+  },
+  "card": {
+    "playAudio": "Listen to the sentence (Ctrl)",
+    "blank": "Blank",
+    "placeholder": "Type what goes in the blank…",
+    "dontKnow": "I don't know",
+    "explanation": "Explanation",
+    "timeout": "Time's up"
+  }
+}

@@ -1,6 +1,19 @@
 {
   "title": "单词",
   "subtitle": "选择一个列表并练习",
+  "hub": {
+    "subtitle": "词汇或语法练习",
+    "toolsLabel": "练习方式",
+    "vocab": {
+      "name": "词汇",
+      "description": "用卡片记忆的章节和单词表。",
+      "cta": "去词汇"
+    },
+    "exercises": {
+      "name": "练习",
+      "description": "填写句子和对话中的空格（{n} 题）。"
+    }
+  },
   "resume": {
     "label": "继续 {list}",
     "session": "你进行到第 {n} 个，共 {total} 个",

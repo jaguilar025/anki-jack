@@ -1,6 +1,19 @@
 {
   "title": "Words",
   "subtitle": "Pick a list and practise",
+  "hub": {
+    "subtitle": "Vocabulary or grammar exercises",
+    "toolsLabel": "Ways to practice",
+    "vocab": {
+      "name": "Vocabulary",
+      "description": "Chapters and word lists to memorize with cards.",
+      "cta": "Go to vocabulary"
+    },
+    "exercises": {
+      "name": "Exercises",
+      "description": "Fill in the blank in sentences and dialogues ({n} exercises)."
+    }
+  },
   "resume": {
     "label": "Continue {list}",
     "session": "You're on {n} of {total}",

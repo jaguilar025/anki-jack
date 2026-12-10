@@ -141,7 +141,7 @@ const { name: companionName } = useCompanion()
 
 const { playAudio, stopAllAudio } = useAudio()
 
-function leave(path = '/words') {
+function leave(path = '/words/vocab') {
   stopAllAudio()
   router.push(path)
 }
@@ -475,7 +475,7 @@ const headerSubtitle = computed(() => {
 
 <template>
   <main class="bg-sky-world flex min-h-dvh flex-col">
-    <AppHeader :title="categoryParam ? listLabel(categoryParam, t) : ''" :subtitle="headerSubtitle" back="/words">
+    <AppHeader :title="categoryParam ? listLabel(categoryParam, t) : ''" :subtitle="headerSubtitle" back="/words/vocab">
       <template v-if="timed && words.length && !gameOver" #actions>
         <StudyTimer :remaining-ms="timeLeftMs" :total-ms="TIMER_MS" :paused="paused" />
         <button

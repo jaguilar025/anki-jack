@@ -13,6 +13,7 @@
 //   error (Soniox, con los mismos códigos que el navegador): 'not-allowed' | 'audio-capture' |
 //     'network' · (navegador): ver useSpeechRecognition
 import { computed, getCurrentInstance, onUnmounted, ref } from 'vue'
+import { useEventListener } from '@vueuse/core'
 import { CONTROL_TOKENS, openSonioxStream } from '@/lib/sonioxStream'
 import { useSpeechRecognition } from '@/composables/useSpeechRecognition'
 
@@ -108,6 +109,11 @@ export function useDictation({ onInterim, onFinal } = {}) {
   if (getCurrentInstance()) onUnmounted(abort)
 
   const status = computed(() => (engine.value === 'browser' ? browser.status.value : sStatus.value))
+  // Al cambiar de app o de pestaña se cancela sin enviar: no se manda un mensaje a medias sin que
+  // el usuario lo vea. Lo dicho hasta ahí queda en la caja de texto para revisarlo y enviarlo.
+  useEventListener(document, 'visibilitychange', () => {
+    if (document.visibilityState === 'hidden' && status.value !== 'idle') abort()
+  })
   return {
     isSupported: true, // Soniox funciona en cualquier navegador con micrófono
     status,

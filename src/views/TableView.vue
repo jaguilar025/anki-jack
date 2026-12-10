@@ -74,7 +74,7 @@ watch(
   [categoryParam, () => categoriesStore.allCategories],
   () => {
     if (!categoryParam.value || !categoriesStore.allCategories[categoryParam.value]) {
-      router.push('/words')
+      router.push('/words/vocab')
     }
   },
   { immediate: true },
@@ -150,7 +150,7 @@ function study() {
     <AppHeader
       :title="categoryParam ? listLabel(categoryParam, t) : ''"
       :subtitle="t('study.table.count', { n: words.length }, words.length)"
-      back="/words"
+      back="/words/vocab"
     >
       <template #actions>
         <button
