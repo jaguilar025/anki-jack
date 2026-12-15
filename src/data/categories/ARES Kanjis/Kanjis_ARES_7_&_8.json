@@ -1,0 +1,74 @@
+[
+  { "japanese_advance": "雨", "japanese_basic": "あめ", "english": "rain" },
+  { "japanese_advance": "大雨", "japanese_basic": "おおあめ", "english": "heavy rain" },
+  { "japanese_advance": "雲", "japanese_basic": "くも", "english": "cloud" },
+  { "japanese_advance": "雪", "japanese_basic": "ゆき", "english": "snow" },
+  { "japanese_advance": "大雪", "japanese_basic": "おおゆき", "english": "heavy snow" },
+  { "japanese_advance": "雪だるま", "japanese_basic": "ゆきだるま", "english": "snowman" },
+  {
+    "japanese_advance": "晴れます",
+    "japanese_basic": "はれます",
+    "english": "to clear up (weather)"
+  },
+  { "japanese_advance": "晴れ", "japanese_basic": "はれ", "english": "sunny weather" },
+  { "japanese_advance": "風", "japanese_basic": "かぜ", "english": "wind" },
+  { "japanese_advance": "台風", "japanese_basic": "たいふう", "english": "typhoon" },
+  { "japanese_advance": "台所", "japanese_basic": "だいどころ", "english": "kitchen" },
+  {
+    "japanese_advance": "～台",
+    "japanese_basic": "～だい",
+    "english": "counter for machines and vehicles"
+  },
+  { "japanese_advance": "強い", "japanese_basic": "つよい", "english": "strong" },
+  { "japanese_advance": "勉強", "japanese_basic": "べんきょう", "english": "study" },
+  { "japanese_advance": "弱い", "japanese_basic": "よわい", "english": "weak" },
+  { "japanese_advance": "同じ", "japanese_basic": "おなじ", "english": "same" },
+  { "japanese_advance": "数", "japanese_basic": "かず", "english": "number, amount" },
+  { "japanese_advance": "数えます", "japanese_basic": "かぞえます", "english": "to count" },
+  { "japanese_advance": "数字", "japanese_basic": "すうじ", "english": "number, digit" },
+  { "japanese_advance": "人数", "japanese_basic": "にんずう", "english": "number of people" },
+  {
+    "japanese_advance": "住みます",
+    "japanese_basic": "すみます",
+    "english": "to live (somewhere)"
+  },
+  { "japanese_advance": "住所", "japanese_basic": "じゅうしょ", "english": "address" },
+  { "japanese_advance": "働きます", "japanese_basic": "はたらきます", "english": "to work" },
+  { "japanese_advance": "思います", "japanese_basic": "おもいます", "english": "to think" },
+  {
+    "japanese_advance": "思い出します",
+    "japanese_basic": "おもいだします",
+    "english": "to remember, to recall"
+  },
+  { "japanese_advance": "高い", "japanese_basic": "たかい", "english": "tall, high, expensive" },
+  {
+    "japanese_advance": "高校生",
+    "japanese_basic": "こうこうせい",
+    "english": "high school student"
+  },
+  { "japanese_advance": "安い", "japanese_basic": "やすい", "english": "cheap" },
+  { "japanese_advance": "安全", "japanese_basic": "あんぜん", "english": "safety, safe" },
+  { "japanese_advance": "心", "japanese_basic": "こころ", "english": "heart, mind" },
+  { "japanese_advance": "心配", "japanese_basic": "しんぱい", "english": "worry" },
+  { "japanese_advance": "安心", "japanese_basic": "あんしん", "english": "relief, peace of mind" },
+  { "japanese_advance": "郵便局", "japanese_basic": "ゆうびんきょく", "english": "post office" },
+  { "japanese_advance": "便利", "japanese_basic": "べんり", "english": "convenient" },
+  { "japanese_advance": "利用", "japanese_basic": "りよう", "english": "use, utilization" },
+  { "japanese_advance": "不便", "japanese_basic": "ふべん", "english": "inconvenient" },
+  { "japanese_advance": "不合格", "japanese_basic": "ふごうかく", "english": "failing (an exam)" },
+  { "japanese_advance": "店", "japanese_basic": "みせ", "english": "store, shop" },
+  { "japanese_advance": "喫茶店", "japanese_basic": "きっさてん", "english": "coffee shop, café" },
+  { "japanese_advance": "店員", "japanese_basic": "てんいん", "english": "store clerk" },
+  { "japanese_advance": "店長", "japanese_basic": "てんちょう", "english": "store manager" },
+  { "japanese_advance": "低い", "japanese_basic": "ひくい", "english": "low, short (height)" },
+  { "japanese_advance": "夜", "japanese_basic": "よる", "english": "night" },
+  { "japanese_advance": "今夜", "japanese_basic": "こんや", "english": "tonight" },
+  { "japanese_advance": "夕方", "japanese_basic": "ゆうがた", "english": "evening" },
+  { "japanese_advance": "夕日", "japanese_basic": "ゆうひ", "english": "setting sun" },
+  {
+    "japanese_advance": "当たります",
+    "japanese_basic": "あたります",
+    "english": "to hit, to win (a prize)"
+  },
+  { "japanese_advance": "本当", "japanese_basic": "ほんとう", "english": "truth, really" }
+]
